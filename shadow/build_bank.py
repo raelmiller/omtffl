@@ -372,7 +372,12 @@ def main():
     for i, q in enumerate(bank):
         q["id"] = f"q{i:04d}"
 
+    # The legend covers anyone a question can name, so it includes managers
+    # who played 2025/26 but are not in the current league — they still turn
+    # up in squad questions and as record answers.
     legend = [{"k": k, "n": disp(k), "t": teamname[k]} for k in dkeys]
+    legend += [{"k": m, "n": disp(m), "t": "", "past": True}
+               for m in managers if KEYMAP.get(m, m) not in teamname]
     out.write_text(json.dumps(
         {"past": PAST, "now": NOW, "legend": legend,
          "players": players, "questions": bank},
