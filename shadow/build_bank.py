@@ -56,6 +56,14 @@ DATA = Path(__file__).resolve().parent / "data"
 ARCH = DATA / "season2025-26"
 DRAFT = DATA / "squads.json"
 OUT = DATA / "bank.json"          # --out overrides
+# Optional and gitignored: the only file mapping real people to teams. With
+# it, questions name managers the way the league does ("a player Rael
+# drafted"); without it they fall back to initials, which is what a clone of
+# this public repo gets.
+IDENTITIES = DATA / "identities.json"
+
+PAST = "2025/26"                  # the completed season in the archive
+NOW = "2026/27"                   # the season being played
 POS = {1: "GK", 2: "DEF", 3: "MID", 4: "FWD"}
 XI = 11
 PROMINENT = 120
@@ -134,6 +142,13 @@ def main():
               sorted(played, key=lambda p: -tot[p]["total_points"])[:PROMINENT]}
 
     # ---------------- the draft ----------------
+    # key -> the name the league calls that manager, where it is known
+    person = {}
+    if IDENTITIES.exists():
+        for name, rec in json.loads(
+                IDENTITIES.read_text()).get("identities", {}).items():
+            person[rec["key"]] = name
+
     draft = json.loads(DRAFT.read_text())
     teamname = {t["key"]: t["team"] for t in draft["teams"]}
     # squads.json holds the team names as they stood on auction night. People
@@ -153,6 +168,14 @@ def main():
     dname = {p[0]: p[1] for p in picks}
     fameD = rank_weights(list(dprice), lambda d: dprice[d])
     dkeys = sorted(teamname)
+
+    # Twelve of last season's sixteen are still here under the same key; CC
+    # and LR are CCP and LRC now. GA and RJ have left, so they keep initials.
+    KEYMAP = {"CC": "CCP", "LR": "LRC"}
+
+    def disp(key):
+        """What to call a manager in a question: their name, else initials."""
+        return person.get(KEYMAP.get(key, key), key)
 
     def namekey(x):
         return norm(names.get(int(x[1:]), "")) if x[0] == "L" else norm(dname[x])
@@ -174,21 +197,22 @@ def main():
 
     # ============ AUCTION (manager-scoped, this season) ============
     for k in dkeys:
-        T = teamname[k]
+        T = disp(k)
         mine = [d for d in dprice if dmgr[d] == k]
-        add("AUCTION", f"Name a player {T} drafted this season", mine, True)
-        add("AUCTION", f"Name a player {T} paid £3m or more for",
+        add("AUCTION", f"Name a player {T} drafted at the {NOW} auction",
+            mine, True)
+        add("AUCTION", f"Name a player {T} paid £3m or more for in {NOW}",
             [d for d in mine if dprice[d] >= 3], True)
-        add("AUCTION", f"Name a player {T} picked up for under £1m",
+        add("AUCTION", f"Name a player {T} picked up for under £1m in {NOW}",
             [d for d in mine if dprice[d] < 1], True)
-        add("AUCTION", f"Name a player {T} paid under £3m for",
+        add("AUCTION", f"Name a player {T} paid under £3m for in {NOW}",
             [d for d in mine if dprice[d] < 3], True)
-        add("AUCTION", f"Name an outfield player {T} drafted",
+        add("AUCTION", f"Name an outfield player {T} drafted in {NOW}",
             [d for d in mine if dpos[d] != "GK"], True)
-        add("AUCTION", f"Name a defender or midfielder {T} drafted",
+        add("AUCTION", f"Name a defender or midfielder {T} drafted in {NOW}",
             [d for d in mine if dpos[d] in ("DEF", "MID")], True)
         for pos, word in (("DEF", "defender"), ("MID", "midfielder")):
-            add("AUCTION", f"Name a {word} {T} drafted",
+            add("AUCTION", f"Name a {word} {T} drafted in {NOW}",
                 [d for d in mine if dpos[d] == pos], True)
 
     # ============ SQUAD (manager-scoped, last season) ============
@@ -200,58 +224,60 @@ def main():
         for g in weeks:
             ever |= set(squad(m, g))
             allyear &= set(squad(m, g))
-        add("SQUAD", f"Name a player {m} owned at any point last season",
+        M = disp(m)
+        add("SQUAD", f"Name a player {M} owned at any point in {PAST}",
             [f"L{p}" for p in ever], True)
-        add("SQUAD", f"Name a player {m} owned in every single gameweek",
+        add("SQUAD", f"Name a player {M} owned in every single gameweek of {PAST}",
             [f"L{p}" for p in allyear], True)
         for g in SQUAD_WEEKS:
-            add("SQUAD", f"Name a player {m} started in Gameweek {g}",
+            add("SQUAD", f"Name a player {M} started in Gameweek {g} of {PAST}",
                 [f"L{e['id']}" for e in lineups[g][m] if e["pos"] <= XI], True)
-            add("SQUAD", f"Name a player {m} left on the bench in Gameweek {g}",
+            add("SQUAD",
+                f"Name a player {M} left on the bench in Gameweek {g} of {PAST}",
                 [f"L{e['id']}" for e in lineups[g][m] if e["pos"] > XI], True)
 
     # ============ MARKET (the draft as a whole) ============
-    add("MARKET", "Name a player who went for £10m or more at the auction",
+    add("MARKET", f"Name a player who went for £10m or more at the {NOW} auction",
         [d for d in dprice if dprice[d] >= 10], False)
-    add("MARKET", "Name a player who went for £5m or more at the auction",
+    add("MARKET", f"Name a player who went for £5m or more at the {NOW} auction",
         [d for d in dprice if dprice[d] >= 5], False)
-    add("MARKET", "Name a player who was drafted for nothing — £0",
+    add("MARKET", f"Name a player drafted for nothing — £0 — in {NOW}",
         [d for d in dprice if dprice[d] == 0], False)
-    add("MARKET", "Name a player who went for under £1m at the auction",
+    add("MARKET", f"Name a player who went for under £1m at the {NOW} auction",
         [d for d in dprice if dprice[d] < 1], False)
     for pos, word in (("GK", "goalkeeper"), ("DEF", "defender"),
                       ("MID", "midfielder"), ("FWD", "forward")):
-        add("MARKET", f"Name a {word} who was drafted this season",
+        add("MARKET", f"Name a {word} drafted in {NOW}",
             [d for d in dprice if dpos[d] == pos], False)
     for club in sorted(set(dclub.values())):
-        add("MARKET", f"Name a {club} player who was drafted this season",
+        add("MARKET", f"Name a {club} player drafted in {NOW}",
             [d for d in dprice if dclub[d] == club], False)
     for g in SQUAD_WEEKS:
         owned = {p for m in managers for p in squad(m, g)}
-        add("MARKET", f"Name a player NOBODY in the league owned in Gameweek {g}",
+        add("MARKET", f"Name a player NOBODY in the league owned in Gameweek {g} of {PAST}",
             [f"L{p}" for p, s in weeks[g].items()
              if s["minutes"] > 0 and p not in owned], False)
 
     # ============ FOOTBALL (kept thin) ============
-    add("FOOTBALL", "Name a player who was sent off last season",
+    add("FOOTBALL", f"Name a player sent off in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["red_cards"] > 0], False)
-    add("FOOTBALL", "Name a player who scored an own goal last season",
+    add("FOOTBALL", f"Name a player who scored an own goal in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["own_goals"] > 0], False)
-    add("FOOTBALL", "Name a goalkeeper who saved a penalty last season",
+    add("FOOTBALL", f"Name a goalkeeper who saved a penalty in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["penalties_saved"] > 0], False)
-    add("FOOTBALL", "Name a player who missed a penalty last season",
+    add("FOOTBALL", f"Name a player who missed a penalty in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["penalties_missed"] > 0], False)
-    add("FOOTBALL", "Name a player who got 10 or more assists last season",
+    add("FOOTBALL", f"Name a player with 10 or more assists in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["assists"] >= 10], False)
-    add("FOOTBALL", "Name a player who scored 10 or more goals last season",
+    add("FOOTBALL", f"Name a player who scored 10 or more goals in {PAST}",
         [f"L{p}" for p, t in tot.items() if t["goals_scored"] >= 10], False)
-    add("FOOTBALL", "Name a defender who scored 5 or more goals last season",
+    add("FOOTBALL", f"Name a defender who scored 5 or more goals in {PAST}",
         [f"L{p}" for p, t in tot.items()
          if t["goals_scored"] >= 5 and positions.get(p) == "DEF"], False)
-    add("FOOTBALL", "Name a player who returned 15+ points in a single gameweek",
+    add("FOOTBALL", f"Name a player who returned 15+ points in a single {PAST} gameweek",
         [f"L{p}" for p in tot if any(weeks[g].get(p, {}).get("total_points", 0) >= 15
                                      for g in weeks)], False)
-    add("FOOTBALL", "Name a player who played in all 38 gameweeks",
+    add("FOOTBALL", f"Name a player who played in all 38 gameweeks of {PAST}",
         [f"L{p}" for p in tot if sum(1 for g in weeks
                                      if weeks[g].get(p, {}).get("minutes", 0) > 0) == 38],
         False)
@@ -290,31 +316,32 @@ def main():
             return          # a five-way tie is not a superlative
         bank.append({"fam": "RECORDS", "kind": "top", "q": q,
                      "a": [f"M{w}" for w in winners], "e": 0, "t": "med",
-                     "note": ", ".join(winners) + f" — {best} {unit}"})
+                     "note": ", ".join(disp(w) for w in winners) +
+                             f" — {best} {unit}"})
 
-    addtop("Whose starting XI scored the most goals last season?",
+    addtop(f"Whose starting XI scored the most goals in {PAST}?",
            {m: agg[m]["goals_scored"] for m in managers}, "goals")
-    addtop("Whose starting XI got the most assists last season?",
+    addtop(f"Whose starting XI got the most assists in {PAST}?",
            {m: agg[m]["assists"] for m in managers}, "assists")
-    addtop("Whose starting XI collected the most yellow cards last season?",
+    addtop(f"Whose starting XI collected the most yellow cards in {PAST}?",
            {m: agg[m]["yellow_cards"] for m in managers}, "yellows")
-    addtop("Whose starting XI collected the FEWEST yellow cards last season?",
+    addtop(f"Whose starting XI collected the FEWEST yellow cards in {PAST}?",
            {m: agg[m]["yellow_cards"] for m in managers}, "yellows", most=False)
-    addtop("Whose starting XI picked up the most red cards last season?",
+    addtop(f"Whose starting XI picked up the most red cards in {PAST}?",
            {m: agg[m]["red_cards"] for m in managers}, "reds")
-    addtop("Whose starting XI kept the most clean sheets last season?",
+    addtop(f"Whose starting XI kept the most clean sheets in {PAST}?",
            {m: agg[m]["cs"] for m in managers}, "clean sheets")
-    addtop("Whose goalkeepers made the most saves last season?",
+    addtop(f"Whose goalkeepers made the most saves in {PAST}?",
            {m: agg[m]["saves"] for m in managers}, "saves")
-    addtop("Whose starting XI earned the most bonus points last season?",
+    addtop(f"Whose starting XI earned the most bonus points in {PAST}?",
            {m: agg[m]["bonus"] for m in managers}, "bonus points")
-    addtop("Which manager won the most matches last season?",
+    addtop(f"Which manager won the most matches in {PAST}?",
            dict(wins), "wins")
-    addtop("Which manager won the FEWEST matches last season?",
+    addtop(f"Which manager won the FEWEST matches in {PAST}?",
            dict(wins), "wins", most=False)
-    addtop("Which manager scored the most points across last season?",
+    addtop(f"Which manager scored the most points in total in {PAST}?",
            dict(pf), "points")
-    addtop("Which manager posted the highest single-gameweek score last season?",
+    addtop(f"Which manager posted the highest single-gameweek score in {PAST}?",
            dict(bestgw), "points")
 
     # ---------------- emit ----------------
@@ -334,19 +361,20 @@ def main():
                           "c": dclub[x], "f": fameD[x], "pr": dprice[x]}
     # Last season's initials map onto this season's team keys for the twelve
     # who are still here; GA and RJ have left, so they answer to initials only.
-    KEYMAP = {"CC": "CCP", "LR": "LRC"}
     for m in managers:
         team = teamname.get(KEYMAP.get(m, m))
-        ks = [norm(m)] + ([norm(team)] if team else [])
-        players[f"M{m}"] = {"n": m, "k": norm(m), "ks": ks,
-                            "t": team or "", "f": 1.0, "mgr": True}
+        name = disp(m)
+        # A manager answers to any of the three things the league calls them.
+        ks = sorted({norm(m), norm(name)} | ({norm(team)} if team else set()))
+        players[f"M{m}"] = {"n": name, "k": norm(name), "ks": ks,
+                            "i": m, "t": team or "", "f": 1.0, "mgr": True}
 
     for i, q in enumerate(bank):
         q["id"] = f"q{i:04d}"
 
-    legend = [{"k": k, "t": teamname[k]} for k in dkeys]
+    legend = [{"k": k, "n": disp(k), "t": teamname[k]} for k in dkeys]
     out.write_text(json.dumps(
-        {"season": "2025/26 + 2026/27 draft", "legend": legend,
+        {"past": PAST, "now": NOW, "legend": legend,
          "players": players, "questions": bank},
         separators=(",", ":"), ensure_ascii=False))
 
