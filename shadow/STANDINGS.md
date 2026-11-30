@@ -182,7 +182,7 @@ of the real season.
 
 ### Gameweek 12
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
