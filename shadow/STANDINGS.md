@@ -196,7 +196,7 @@ of the real season.
 
 ### Gameweek 13
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
