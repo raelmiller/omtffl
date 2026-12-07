@@ -210,7 +210,7 @@ of the real season.
 
 ### Gameweek 14
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
