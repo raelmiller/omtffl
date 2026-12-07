@@ -1665,7 +1665,7 @@
    ]
   ],
   "pts_per_million": 23.5,
-  "total_points_bought": 3340,
+  "total_points_bought": 3344,
   "max_ever_bid": 13.25,
   "seasons": {
    "2023-24": {
@@ -1776,9 +1776,9 @@
       "player": "Joao Pedro",
       "club": "BHA",
       "cost": 2.0,
-      "fpl_id": 165,
-      "fpl_name": "Jo\u00e3o Pedro",
-      "points_that_season": 104
+      "fpl_id": 499,
+      "fpl_name": "Pedro Porro",
+      "points_that_season": 136
      },
      {
       "season": "2023-24",
@@ -1837,18 +1837,18 @@
      }
     ],
     "spend": 43.0,
-    "points_bought": 1112,
+    "points_bought": 1144,
     "points_matched_players": 11,
     "best_value": {
      "season": "2023-24",
      "manager": "Friede",
      "position": "FWD",
-     "player": "Taiwo Awoniyi",
-     "club": "NFO",
-     "cost": 1.0,
-     "fpl_id": 492,
-     "fpl_name": "Awoniyi",
-     "points_that_season": 67
+     "player": "Joao Pedro",
+     "club": "BHA",
+     "cost": 2.0,
+     "fpl_id": 499,
+     "fpl_name": "Pedro Porro",
+     "points_that_season": 136
     },
     "biggest_bust": {
      "season": "2023-24",
@@ -1893,9 +1893,9 @@
       "player": "Joao Pedro",
       "club": "BRI",
       "cost": 5.75,
-      "fpl_id": 165,
-      "fpl_name": "Jo\u00e3o Pedro",
-      "points_that_season": 126
+      "fpl_id": 499,
+      "fpl_name": "Pedro Porro",
+      "points_that_season": 98
      },
      {
       "season": "2024-25",
@@ -2031,7 +2031,7 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 1021,
+    "points_bought": 993,
     "points_matched_players": 12,
     "best_value": {
      "season": "2024-25",
