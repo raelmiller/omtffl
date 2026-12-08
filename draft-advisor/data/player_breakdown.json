@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-07T16:44:23Z",
+  "fpl_baked_at": "2026-12-08T16:21:06Z",
   "sales": 645,
   "unique_players": 390,
   "matched_to_fpl": 262
@@ -375,7 +375,7 @@
    "display": "Rashford",
    "position": "FWD",
    "current_club": "MUN",
-   "status": "i",
+   "status": "d",
    "last_season_points": 11,
    "xgi": "1.21",
    "penalties": false,
@@ -1296,7 +1296,7 @@
    "display": "Gakpo",
    "position": "FWD",
    "current_club": "LIV",
-   "status": "i",
+   "status": "d",
    "last_season_points": 40,
    "xgi": "3.15",
    "penalties": false,
