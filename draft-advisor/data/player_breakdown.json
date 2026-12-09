@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-08T16:21:06Z",
+  "fpl_baked_at": "2026-12-09T18:44:37Z",
   "sales": 645,
   "unique_players": 390,
   "matched_to_fpl": 262
@@ -2655,7 +2655,7 @@
    "display": "Shaw",
    "position": "DEF",
    "current_club": "MUN",
-   "status": "d",
+   "status": "a",
    "last_season_points": 20,
    "xgi": "1.38",
    "penalties": false,
@@ -6291,7 +6291,7 @@
    "display": "Mings",
    "position": "DEF",
    "current_club": "AVL",
-   "status": "d",
+   "status": "a",
    "last_season_points": 18,
    "xgi": "0.23",
    "penalties": false,
@@ -9570,7 +9570,7 @@
    "display": "Maguire",
    "position": "DEF",
    "current_club": "MUN",
-   "status": "d",
+   "status": "a",
    "last_season_points": 20,
    "xgi": "1.46",
    "penalties": false,
