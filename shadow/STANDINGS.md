@@ -12,19 +12,19 @@ of the real season.
 | # | Team | P | W | D | L | PF | PA | Pts |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|
 | 1 | Quantum of Szobos | 15 | 12 | 1 | 2 | 721 | 480 | **37** |
-| 2 | You HallWhite mate? | 15 | 10 | 0 | 5 | 666 | 566 | **30** |
-| 3 | ThunderBijol | 15 | 10 | 0 | 5 | 556 | 463 | **30** |
+| 2 | ThunderBijol | 15 | 10 | 0 | 5 | 556 | 463 | **30** |
+| 3 | You HallWhite mate? | 15 | 9 | 0 | 6 | 665 | 568 | **27** |
 | 4 | Meet me on the Roefs | 15 | 9 | 0 | 6 | 501 | 522 | **27** |
-| 5 | Isakly | 15 | 8 | 2 | 5 | 615 | 542 | **26** |
+| 5 | Isakly | 15 | 8 | 2 | 5 | 613 | 542 | **26** |
 | 6 | Brobbey'sGonnaGetYa! | 15 | 8 | 0 | 7 | 493 | 525 | **24** |
-| 7 | Palmer Sutra | 15 | 7 | 1 | 7 | 494 | 502 | **22** |
-| 8 | Becker Call Saul | 15 | 7 | 0 | 8 | 473 | 511 | **21** |
-| 9 | The Gyokfather | 15 | 7 | 0 | 8 | 563 | 631 | **21** |
+| 7 | Becker Call Saul | 15 | 8 | 0 | 7 | 475 | 510 | **24** |
+| 8 | Palmer Sutra | 15 | 7 | 1 | 7 | 494 | 500 | **22** |
+| 9 | The Gyokfather | 15 | 7 | 0 | 8 | 562 | 631 | **21** |
 | 10 | La Prima Dimwit | 15 | 5 | 2 | 8 | 519 | 564 | **17** |
 | 11 | For Beto o For Wirtz | 15 | 5 | 2 | 8 | 468 | 531 | **17** |
 | 12 | Joao and Silent Bobb | 15 | 5 | 1 | 9 | 486 | 512 | **16** |
 | 13 | Quantum of Tzolis | 15 | 3 | 3 | 9 | 521 | 608 | **12** |
-| 14 | License to Kelleher | 15 | 3 | 0 | 12 | 423 | 542 | **9** |
+| 14 | License to Kelleher | 15 | 3 | 0 | 12 | 423 | 541 | **9** |
 
 ### Gameweek 1
 
@@ -230,8 +230,8 @@ of the real season.
 |---|:--:|---|
 | Quantum of Szobos | **12 - 19** | ThunderBijol |
 | Brobbey'sGonnaGetYa! | **11 - 14** | Meet me on the Roefs |
-| License to Kelleher | **20 - 14** | The Gyokfather |
-| Palmer Sutra | **20 - 6** | Isakly |
+| License to Kelleher | **20 - 13** | The Gyokfather |
+| Palmer Sutra | **20 - 4** | Isakly |
 | Quantum of Tzolis | **12 - 24** | For Beto o For Wirtz |
-| Becker Call Saul | **21 - 22** | You HallWhite mate? |
+| Becker Call Saul | **23 - 21** | You HallWhite mate? |
 | La Prima Dimwit | **4 - 9** | Joao and Silent Bobb |
