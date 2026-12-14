@@ -11,9 +11,9 @@ of the real season.
 
 | # | Team | P | W | D | L | PF | PA | Pts |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|
-| 1 | Quantum of Szobos | 15 | 13 | 1 | 1 | 744 | 490 | **40** |
+| 1 | Quantum of Szobos | 15 | 13 | 1 | 1 | 744 | 489 | **40** |
 | 2 | You HallWhite mate? | 15 | 10 | 0 | 5 | 714 | 576 | **30** |
-| 3 | ThunderBijol | 15 | 9 | 0 | 6 | 566 | 486 | **27** |
+| 3 | ThunderBijol | 15 | 9 | 0 | 6 | 565 | 486 | **27** |
 | 4 | Meet me on the Roefs | 15 | 9 | 0 | 6 | 525 | 528 | **27** |
 | 5 | Isakly | 15 | 8 | 2 | 5 | 630 | 563 | **26** |
 | 6 | Brobbey'sGonnaGetYa! | 15 | 8 | 0 | 7 | 499 | 549 | **24** |
@@ -228,7 +228,7 @@ of the real season.
 
 | Home | | Away |
 |---|:--:|---|
-| Quantum of Szobos | **35 - 29** | ThunderBijol |
+| Quantum of Szobos | **35 - 28** | ThunderBijol |
 | Brobbey'sGonnaGetYa! | **17 - 38** | Meet me on the Roefs |
 | License to Kelleher | **28 - 21** | The Gyokfather |
 | Palmer Sutra | **41 - 21** | Isakly |
