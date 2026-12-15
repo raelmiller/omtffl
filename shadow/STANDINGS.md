@@ -224,7 +224,7 @@ of the real season.
 
 ### Gameweek 15
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
