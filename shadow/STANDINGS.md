@@ -5,26 +5,26 @@ FPL's totals. The XI is chosen in hindsight — the best legal 11 from
 each squad — so totals run hot for everyone. Comparative, not a replay
 of the real season.
 
-*Updated automatically. 15 gameweek(s) scored.*
+*Updated automatically. 16 gameweek(s) scored.*
 
 ## H2H table
 
 | # | Team | P | W | D | L | PF | PA | Pts |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|
-| 1 | Quantum of Szobos | 15 | 13 | 1 | 1 | 744 | 493 | **40** |
-| 2 | You HallWhite mate? | 15 | 10 | 0 | 5 | 716 | 576 | **30** |
-| 3 | ThunderBijol | 15 | 9 | 0 | 6 | 569 | 486 | **27** |
-| 4 | Meet me on the Roefs | 15 | 9 | 0 | 6 | 526 | 530 | **27** |
-| 5 | Isakly | 15 | 8 | 2 | 5 | 641 | 563 | **26** |
-| 6 | Brobbey'sGonnaGetYa! | 15 | 8 | 0 | 7 | 501 | 550 | **24** |
-| 7 | Palmer Sutra | 15 | 7 | 1 | 7 | 515 | 528 | **22** |
-| 8 | The Gyokfather | 15 | 7 | 0 | 8 | 570 | 643 | **21** |
-| 9 | Becker Call Saul | 15 | 7 | 0 | 8 | 483 | 561 | **21** |
-| 10 | La Prima Dimwit | 15 | 6 | 2 | 7 | 545 | 578 | **20** |
-| 11 | Quantum of Tzolis | 15 | 4 | 3 | 8 | 561 | 610 | **15** |
-| 12 | For Beto o For Wirtz | 15 | 4 | 2 | 9 | 470 | 571 | **14** |
-| 13 | Joao and Silent Bobb | 15 | 4 | 1 | 10 | 500 | 538 | **13** |
-| 14 | License to Kelleher | 15 | 3 | 0 | 12 | 435 | 549 | **9** |
+| 1 | Quantum of Szobos | 16 | 14 | 1 | 1 | 752 | 498 | **43** |
+| 2 | You HallWhite mate? | 16 | 10 | 0 | 6 | 721 | 584 | **30** |
+| 3 | ThunderBijol | 16 | 9 | 0 | 7 | 569 | 487 | **27** |
+| 4 | Isakly | 16 | 8 | 3 | 5 | 641 | 563 | **27** |
+| 5 | Meet me on the Roefs | 16 | 9 | 0 | 7 | 526 | 531 | **27** |
+| 6 | Palmer Sutra | 16 | 8 | 1 | 7 | 516 | 528 | **25** |
+| 7 | Brobbey'sGonnaGetYa! | 16 | 8 | 0 | 8 | 502 | 559 | **24** |
+| 8 | Becker Call Saul | 16 | 8 | 0 | 8 | 487 | 561 | **24** |
+| 9 | La Prima Dimwit | 16 | 6 | 3 | 7 | 545 | 578 | **21** |
+| 10 | The Gyokfather | 16 | 7 | 0 | 9 | 570 | 647 | **21** |
+| 11 | Quantum of Tzolis | 16 | 5 | 3 | 8 | 562 | 610 | **18** |
+| 12 | For Beto o For Wirtz | 16 | 5 | 2 | 9 | 474 | 571 | **17** |
+| 13 | Joao and Silent Bobb | 16 | 4 | 1 | 11 | 500 | 542 | **13** |
+| 14 | License to Kelleher | 16 | 4 | 0 | 12 | 444 | 550 | **12** |
 
 ### Gameweek 1
 
@@ -235,3 +235,17 @@ of the real season.
 | Quantum of Tzolis | **52 - 26** | For Beto o For Wirtz |
 | Becker Call Saul | **31 - 72** | You HallWhite mate? |
 | La Prima Dimwit | **30 - 23** | Joao and Silent Bobb |
+
+### Gameweek 16
+
+*IN PROGRESS — round not complete*
+
+| Home | | Away |
+|---|:--:|---|
+| You HallWhite mate? | **5 - 8** | Quantum of Szobos |
+| For Beto o For Wirtz | **4 - 0** | Joao and Silent Bobb |
+| Isakly | **0 - 0** | La Prima Dimwit |
+| The Gyokfather | **0 - 4** | Becker Call Saul |
+| Meet me on the Roefs | **0 - 1** | Quantum of Tzolis |
+| ThunderBijol | **0 - 1** | Palmer Sutra |
+| Brobbey'sGonnaGetYa! | **1 - 9** | License to Kelleher |
