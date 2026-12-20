@@ -188,6 +188,31 @@ check("a manager who does not exist is a 404",
 # Read-only by construction: there is no verb here but GET.
 check("it does not answer a POST", client.post("/api/score/RM").status_code, 405)
 
+# Where the round has moved them, and who they are next to. The table
+# counts the round being played, so the difference against the table going
+# into it is what the result has done so far.
+check_true("the round's effect on their place comes with it",
+           {"was", "move", "above", "below", "points"} <= set(_score),
+           str(sorted(_score)))
+check("and moving up is a positive number",
+      _score["move"], (_score["was"] - _score["place"]) if _score["was"] else 0)
+_nb = [n for n in (_score["above"], _score["below"]) if n]
+check_true("a neighbour is the team one place away",
+           all(abs(n["place"] - _score["place"]) == 1 for n in _nb), str(_nb))
+# Asserted as a relationship, so it says something wherever RM happens to
+# sit. Written as a boolean against a boolean it passed by construction.
+check("nobody is above the top of the table, nor below the bottom",
+      (_score["above"] is None, _score["below"] is None),
+      (_score["place"] == 1, _score["place"] == _score["of_teams"]))
+
+# The table going into a round is the table itself, minus that round.
+_rounds = engine.season().get("rounds") or []
+_first = min(r["gameweek"] for r in _rounds)
+check("before the first round nobody has a place to have moved from",
+      engine.standings_before(engine.season(), _first), {})
+check_true("and it ranks everyone once the rounds are in",
+           len(engine.standings_before(engine.season(), _first + 1)) > 0)
+
 check("a stranger can read the table", client.get("/").status_code, 200)
 check("but can't reach the picker", client.get("/declare").status_code, 401)
 check("and admin doesn't announce itself", client.get("/admin").status_code, 404)

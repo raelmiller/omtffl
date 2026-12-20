@@ -831,6 +831,14 @@ def api_score(key: str):
 
     day = engine.days_football(number) if number else {}
     row = next((r for r in table if r["key"] == key), None)
+    here = (row or {}).get("rank")
+    # Where this round has moved them. The table counts the round being
+    # played, so the difference against the table going into it is exactly
+    # what the result has done so far — up is a smaller number.
+    was = engine.standings_before(season, number).get(key) if number else None
+    near = lambda place: next(({"place": r["rank"], "key": r["key"],
+                                "team": r["team"], "points": r["Pts"]}
+                               for r in table if r["rank"] == place), None)
 
     return JSONResponse({
         "key": key,
@@ -847,8 +855,15 @@ def api_score(key: str):
         "of": day.get("in_round"),
         # `rank` rather than the row's position: the table is sorted by it,
         # but it is the engine's answer and the one the table itself prints.
-        "place": (row or {}).get("rank"),
+        "place": here,
+        "points": (row or {}).get("Pts"),
         "of_teams": len(table),
+        # Where they stood going into the round, and which way the result has
+        # taken them. Positive is up the table.
+        "was": was,
+        "move": (was - here) if (was and here) else 0,
+        "above": near(here - 1) if here else None,
+        "below": near(here + 1) if here else None,
         # The rest of the round, and the table. A phone widget big enough to
         # show more than one score has nowhere else to get it, and a second
         # request for each would be a dozen round trips from a lock screen.

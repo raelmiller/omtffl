@@ -1776,6 +1776,36 @@ def market(gameweek, stored_trades=None, transactions=None, season_data=None,
     }
 
 
+def standings_before(season_data, gameweek):
+    """Where everyone stood going into a round: {key: place}.
+
+    The table on /table counts every round it has, the one being played
+    included, so it already moves as Saturday goes on. To say whether a
+    result has moved somebody up or down you need the other half — the table
+    as it was before that round — and the difference is the arrow.
+
+    Sorted on the same key as the table itself, so the two cannot disagree
+    about who is above whom. Empty before the first round, which is correct:
+    nobody has a position to have moved from.
+    """
+    agg = {}
+    for rnd in season_data.get("rounds") or []:
+        if rnd["gameweek"] >= gameweek:
+            continue
+        for m in rnd["matches"]:
+            for me, mine, theirs in ((m["home_key"], m["home_score"], m["away_score"]),
+                                     (m["away_key"], m["away_score"], m["home_score"])):
+                row = agg.setdefault(me, {"Pts": 0, "PF": 0, "PA": 0})
+                row["PF"] += mine
+                row["PA"] += theirs
+                row["Pts"] += (WIN if mine > theirs
+                               else DRAW if mine == theirs else 0)
+    order = sorted(agg, key=lambda k: (-agg[k]["Pts"],
+                                       -(agg[k]["PF"] - agg[k]["PA"]),
+                                       -agg[k]["PF"]))
+    return {key: place for place, key in enumerate(order, 1)}
+
+
 def market_history(stored_trades=None, transactions=None, config=None,
                    upto=38):
     """Every move the league has made, and what it tells you about them.
