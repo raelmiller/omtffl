@@ -11,20 +11,20 @@ of the real season.
 
 | # | Team | P | W | D | L | PF | PA | Pts |
 |--:|---|--:|--:|--:|--:|--:|--:|--:|
-| 1 | Quantum of Szobos | 16 | 14 | 1 | 1 | 752 | 498 | **43** |
-| 2 | You HallWhite mate? | 16 | 10 | 0 | 6 | 721 | 584 | **30** |
-| 3 | ThunderBijol | 16 | 9 | 0 | 7 | 569 | 487 | **27** |
-| 4 | Isakly | 16 | 8 | 3 | 5 | 641 | 563 | **27** |
-| 5 | Meet me on the Roefs | 16 | 9 | 0 | 7 | 526 | 531 | **27** |
-| 6 | Palmer Sutra | 16 | 8 | 1 | 7 | 516 | 528 | **25** |
-| 7 | Brobbey'sGonnaGetYa! | 16 | 8 | 0 | 8 | 502 | 559 | **24** |
-| 8 | Becker Call Saul | 16 | 8 | 0 | 8 | 487 | 561 | **24** |
-| 9 | La Prima Dimwit | 16 | 6 | 3 | 7 | 545 | 578 | **21** |
-| 10 | The Gyokfather | 16 | 7 | 0 | 9 | 570 | 647 | **21** |
-| 11 | Quantum of Tzolis | 16 | 5 | 3 | 8 | 562 | 610 | **18** |
-| 12 | For Beto o For Wirtz | 16 | 5 | 2 | 9 | 474 | 571 | **17** |
-| 13 | Joao and Silent Bobb | 16 | 4 | 1 | 11 | 500 | 542 | **13** |
-| 14 | License to Kelleher | 16 | 4 | 0 | 12 | 444 | 550 | **12** |
+| 1 | Quantum of Szobos | 16 | 14 | 1 | 1 | 775 | 511 | **43** |
+| 2 | You HallWhite mate? | 16 | 10 | 0 | 6 | 734 | 607 | **30** |
+| 3 | ThunderBijol | 16 | 10 | 0 | 6 | 596 | 496 | **30** |
+| 4 | Isakly | 16 | 8 | 3 | 5 | 646 | 568 | **27** |
+| 5 | Meet me on the Roefs | 16 | 9 | 0 | 7 | 538 | 547 | **27** |
+| 6 | Brobbey'sGonnaGetYa! | 16 | 8 | 0 | 8 | 523 | 579 | **24** |
+| 7 | Becker Call Saul | 16 | 8 | 0 | 8 | 507 | 578 | **24** |
+| 8 | Palmer Sutra | 16 | 7 | 1 | 8 | 525 | 555 | **22** |
+| 9 | La Prima Dimwit | 16 | 6 | 3 | 7 | 550 | 583 | **21** |
+| 10 | The Gyokfather | 16 | 7 | 0 | 9 | 587 | 667 | **21** |
+| 11 | Quantum of Tzolis | 16 | 5 | 3 | 8 | 578 | 622 | **18** |
+| 12 | For Beto o For Wirtz | 16 | 5 | 2 | 9 | 486 | 578 | **17** |
+| 13 | Joao and Silent Bobb | 16 | 4 | 1 | 11 | 507 | 554 | **13** |
+| 14 | License to Kelleher | 16 | 4 | 0 | 12 | 464 | 571 | **12** |
 
 ### Gameweek 1
 
@@ -242,10 +242,10 @@ of the real season.
 
 | Home | | Away |
 |---|:--:|---|
-| You HallWhite mate? | **5 - 8** | Quantum of Szobos |
-| For Beto o For Wirtz | **4 - 0** | Joao and Silent Bobb |
-| Isakly | **0 - 0** | La Prima Dimwit |
-| The Gyokfather | **0 - 4** | Becker Call Saul |
-| Meet me on the Roefs | **0 - 1** | Quantum of Tzolis |
-| ThunderBijol | **0 - 1** | Palmer Sutra |
-| Brobbey'sGonnaGetYa! | **1 - 9** | License to Kelleher |
+| You HallWhite mate? | **18 - 31** | Quantum of Szobos |
+| For Beto o For Wirtz | **16 - 7** | Joao and Silent Bobb |
+| Isakly | **5 - 5** | La Prima Dimwit |
+| The Gyokfather | **17 - 24** | Becker Call Saul |
+| Meet me on the Roefs | **12 - 17** | Quantum of Tzolis |
+| ThunderBijol | **27 - 10** | Palmer Sutra |
+| Brobbey'sGonnaGetYa! | **22 - 29** | License to Kelleher |
