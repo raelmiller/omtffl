@@ -22,8 +22,8 @@ of the real season.
 | 9 | La Prima Dimwit | 16 | 6 | 3 | 7 | 550 | 583 | **21** |
 | 10 | The Gyokfather | 16 | 7 | 0 | 9 | 587 | 667 | **21** |
 | 11 | Quantum of Tzolis | 16 | 5 | 3 | 8 | 578 | 622 | **18** |
-| 12 | For Beto o For Wirtz | 16 | 5 | 2 | 9 | 486 | 578 | **17** |
-| 13 | Joao and Silent Bobb | 16 | 4 | 1 | 11 | 507 | 554 | **13** |
+| 12 | For Beto o For Wirtz | 16 | 5 | 2 | 9 | 485 | 578 | **17** |
+| 13 | Joao and Silent Bobb | 16 | 4 | 1 | 11 | 507 | 553 | **13** |
 | 14 | License to Kelleher | 16 | 4 | 0 | 12 | 464 | 571 | **12** |
 
 ### Gameweek 1
@@ -243,7 +243,7 @@ of the real season.
 | Home | | Away |
 |---|:--:|---|
 | You HallWhite mate? | **18 - 31** | Quantum of Szobos |
-| For Beto o For Wirtz | **16 - 7** | Joao and Silent Bobb |
+| For Beto o For Wirtz | **15 - 7** | Joao and Silent Bobb |
 | Isakly | **5 - 5** | La Prima Dimwit |
 | The Gyokfather | **17 - 24** | Becker Call Saul |
 | Meet me on the Roefs | **12 - 17** | Quantum of Tzolis |
