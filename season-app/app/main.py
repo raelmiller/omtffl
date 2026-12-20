@@ -786,6 +786,72 @@ def manual_refresh(request: Request):
     })
 
 
+# ── A score somebody else's software can read ──────────────────────────────
+@app.get("/api/score/{key}")
+def api_score(key: str):
+    """One manager's round, as JSON, with no sign-in.
+
+    For anything that cannot hold a session cookie — a phone widget, a
+    dashboard, a script. Everything here is already on /table, which is
+    public, so this exposes nothing new: it is the same numbers without the
+    HTML around them.
+
+    Read-only by construction. There is no route here that changes anything,
+    and the key names a manager rather than authorising one, so a guessed
+    key reveals what the table already shows and does nothing else.
+    """
+    key = key.upper()
+    manager = db.manager_by_key(key)
+    if not manager:
+        raise HTTPException(404, "no such manager")
+
+    season = engine.season()
+    table = season.get("table") or []
+    live = engine.live_gameweek() or {}
+    number = live.get("gameweek")
+    rnd = next((r for r in season.get("rounds") or []
+                if r["gameweek"] == number), None)
+    # Before the round is scored there is no score to give. Falling back to
+    # the round before would put last week's number on somebody's home
+    # screen under this week's heading, which is worse than saying nothing.
+    if rnd is None:
+        rnd = next(iter(season.get("rounds") or []), None)
+        number = rnd["gameweek"] if rnd else None
+
+    mine = them = None
+    for m in (rnd or {}).get("matches") or []:
+        if m["home_key"] == key:
+            mine, them = m["home_score"], {"key": m["away_key"],
+                                           "team": m["away"],
+                                           "score": m["away_score"]}
+        elif m["away_key"] == key:
+            mine, them = m["away_score"], {"key": m["home_key"],
+                                           "team": m["home"],
+                                           "score": m["home_score"]}
+
+    day = engine.days_football(number) if number else {}
+    place = next((i for i, row in enumerate(table, 1)
+                  if row["key"] == key), None)
+
+    return JSONResponse({
+        "key": key,
+        # The stored name, which is what a manager renaming themselves
+        # changes — the draft-night name lives in the squad file and is not
+        # what anybody wants to read on their own phone.
+        "team": manager["team"],
+        "gameweek": number,
+        "round": (rnd or {}).get("name"),
+        "state": (rnd or {}).get("state"),
+        "score": mine,
+        "opponent": them,
+        "played": day.get("played_in_round"),
+        "of": day.get("in_round"),
+        "place": place,
+        "of_teams": len(table),
+        "data": engine.data_age(),
+    })
+
+
 # ── Signing in ─────────────────────────────────────────────────────────────
 @app.get("/m/{token}")
 def sign_in(token: str):

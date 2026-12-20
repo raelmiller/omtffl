@@ -157,6 +157,7 @@ check_true("and explains itself",
 check("the table still renders without a live API", client.get("/").status_code, 200)
 check("and health still reports ok", client.get("/health").json()["ok"], True)
 
+
 print("\n── Signing in ──────────────────────────────────────────")
 
 db.init()
@@ -168,6 +169,24 @@ db.init()
 for _m in db.managers():
     db.rotate_token(_m["key"])
 me = [m for m in db.managers() if m["key"] == "RM"][0]
+
+# ── A score something without a cookie can read ────────────────────────────
+# A phone widget cannot hold a session, so the round has to be readable
+# without one. Everything in it is already on /table, which is public.
+_api = client.get("/api/score/RM")
+check("the score reads without signing in", _api.status_code, 200)
+_score = _api.json()
+check_true("with both sides of the match named",
+           _score["key"] == "RM" and _score["opponent"]["key"],
+           str(_score.get("opponent")))
+check_true("and the round it belongs to",
+           isinstance(_score["gameweek"], int), str(_score["gameweek"]))
+check("the key is not case-sensitive, since it will be typed by hand",
+      client.get("/api/score/rm").json()["team"], _score["team"])
+check("a manager who does not exist is a 404",
+      client.get("/api/score/NOBODY").status_code, 404)
+# Read-only by construction: there is no verb here but GET.
+check("it does not answer a POST", client.post("/api/score/RM").status_code, 405)
 
 check("a stranger can read the table", client.get("/").status_code, 200)
 check("but can't reach the picker", client.get("/declare").status_code, 401)
