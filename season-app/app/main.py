@@ -830,8 +830,7 @@ def api_score(key: str):
                                            "score": m["home_score"]}
 
     day = engine.days_football(number) if number else {}
-    place = next((i for i, row in enumerate(table, 1)
-                  if row["key"] == key), None)
+    row = next((r for r in table if r["key"] == key), None)
 
     return JSONResponse({
         "key": key,
@@ -846,8 +845,19 @@ def api_score(key: str):
         "opponent": them,
         "played": day.get("played_in_round"),
         "of": day.get("in_round"),
-        "place": place,
+        # `rank` rather than the row's position: the table is sorted by it,
+        # but it is the engine's answer and the one the table itself prints.
+        "place": (row or {}).get("rank"),
         "of_teams": len(table),
+        # The rest of the round, and the table. A phone widget big enough to
+        # show more than one score has nowhere else to get it, and a second
+        # request for each would be a dozen round trips from a lock screen.
+        "matches": [{"home": m["home"], "home_key": m["home_key"],
+                     "home_score": m["home_score"], "away": m["away"],
+                     "away_key": m["away_key"], "away_score": m["away_score"]}
+                    for m in (rnd or {}).get("matches") or []],
+        "table": [{"place": r["rank"], "key": r["key"], "team": r["team"],
+                   "points": r["Pts"]} for r in table],
         "data": engine.data_age(),
     })
 
