@@ -2037,6 +2037,146 @@ def with_stats(players):
 
 
 # ── One team's gameweek ────────────────────────────────────────────────────
+# What a match report calls out, in the order it reads them. FPL publishes
+# no timestamps for any of it, so these can be attributed and counted but
+# never timed: there is no minute to print beside a goal.
+MATCH_EVENTS = [
+    ("goals_scored", "Goal", "Goals"),
+    ("assists", "Assist", "Assists"),
+    ("penalties_saved", "Penalty saved", "Penalties saved"),
+    ("own_goals", "Own goal", "Own goals"),
+    ("penalties_missed", "Penalty missed", "Penalties missed"),
+    ("red_cards", "Red card", "Red cards"),
+]
+
+# The facing block of match statistics. The old screens this copies carried
+# shots, corners, fouls and offsides; FPL publishes none of the four, so
+# these are the ten things it does publish that a manager would actually
+# read. Each is the eleven's total, which is why minutes can reach 990.
+MATCH_TALLY = [
+    ("Goals", ("goals_scored",), 0),
+    ("Assists", ("assists",), 0),
+    ("Expected goals", ("expected_goals",), 1),
+    ("Expected assists", ("expected_assists",), 1),
+    ("Saves", ("saves",), 0),
+    ("Tackles", ("tackles",), 0),
+    ("Blocks and interceptions", ("clearances_blocks_interceptions",), 0),
+    ("Bonus points", ("bonus",), 0),
+    ("Bookings", ("yellow_cards", "red_cards"), 0),
+    ("Minutes played", ("minutes",), 0),
+]
+
+
+def _round_fixtures(gameweek):
+    """The round's Premier League matches, earliest kick-off first."""
+    return sorted((f for f in _read("pl_fixtures.json") or []
+                   if f.get("event") == gameweek and f.get("kickoff_time")),
+                  key=lambda f: f["kickoff_time"])
+
+
+def match_centre(gameweek, key, lineups=None, transactions=None, drafted=None,
+                 names=None, season_data=None):
+    """One head-to-head match, read two ways.
+
+    The same round a manager's own page shows, but for both sides at once:
+    every player and what they scored, and separately the things they
+    actually did — goals, assists, the red card that cost somebody.
+
+    Nothing here is computed twice. The elevens and their points come from
+    `team_gameweek`, which is what the table was scored from, and the events
+    are read off the same stored round. So the two tabs cannot disagree with
+    each other, nor with the score at the top.
+    """
+    whole = season_data or season()
+    rnd = next((r for r in whole.get("rounds") or []
+                if r["gameweek"] == gameweek), None)
+    if not rnd:
+        return None
+    fixture = next((m for m in rnd["matches"]
+                    if key in (m["home_key"], m["away_key"])), None)
+    if not fixture:
+        return None
+
+    path = DATA / f"gw{gameweek:02d}.json"
+    stats, played_in = {}, {}
+    if path.exists():
+        for el in json.loads(path.read_text())["elements"]:
+            stats[el["id"]] = el.get("stats") or {}
+            played_in[el["id"]] = el.get("fixture_ids") or []
+
+    def side(team_key):
+        detail = team_gameweek(team_key, gameweek, lineups, transactions,
+                               drafted, names=names)
+        if not detail:
+            return None
+        eleven = [p for _, players in detail["lines"] for p in players]
+        done = []
+        for player in eleven:
+            s = stats.get(player["id"]) or {}
+            for field, one, many in MATCH_EVENTS:
+                n = s.get(field) or 0
+                if n > 0:
+                    done.append({**player, "what": one if n == 1 else many,
+                                 "count": n, "kind": field})
+        order = [f for f, _, _ in MATCH_EVENTS]
+        done.sort(key=lambda e: (order.index(e["kind"]), -e["count"], e["name"]))
+
+        counted = []
+        for _label, fields, dp in MATCH_TALLY:
+            run = sum(float((stats.get(p["id"]) or {}).get(f) or 0)
+                      for p in eleven for f in fields)
+            counted.append(round(run, dp) if dp else int(run))
+        return {**detail, "eleven": eleven, "events": done, "counted": counted}
+
+    home, away = side(fixture["home_key"]), side(fixture["away_key"])
+    if not home or not away:
+        return None
+
+    # Momentum: how the last matches to finish went, which is as close to
+    # "the last five minutes" as data with no clock in it can get. Players
+    # with two fixtures in a round are left out of it — their points cannot
+    # be split between the two without inventing the share.
+    fixtures = _round_fixtures(gameweek)
+    done_fx = [f for f in fixtures if f.get("finished")]
+    momentum = None
+    if done_fx:
+        last = done_fx[-1]["kickoff_time"]
+        slot = {f["id"] for f in done_fx if f["kickoff_time"] == last}
+        take = lambda s: sum(p["points"] for p in s["eleven"]
+                             if len(played_in.get(p["id"]) or []) == 1
+                             and played_in[p["id"]][0] in slot)
+        h, a = take(home), take(away)
+        if h or a:
+            momentum = {"at": last, "matches": len(slot), "home": h, "away": a,
+                        "home_share": round(100 * h / (h + a)),
+                        "away_share": 100 - round(100 * h / (h + a))}
+
+    # The two sides' totals set against each other, the way the old screens
+    # set shots against shots. `share` is only for drawing the little bar
+    # behind each row; where neither side did any of it there is nothing to
+    # divide, so both sit at half.
+    tally = []
+    for i, (label, _fields, dp) in enumerate(MATCH_TALLY):
+        h, a = home["counted"][i], away["counted"][i]
+        both = h + a
+        tally.append({
+            "label": label, "home": h, "away": a,
+            "share": round(100 * h / both) if both else 50,
+            "lead": "home" if h > a else "away" if a > h else None,
+        })
+
+    return {
+        "gameweek": gameweek, "name": rnd.get("name"), "state": rnd.get("state"),
+        "home": home, "away": away,
+        "home_score": fixture["home_score"], "away_score": fixture["away_score"],
+        "played": sum(1 for f in fixtures if f.get("finished")),
+        "of": len(fixtures),
+        "momentum": momentum, "tally": tally,
+        "deadline": rnd.get("deadline"),
+        "average": rnd.get("average"), "high": rnd.get("high"),
+    }
+
+
 def team_gameweek(key, gameweek, lineups=None, transactions=None, drafted=None,
                   names=None):
     """How a team's round actually went, player by player.

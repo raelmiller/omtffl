@@ -38,6 +38,7 @@
     aubergine chrome and should stop where the chrome stops. -#}
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="theme-color" content="#171122">
+{% block head %}{% endblock %}
 </head>
 <body>
 {#- Sections, once. Each is (href, label, short label for the phone bar, the
@@ -45,7 +46,7 @@
 {% set path = request.url.path %}
 {% set tabs = [
   ("/week", "This week", "Week", '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M6.5 10.5h2.5M15 10.5h2.5M6.5 14h2.5M15 14h2.5"/>', ["/team/", "/"]),
-  ("/table", "Table", "Table", '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M9 9v11"/>', ["/gameweek/"]),
+  ("/table", "Table", "Table", '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M9 9v11"/>', ["/gameweek/", "/match/"]),
   ("/live", "Live scores", "Live", '<circle cx="12" cy="12" r="3"/><path d="M6.4 6.4a8 8 0 0 0 0 11.2M17.6 17.6a8 8 0 0 0 0-11.2M3.5 3.5a12 12 0 0 0 0 17M20.5 20.5a12 12 0 0 0 0-17"/>', ["/live/"]),
   ("/stats", "Stats", "Stats", '<path d="M4 19V11M9.5 19V5M15 19v-6M20.5 19V8"/>', []),
   ("/declare", "Pick your team", "Team", '<path d="M4 6.5 12 4l8 2.5V11c0 5-3.4 7.7-8 9-4.6-1.3-8-4-8-9V6.5Z"/><path d="M9 12l2 2 4-4"/>', []),

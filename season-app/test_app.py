@@ -4503,6 +4503,142 @@ finally:
 check_true("the draft page is not reachable without admin rights",
            signed.get("/admin/draft").status_code == 404)
 
+print("\n── The match centre ────────────────────────────────────")
+
+# One fixture opened up. Everything on the page has to come off the same
+# round the table was scored from, so the two views cannot disagree with each
+# other or with the score above them.
+_mcgw = engine.season()["rounds"][0]["gameweek"]
+_fix = engine.season()["rounds"][0]["matches"][0]
+_mc = engine.match_centre(
+    _mcgw, _fix["home_key"], db.all_lineups(),
+    db.transactions() + engine.effective_trades(db.trades()),
+    db.manager_clubs(), names=None, season_data=engine.season())
+check("the match centre is the fixture the round already has",
+      (_mc["home"]["key"], _mc["away"]["key"], _mc["home_score"], _mc["away_score"]),
+      (_fix["home_key"], _fix["away_key"], _fix["home_score"], _fix["away_score"]))
+# The ratings add up to the scoreline. If they ever stop doing that, one of
+# the two views is lying and a manager has no way of telling which.
+check("and each side's ratings add up to that side's score",
+      (_mc["home"]["total"], _mc["away"]["total"]),
+      (_mc["home_score"], _mc["away_score"]))
+# Either side's key finds the same fixture: a manager following a link from
+# their own page should land on the match, not on a 404 for being away.
+_away_mc = engine.match_centre(
+    _mcgw, _fix["away_key"], db.all_lineups(),
+    db.transactions() + engine.effective_trades(db.trades()),
+    db.manager_clubs(), names=None, season_data=engine.season())
+check("either side of a fixture opens the same match",
+      (_away_mc["home"]["key"], _away_mc["away"]["key"]),
+      (_mc["home"]["key"], _mc["away"]["key"]))
+check("a manager who is not in the league has no match",
+      engine.match_centre(
+          _mcgw, "NOPE", db.all_lineups(), [], db.manager_clubs(),
+          names=None, season_data=engine.season()), None)
+check("and nor does a round that was never played",
+      engine.match_centre(
+          999, _fix["home_key"], db.all_lineups(), [], db.manager_clubs(),
+          names=None, season_data=engine.season()), None)
+
+# Every event named has to belong to a player who was actually in that
+# eleven. Naming a goal for somebody on the other side, or on the bench of a
+# third team, is the one mistake this screen could make that nobody would
+# spot from the score.
+_named = {e["name"] for e in _mc["home"]["events"]}
+_played = {p["name"] for _slot, ps in _mc["home"]["lines"] for p in ps}
+check("every event belongs to somebody in that eleven", sorted(_named - _played), [])
+
+_mcpage = wv.get(f"/match/{_mcgw}/{_fix['home_key']}")
+check("the match page opens", _mcpage.status_code, 200)
+_mchtml = _mcpage.text
+check_true("and carries both sides", _mc["home"]["team"] in _mchtml
+           and _mc["away"]["team"] in _mchtml)
+check_true("with both views on it, not one",
+           'data-panel="events"' in _mchtml and 'data-panel="ratings"' in _mchtml)
+# Without scripting there is nothing to switch with, so the second view must
+# not be left hidden behind a tab that cannot be clicked.
+check_true("and the second view is not stranded without scripting",
+           ".panelblock[hidden] { display: block; }" in _mchtml)
+check("a lower-case key is the same match",
+      wv.get(f"/match/{_mcgw}/{_fix['home_key'].lower()}").status_code, 200)
+check("a key that is nobody's is a 404",
+      wv.get(f"/match/{_mcgw}/NOPE").status_code, 404)
+check("and so is a round nobody played", wv.get(f"/match/999/{_fix['home_key']}").status_code, 404)
+
+# The old screen is a choice, not the default: the page arrives in the house
+# style, carries the button, and carries the other screen hidden behind it.
+check_true("the page arrives in the house style",
+           'class="mc" id="mc"' in _mchtml)
+check_true("and carries the button that changes it", 'id="skinbtn"' in _mchtml)
+check_true("the old screen is on the page, out of the way",
+           '<div id="cm" hidden>' in _mchtml)
+check_true("with its own window, tabs and status bar",
+           all(s in _mchtml for s in ("cmwin", "cmtitle", "cmtabs", "cmstatus")))
+
+# Everything the old screen draws has to be served, or it is a grey box in
+# a modern typeface. The stylesheet is only pulled in on this page.
+check_true("its stylesheet is asked for here", "/static/retro.css" in _mchtml)
+check("and served", wv.get("/static/retro.css").status_code, 200)
+check_true("but not dragged onto every other page",
+           "/static/retro.css" not in wv.get("/table").text)
+_retro_css = wv.get("/static/retro.css").text
+_fonts = re.findall(r'url\("(/static/retro/[^"]+)"', _retro_css)
+check("the bitmap face is two files", len(_fonts), 2)
+check_true("and both are served",
+           all(wv.get(f).status_code == 200 for f in _fonts),
+           ", ".join(f"{f} -> {wv.get(f).status_code}" for f in _fonts
+                     if wv.get(f).status_code != 200))
+# Redistributing that face is conditional on shipping its licence with it.
+check("the font's licence ships beside it",
+      wv.get("/static/retro/FONT-LICENCE.txt").status_code, 200)
+check("and the readme its licence insists on",
+      wv.get("/static/retro/FONT-README.txt").status_code, 200)
+# Every club a player can have needs a kit, or that row shows a grey one.
+_kitted = set(re.findall(r'\.cmkit\[data-club="(\w+)"\]', _retro_css))
+_clubs = {c["short"] for c in engine.clubs().values() if c.get("short")}
+check("every club in the league has a kit", sorted(_clubs - _kitted), [])
+check("and no kit belongs to a club that is not in it", sorted(_kitted - _clubs), [])
+
+# The facing block of statistics. Each row is the two elevens' totals of one
+# thing, so the two sides' numbers must be the ones those elevens actually
+# recorded — not each other's, and not the whole league's.
+_goals = next(r for r in _mc["tally"] if r["label"] == "Goals")
+check("the statistics block counts that eleven and no other",
+      (_goals["home"], _goals["away"]),
+      (sum(e["count"] for e in _mc["home"]["events"] if e["kind"] == "goals_scored"),
+       sum(e["count"] for e in _mc["away"]["events"] if e["kind"] == "goals_scored")))
+check_true("and the bar under each row splits the two of them",
+           all(r["share"] == (round(100 * r["home"] / (r["home"] + r["away"]))
+                              if r["home"] + r["away"] else 50)
+               for r in _mc["tally"]))
+# A round with nothing in it at all would divide by zero rather than sit at
+# half, which is the one way this arithmetic can fail.
+check("a row nobody scored in sits in the middle",
+      [r["share"] for r in _mc["tally"] if r["home"] == 0 and r["away"] == 0]
+      or [50], [50])
+
+# The match belongs to the Table, the way a whole round does.
+check("a match belongs to the table",
+      tab_on(wv.get(f"/match/{_mcgw}/{_fix['home_key']}").text), ["/table"])
+
+# The way in. A score on a round that has been played is the link; one that
+# has not been played is not a link at all, because there is no match yet.
+_rnd_html = wv.get(f"/gameweek/{_mcgw}").text
+_links = re.findall(r'<a class="score" href="(/match/[^"]+)"', _rnd_html)
+check("every fixture on the round is a way into its match",
+      len(_links), len(engine.season()["rounds"][0]["matches"]))
+check_true("and every one of them opens",
+           all(wv.get(h).status_code == 200 for h in _links),
+           ", ".join(f"{h} -> {wv.get(h).status_code}" for h in _links
+                     if wv.get(h).status_code != 200))
+_table_html = wv.get("/table").text
+check_true("the table's played rounds are ways in too",
+           f'href="/match/{_mcgw}/{_fix["home_key"]}"' in _table_html)
+_all_rounds = engine.fixture_list(engine.season()["rounds"])
+check("and a round with no football behind it is not a link at all",
+      len(re.findall(r'<div class="score">v</div>', _table_html)),
+      sum(len(r["matches"]) for r in _all_rounds if not r["played"]))
+
 print()
 check_true("the working database was never touched",
            db.DB_PATH.parent == _SANDBOX, str(db.DB_PATH))

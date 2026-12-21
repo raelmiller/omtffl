@@ -1,0 +1,168 @@
+{#- The match centre as the old management games drew it: one window on a
+    grey desktop, a title bar, a tab strip cut into the frame, two sunken
+    list boxes facing each other and a status bar along the foot.
+
+    This is a second rendering of the SAME payload the modern view uses, not
+    a restyling of it — the furniture is different enough that sharing one
+    markup tree would compromise both. Nothing here computes anything: every
+    number on the screen came off `engine.match_centre`.
+
+    Everything is laid out at a fixed 980px, the way a screen built for a
+    1024×768 desktop was, and scaled down bodily on a narrow device rather
+    than reflowed. Reflowing it would be the one thing that stops it being
+    the thing it is copying. -#}
+<div class="cmstage">
+<div class="cmwin">
+
+  <div class="cmtitle">
+    <span class="cmt">{{ game.home.team }} v {{ game.away.team }}</span>
+    <span class="cmbtns"><i>_</i><i>□</i><i>×</i></span>
+  </div>
+
+  <div class="cmframe">
+
+    {#- The scoreline band. -#}
+    <div class="cmscore">
+      <span class="cmside h">
+        <span class="cmname">{{ game.home.team }}</span>
+        <span class="cmwho">{{ game.home.key }}</span>
+      </span>
+      <span class="cmfig{{ ' w' if game.home_score > game.away_score }}">{{ game.home_score }}</span>
+      <span class="cmdash">&ndash;</span>
+      <span class="cmfig{{ ' w' if game.away_score > game.home_score }}">{{ game.away_score }}</span>
+      <span class="cmside a">
+        <span class="cmname">{{ game.away.team }}</span>
+        <span class="cmwho">{{ game.away.key }}</span>
+      </span>
+    </div>
+    <div class="cmwhen">
+      {{ game.name }} &nbsp;&middot;&nbsp;
+      {% if game.state == 'final' %}Full time{% else %}{{ game.state|title }}{% endif %}
+      &nbsp;&middot;&nbsp; {{ game.played }} of {{ game.of }} matches played
+    </div>
+
+    {#- The tab strip, cut into the frame rather than sitting above it. -#}
+    <div class="cmtabs" id="cmtabs" role="tablist">
+      <a class="cmtab on" href="#cm-overview" data-cmpanel="overview">Overview</a>
+      <a class="cmtab" href="#cm-ratings" data-cmpanel="ratings">Player ratings</a>
+    </div>
+
+    {#- ── Overview ──────────────────────────────────────────────────── #}
+    <div class="cmpanel" id="cm-overview" data-cmpanel="overview">
+      <div class="cmcols">
+
+        <div class="cmbox">
+          <div class="cmhead">Match events</div>
+          <div class="cmlist">
+            {% for side in (game.home, game.away) %}
+            <div class="cmsub">{{ side.team }}</div>
+            {% if side.events %}
+              {% for e in side.events %}
+              <div class="cmrow ev {{ e.kind }}">
+                <span class="cmkit" data-club="{{ e.club }}"></span>
+                <span class="cmpl">{{ e.name }}</span>
+                <span class="cmcl">{{ e.club }}</span>
+                <span class="cmdid">{% if e.count > 1 %}{{ e.count }}&times; {% endif %}{{ e.what }}</span>
+              </div>
+              {% endfor %}
+            {% else %}
+              <div class="cmrow none">Nothing from this eleven</div>
+            {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="cmbox">
+          <div class="cmhead">Match statistics</div>
+          <div class="cmlist">
+            {% for r in game.tally %}
+            <div class="cmstat">
+              <span class="v l{{ ' w' if r.lead == 'home' }}">{{ r.home }}</span>
+              <span class="mid">
+                <span class="lab">{{ r.label }}</span>
+                <span class="bar"><i class="h" style="width: {{ r.share }}%"></i><i
+                  class="a" style="width: {{ 100 - r.share }}%"></i></span>
+              </span>
+              <span class="v r{{ ' w' if r.lead == 'away' }}">{{ r.away }}</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+      </div>
+
+      {#- Where the possession bar went. There is no possession in the data,
+          and no clock either, so this is the nearest honest thing: how the
+          last matches to finish split between the two elevens. -#}
+      {% if game.momentum %}
+      <div class="cmposs">
+        <span class="pc l">{{ game.momentum.home_share }}%</span>
+        <span class="pbar">
+          <i class="h" style="width: {{ game.momentum.home_share }}%"></i><i
+             class="a" style="width: {{ game.momentum.away_share }}%"></i>
+        </span>
+        <span class="pc r">{{ game.momentum.away_share }}%</span>
+        <span class="plab">Momentum &mdash; the last
+          {{ game.momentum.matches }} match{{ '' if game.momentum.matches == 1 else 'es' }}
+          to finish, {{ game.momentum.home }}&ndash;{{ game.momentum.away }}</span>
+      </div>
+      {% endif %}
+    </div>
+
+    {#- ── Player ratings ────────────────────────────────────────────── #}
+    <div class="cmpanel" id="cm-ratings" data-cmpanel="ratings" hidden>
+      <div class="cmcols">
+        {% for side in (game.home, game.away) %}
+        <div class="cmbox">
+          <div class="cmhead">{{ side.team }} <span class="cmwho">{{ side.key }}</span></div>
+          <div class="cmcolhead">
+            <span class="c-pos">Pos</span><span class="c-kit"></span>
+            <span class="c-name">Player</span><span class="c-club">Club</span>
+            <span class="c-min">Min</span><span class="c-pts">Pts</span>
+          </div>
+          <div class="cmlist">
+            {% for slot, players in side.lines %}
+              {% for p in players %}
+              <div class="cmrow pl">
+                <span class="c-pos">{{ p.position }}</span>
+                <span class="c-kit"><span class="cmkit" data-club="{{ p.club }}"></span></span>
+                <span class="c-name">{{ p.name }}</span>
+                <span class="c-club">{{ p.club }}</span>
+                <span class="c-min">{{ p.minutes }}</span>
+                <span class="c-pts{{ ' good' if p.points >= 6 }}{{ ' bad' if p.points < 0 }}">{{ p.points }}</span>
+              </div>
+              {% endfor %}
+            {% endfor %}
+            {#- "sub" on its own is a site-wide class with a size of its
+                own, so these rows carry a name nothing else answers to. -#}
+            {% for s in side.subs %}
+            <div class="cmrow pl came">
+              <span class="c-pos">Sub</span>
+              <span class="c-kit"></span>
+              <span class="c-name">{{ s.on }} <span class="for">for {{ s.off }}</span></span>
+              <span class="c-club"></span>
+              <span class="c-min"></span>
+              <span class="c-pts">{{ s.points }}</span>
+            </div>
+            {% endfor %}
+          </div>
+          <div class="cmtot">
+            <span>{% if side.boost %}With boost{% elif side.adjustment %}After trades{% else %}Total{% endif %}</span>
+            <span>{{ side.total }}</span>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cmstatus">
+    <span>Deadline <time data-when="{{ game.deadline }}">{{ game.deadline }}</time></span>
+    <span>{{ game.played }} of {{ game.of }} matches</span>
+    <span>League average {{ game.average }}</span>
+    <span>Highest {{ game.high }}</span>
+  </div>
+
+</div>
+</div>

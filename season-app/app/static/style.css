@@ -573,6 +573,11 @@ tr.missed .pill { border-color: var(--warn); color: var(--warn); }
   border: 1px solid var(--border); border-radius: 4px; background: var(--surface-2);
   color: var(--text-2);
 }
+/* The scoreline doubles as the way into the match centre. */
+.match a.score { text-decoration: none; }
+.match a.score:hover {
+  border-color: var(--accent); color: var(--text); text-decoration: none;
+}
 .match .name { font-weight: 600; font-size: .88rem; color: var(--text-2); }
 .match .won { color: var(--text); }
 .match a.name:hover { color: var(--accent); }
@@ -1438,3 +1443,118 @@ td.team .pn.tappable { font-weight: 600; }
   border: 1px solid var(--border); border-radius: 6px; padding: .45rem .6rem;
   resize: vertical;
 }
+
+/* ── The match centre ────────────────────────────────── */
+/* A scoreline in the manner of the old match screens: two sides facing each
+   other across the figures, the leader carrying the weight. */
+.scoreline {
+  display: grid; grid-template-columns: 1fr auto auto 1fr; align-items: center;
+  gap: .5rem; padding: .8rem 1rem;
+}
+.sline { display: flex; flex-direction: column; gap: .15rem; text-decoration: none; min-width: 0; }
+.sline.home { align-items: flex-start; }
+.sline.away { align-items: flex-end; text-align: right; }
+.sline:hover { text-decoration: none; }
+.sline .sname {
+  font-weight: 600; font-size: 1rem; color: var(--text);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%;
+}
+.sline.won .sname { color: var(--accent); }
+.sfig {
+  font-family: var(--mono); font-size: 2rem; font-weight: 600; line-height: 1;
+  color: var(--muted); padding: 0 .5rem; font-variant-numeric: tabular-nums;
+}
+.sfig.won { color: var(--accent); }
+
+/* Two squads facing each other, as the ratings screen has them. One column
+   on a phone: side by side at that width is two columns of nothing. */
+.twoup { display: grid; grid-template-columns: 1fr; }
+.sidecol { padding: .6rem .8rem; min-width: 0; }
+.sidecol + .sidecol { border-top: 1px solid var(--border); }
+@media (min-width: 40rem) {
+  .twoup { grid-template-columns: 1fr 1fr; }
+  .sidecol + .sidecol { border-top: none; border-left: 1px solid var(--border); }
+}
+.sidehead {
+  font-weight: 600; font-size: .9rem; padding-bottom: .4rem; margin-bottom: .3rem;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* An event: who, and what they did. The kind carries the colour, since
+   there is no minute to carry the meaning. */
+.mevent { display: flex; align-items: baseline; gap: .5rem; padding: .3rem 0; }
+.mevent .ename { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mevent .ewhat {
+  font-family: var(--mono); font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .08em; color: var(--muted); white-space: nowrap;
+}
+.mevent.goals_scored .ewhat { color: var(--accent); }
+
+/* The club, and who a substitute came on for, ride quietly behind the name. */
+.mevent .pclub, .prow .pclub {
+  margin-left: .4rem; color: var(--muted);
+  font-family: var(--mono); font-size: .66rem; text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.mevent.red_cards .ewhat, .mevent.own_goals .ewhat,
+.mevent.penalties_missed .ewhat { color: var(--warn); }
+
+/* One player and what they scored. */
+.prow { display: flex; align-items: baseline; gap: .5rem; padding: .22rem 0; font-size: .9rem; }
+.prow .n {
+  font-family: var(--mono); font-size: .6rem; color: var(--muted);
+  width: 2.1rem; flex: none; text-transform: uppercase;
+}
+.prow .pname { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.prow .ppts {
+  font-family: var(--mono); font-variant-numeric: tabular-nums;
+  width: 2.2rem; text-align: right; flex: none;
+}
+.prow.sub .pname, .prow.sub .ppts { color: var(--muted); }
+.prow.tot { border-top: 1px solid var(--border); margin-top: .35rem; padding-top: .45rem; }
+
+/* Momentum, where a possession bar would be: the share of the points from
+   the last matches to finish. */
+.mo { padding: .7rem .9rem; }
+.mobar {
+  display: flex; height: 10px; border-radius: 999px; overflow: hidden;
+  background: var(--surface-2);
+}
+/* Two tones that stay apart in both themes: in the dark one the accent and
+   the fill are the same colour, so the away share takes the ink instead. */
+.mobar .mohome { background: var(--accent); }
+.mobar .moaway { background: var(--text-2); }
+.moline {
+  display: flex; justify-content: space-between; gap: .6rem; margin-top: .45rem;
+  font-family: var(--mono); font-size: .68rem; color: var(--text);
+}
+.moline .dim { color: var(--muted); text-align: center; }
+/* On a phone the three readings crush into each other, so the kick-off drops
+   under the two shares, and the long team names get a second line. */
+@media (max-width: 30rem) {
+  .moline { display: grid; grid-template-columns: 1fr 1fr; row-gap: .3rem; }
+  .moline span:last-child { text-align: right; }
+  .moline .dim { order: 3; grid-column: 1 / -1; text-align: left; }
+  .scoreline { padding: .7rem .8rem; gap: .35rem; }
+  .sline .sname { white-space: normal; overflow: visible; line-height: 1.2; }
+  .sfig { font-size: 1.6rem; padding: 0 .3rem; }
+}
+
+/* The button that changes the skin sits at the end of the view chips. */
+.mcbar { display: flex; align-items: center; gap: .6rem; }
+.mcbar .gwrail { flex: 1; min-width: 0; }
+.skinbtn {
+  flex: none; cursor: pointer; margin-bottom: .35rem;
+  font-family: var(--mono); font-size: .66rem; text-transform: uppercase;
+  letter-spacing: .1em; padding: .34rem .6rem; border-radius: 6px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+}
+.skinbtn:hover { border-color: var(--accent); color: var(--text); }
+
+/* The button that swaps in the old screen stands on its own once that
+   screen is showing, because the chips it normally sits beside are gone.
+   The page column is a flex column, so a child of it is stretched to the
+   full width unless it says otherwise — hence align-self rather than
+   display, which a flex item has blockified out from under it anyway. */
+.skinbtn.loose { align-self: flex-start; width: auto; margin: 0; }

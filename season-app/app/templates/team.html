@@ -28,6 +28,7 @@ document.querySelectorAll('[data-player]').forEach(el =>
     {% else %}{{ 'drew with' if over else 'level with' }}{% endif %}
     <a href="/team/{{ opponent.key }}/{{ detail.gameweek }}">{{ opponent.team }}</a><span class="mgr">{{ opponent.key }}</span>
     {{ detail.total }}&ndash;{{ opponent.total }}
+    &middot; <a href="/match/{{ detail.gameweek }}/{{ detail.key }}">match centre</a>
   {% endif %}
 </p>
 {#- A pick rolls over until it is changed, so carrying one forward is the

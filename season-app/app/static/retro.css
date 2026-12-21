@@ -1,0 +1,317 @@
+/* THE MATCH CENTRE, AS IT WAS DRAWN IN 2001
+   =========================================
+   A second skin for /match, loaded only on that page. It is not a restyling
+   of the modern view — it is its own markup (_match_retro.html) laid out the
+   way a football management game of the period laid out a match screen: one
+   window on a grey desktop, a title bar, tabs cut into the frame, two sunken
+   list boxes facing each other, a status bar along the foot.
+
+   Three things make the period rather than the colours:
+
+     1. A FIXED STAGE. The whole screen is built at 980px and scaled bodily
+        on a narrow device, never reflowed. Reflowing is exactly what those
+        screens could not do, so reflowing it would stop it being the thing
+        it copies — the one real cost is that it does not become a phone
+        layout, it becomes a small version of a desktop one.
+     2. A BITMAP TYPEFACE at 11px with smoothing off. Anti-aliased text at
+        any size reads as modern however grey the panel behind it is.
+     3. BEVELS, NOT SHADOWS. Every edge is two hard pixels, one lit and one
+        shaded. Nothing here has a radius or a blur.
+
+   The typeface is "MS Sans Serif" by lou, from FontStruct, under CC BY-SA
+   3.0 — see FONT-LICENCE.txt and FONT-README.txt beside the font files,
+   which the licence requires to be distributed with it.
+
+   The palette sits in one block below so it can be re-tuned against a
+   reference screenshot without touching anything else. */
+
+@font-face {
+  font-family: "Retro Sans";
+  src: url("/static/retro/ms_sans_serif.woff2") format("woff2");
+  font-weight: normal; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Retro Sans";
+  src: url("/static/retro/ms_sans_serif_bold.woff2") format("woff2");
+  font-weight: bold; font-style: normal; font-display: swap;
+}
+
+.cmstage {
+  /* ── The palette ──────────────────────────────────────────────── */
+  --face:  #C6C3B4;   /* the desktop and the window face */
+  --face2: #BCB8A7;   /* a heading strip on that face */
+  --lit:   #F2F0E6;   /* the lit side of every bevel */
+  --shade: #6F6B5A;   /* the shaded side of every bevel */
+  --sunk:  #DFDDD2;   /* inside a list box */
+  --band:  #D2CFC2;   /* every other row in one */
+  --ink:   #16170F;
+  --dim:   #5C5847;
+  --title: #223C63;   /* the title bar, and the away side of a bar */
+  --title2:#3A5C8C;
+  --tink:  #F4F2E8;
+  --good:  #1C5E20;   /* a goal, a lead, a big score */
+  --bad:   #8E1F1A;   /* a card, an own goal */
+  --home:  #1C5E20;   /* the two sides, wherever they face each other */
+  --away:  #223C63;
+
+  font-family: "Retro Sans", Tahoma, Verdana, Geneva, sans-serif;
+  font-size: 11px; line-height: 1.45; color: var(--ink);
+  -webkit-font-smoothing: none; -moz-osx-font-smoothing: unset;
+  text-rendering: optimizeSpeed;
+  /* The stage never changes width; a narrow screen shrinks the whole thing.
+     --cmscale is set by the page from the space actually available. */
+  width: 980px; transform-origin: top left;
+  transform: scale(var(--cmscale, 1));
+  margin-bottom: calc((var(--cmscale, 1) - 1) * 100%);
+}
+.cmstage * { box-sizing: border-box; }
+.cmstage a { text-decoration: none; color: inherit; }
+
+/* The window. A raised face: lit on the top and left, shaded below and
+   right, with a second hairline inside it. */
+.cmwin {
+  background: var(--face);
+  border: 2px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+  padding: 2px;
+}
+.cmtitle {
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(to right, var(--title), var(--title2));
+  color: var(--tink); font-weight: bold; padding: 3px 4px 3px 6px;
+  letter-spacing: .02em;
+}
+.cmbtns { display: flex; gap: 2px; }
+.cmbtns i {
+  font-style: normal; width: 16px; height: 14px; line-height: 12px;
+  text-align: center; background: var(--face); color: var(--ink);
+  border: 1px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+}
+.cmframe { padding: 6px; }
+
+/* ── The scoreline band ──────────────────────────────────────────── */
+.cmscore {
+  display: grid; grid-template-columns: 1fr auto auto auto 1fr;
+  align-items: center; gap: 8px; padding: 8px 10px;
+  background: var(--sunk);
+  border: 2px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.cmside { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.cmside.a { justify-content: flex-end; }
+.cmname {
+  font-size: 15px; font-weight: bold;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.cmwho {
+  color: var(--dim); font-size: 10px; letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.cmfig { font-size: 26px; font-weight: bold; color: var(--dim); }
+.cmfig.w { color: var(--ink); }
+.cmdash { font-size: 20px; color: var(--dim); }
+.cmwhen { padding: 4px 2px 7px; color: var(--dim); }
+
+/* ── The tab strip, cut into the frame ───────────────────────────── */
+.cmtabs { display: flex; gap: 2px; position: relative; top: 2px; }
+.cmtab {
+  padding: 3px 14px 4px; background: var(--face2); cursor: pointer;
+  border: 2px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+  border-bottom: 0;
+}
+.cmtab.on {
+  background: var(--face); font-weight: bold; padding-bottom: 6px;
+  position: relative; z-index: 2;
+}
+.cmpanel {
+  border: 2px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+  padding: 8px; background: var(--face);
+}
+
+/* ── Two boxes facing each other ─────────────────────────────────── */
+/* The two boxes are one height whatever is in them, the way a pair of
+   panes on a fixed screen always was. */
+.cmcols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: stretch; }
+.cmbox { min-width: 0; display: flex; flex-direction: column; }
+.cmbox .cmlist { flex: 1; }
+.cmhead {
+  background: linear-gradient(to right, var(--title), var(--title2));
+  color: var(--tink); font-weight: bold; padding: 2px 6px;
+  display: flex; align-items: baseline; justify-content: space-between;
+}
+.cmhead .cmwho { color: #A9BBD6; }
+.cmcolhead {
+  display: grid; grid-template-columns: 30px 14px 1fr 34px 30px 30px;
+  gap: 4px; padding: 2px 6px; background: var(--face2);
+  border-bottom: 1px solid var(--shade);
+  color: var(--dim); text-transform: uppercase; font-size: 10px;
+  letter-spacing: .04em;
+}
+.cmcolhead .c-min, .cmcolhead .c-pts { text-align: right; }
+.cmlist {
+  background: var(--sunk);
+  border: 2px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+
+/* A row in a list box. */
+.cmrow { padding: 2px 6px; }
+.cmrow.pl {
+  display: grid; grid-template-columns: 30px 14px 1fr 34px 30px 30px;
+  gap: 4px; align-items: center;
+}
+.cmrow.pl:nth-of-type(even) { background: var(--band); }
+.cmrow .c-pos { color: var(--dim); text-transform: uppercase; font-size: 10px; }
+.cmrow .c-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cmrow .c-club { color: var(--dim); font-size: 10px; }
+.cmrow .c-min, .cmrow .c-pts { text-align: right; }
+.cmrow .c-pts { font-weight: bold; }
+.cmrow .c-pts.good { color: var(--good); }
+.cmrow .c-pts.bad { color: var(--bad); }
+.cmrow.came { color: var(--dim); }
+.cmrow.came .c-pts { font-weight: normal; }
+.cmrow.came .for { font-size: 10px; }
+.cmrow.none { color: var(--dim); padding: 4px 6px; }
+
+/* An event row: who, which club, and what they did. */
+.cmrow.ev {
+  display: grid; grid-template-columns: 14px 1fr auto auto;
+  gap: 6px; align-items: center;
+}
+.cmrow.ev:nth-of-type(even) { background: var(--band); }
+.cmrow.ev .cmcl { color: var(--dim); font-size: 10px; }
+.cmrow.ev .cmdid {
+  text-transform: uppercase; font-size: 10px; letter-spacing: .04em;
+  color: var(--dim);
+}
+.cmrow.ev.goals_scored .cmdid { color: var(--good); font-weight: bold; }
+.cmrow.ev.red_cards .cmdid, .cmrow.ev.own_goals .cmdid,
+.cmrow.ev.penalties_missed .cmdid { color: var(--bad); font-weight: bold; }
+/* A side's name inside a list box, between its events. */
+.cmsub {
+  background: var(--face2); border-bottom: 1px solid var(--shade);
+  border-top: 1px solid var(--lit); padding: 2px 6px; font-weight: bold;
+  text-transform: uppercase; font-size: 10px; letter-spacing: .05em;
+}
+.cmsub:first-child { border-top: 0; }
+
+.cmtot {
+  display: flex; justify-content: space-between; padding: 3px 6px;
+  background: var(--face2); font-weight: bold;
+  border: 2px solid var(--lit);
+  border-top: 1px solid var(--shade);
+  border-left-color: var(--shade);
+}
+
+/* ── The statistics block ────────────────────────────────────────── */
+/* A number, a centred label with a bar under it, a number. The bar is the
+   split between the two sides, which is what the eye reads first. */
+.cmstat {
+  display: grid; grid-template-columns: 42px 1fr 42px; gap: 6px;
+  align-items: center; padding: 3px 6px;
+}
+.cmstat:nth-of-type(even) { background: var(--band); }
+.cmstat .v { text-align: center; }
+.cmstat .v.w { font-weight: bold; }
+.cmstat .v.l.w { color: var(--home); }
+.cmstat .v.r.w { color: var(--away); }
+.cmstat .mid { display: block; min-width: 0; }
+.cmstat .lab {
+  display: block; text-align: center; color: var(--dim); font-size: 10px;
+  text-transform: uppercase; letter-spacing: .04em;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.cmstat .bar {
+  display: flex; height: 5px; margin-top: 2px;
+  border: 1px solid var(--shade); background: var(--sunk);
+}
+.cmstat .bar .h { background: var(--home); }
+.cmstat .bar .a { background: var(--away); }
+
+/* ── Where the possession bar was ────────────────────────────────── */
+.cmposs {
+  display: grid; grid-template-columns: 42px 1fr 42px;
+  gap: 8px; align-items: center; margin-top: 8px; padding: 7px 10px;
+  background: var(--sunk);
+  border: 2px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.cmposs .pc { font-weight: bold; text-align: center; }
+.cmposs .pc.l { color: var(--home); }
+.cmposs .pc.r { color: var(--away); }
+.cmposs .pbar {
+  display: flex; height: 14px; border: 1px solid var(--shade);
+  background: var(--face);
+}
+.cmposs .pbar .h { background: var(--home); }
+.cmposs .pbar .a { background: var(--away); }
+.cmposs .plab {
+  grid-column: 1 / -1; text-align: center; color: var(--dim); font-size: 10px;
+  text-transform: uppercase; letter-spacing: .04em;
+}
+
+/* ── The status bar ──────────────────────────────────────────────── */
+.cmstatus {
+  display: flex; gap: 2px; margin-top: 3px; color: var(--dim);
+}
+.cmstatus span {
+  padding: 2px 6px; background: var(--face);
+  border: 1px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.cmstatus span:first-child { flex: 1; }
+
+/* ── Kit colours ─────────────────────────────────────────────────── */
+/* Those screens put a kit beside every name. We hold the club for each
+   player, so this is twenty pairs of colours rather than twenty images —
+   nothing to fetch, nothing to licence, and it works offline. */
+.cmkit {
+  display: inline-block; width: 10px; height: 13px; vertical-align: -2px;
+  border: 1px solid var(--shade);
+  background: linear-gradient(to right,
+    var(--k1, #999) 0 35%, var(--k2, #ccc) 35% 65%, var(--k1, #999) 65%);
+}
+.cmkit[data-club="ARS"] { --k1: #EF0107; --k2: #FFFFFF; }
+.cmkit[data-club="AVL"] { --k1: #670E36; --k2: #95BFE5; }
+.cmkit[data-club="BHA"] { --k1: #0057B8; --k2: #FFFFFF; }
+.cmkit[data-club="BOU"] { --k1: #DA291C; --k2: #000000; }
+.cmkit[data-club="BRE"] { --k1: #E30613; --k2: #FFFFFF; }
+.cmkit[data-club="CHE"] { --k1: #034694; --k2: #FFFFFF; }
+.cmkit[data-club="COV"] { --k1: #78D0F3; --k2: #FFFFFF; }
+.cmkit[data-club="CRY"] { --k1: #1B458F; --k2: #C4122E; }
+.cmkit[data-club="EVE"] { --k1: #003399; --k2: #FFFFFF; }
+.cmkit[data-club="FUL"] { --k1: #FFFFFF; --k2: #000000; }
+.cmkit[data-club="HUL"] { --k1: #F18A00; --k2: #000000; }
+.cmkit[data-club="IPS"] { --k1: #3A64A3; --k2: #FFFFFF; }
+.cmkit[data-club="LEE"] { --k1: #FFFFFF; --k2: #1D428A; }
+.cmkit[data-club="LIV"] { --k1: #C8102E; --k2: #FFFFFF; }
+.cmkit[data-club="MCI"] { --k1: #6CABDD; --k2: #FFFFFF; }
+.cmkit[data-club="MUN"] { --k1: #DA291C; --k2: #FBE122; }
+.cmkit[data-club="NEW"] { --k1: #241F20; --k2: #FFFFFF; }
+.cmkit[data-club="NFO"] { --k1: #DD0000; --k2: #FFFFFF; }
+.cmkit[data-club="SUN"] { --k1: #EB172B; --k2: #FFFFFF; }
+.cmkit[data-club="TOT"] { --k1: #FFFFFF; --k2: #132257; }
+
+/* ── The way back out ────────────────────────────────────────────── */
+/* The button that returns you to the modern screen is the one piece of the
+   site still on show while the old one is up, so it wears the period too. */
+.skinbtn.loose {
+  font-family: "Retro Sans", Tahoma, Verdana, Geneva, sans-serif;
+  font-size: 11px; text-transform: none; letter-spacing: 0;
+  -webkit-font-smoothing: none;
+  padding: 3px 16px 4px; border-radius: 0;
+  background: #C6C3B4; color: #16170F;
+  border: 2px solid #6F6B5A;
+  border-top-color: #F2F0E6; border-left-color: #F2F0E6;
+}
+.skinbtn.loose:hover { background: #CFCCBD; color: #16170F; border-color: #6F6B5A;
+  border-top-color: #F2F0E6; border-left-color: #F2F0E6; }
+.skinbtn.loose:active {
+  border-color: #F2F0E6; border-top-color: #6F6B5A; border-left-color: #6F6B5A;
+}
+
+/* The retro view ignores the site's dark mode on purpose: those screens had
+   one appearance and that is the point of asking for them. */

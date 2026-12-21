@@ -384,6 +384,29 @@ def gameweek(request: Request, number: int):
     return templates.TemplateResponse("gameweek.html", ctx)
 
 
+@app.get("/match/{number}/{key}", response_class=HTMLResponse)
+def match_centre(request: Request, number: int, key: str):
+    """One head-to-head match, read two ways.
+
+    The round's own page lists every fixture; this is one of them opened up
+    — the two elevens with what each player scored, and separately what they
+    actually did. Both come off the round the table was scored from, so the
+    tabs cannot disagree with each other or with the score above them.
+    """
+    ctx = _context(request)
+    season = ctx["season"]
+    if not season.get("ready"):
+        raise HTTPException(404, "no season data yet")
+    game = engine.match_centre(
+        number, key.upper(), db.all_lineups(),
+        db.transactions() + engine.effective_trades(db.trades()),
+        db.manager_clubs(), names=ctx["names"], season_data=season)
+    if game is None:
+        raise HTTPException(404, "no such match")
+    ctx["game"] = game
+    return templates.TemplateResponse("match.html", ctx)
+
+
 def build():
     """Which code is actually running.
 

@@ -1,0 +1,272 @@
+{% extends "base.html" %}
+{% from "_info.html" import info %}
+{% block title %}{{ game.home.team }} v {{ game.away.team }} — Matchweek{% endblock %}
+{% block wrapclass %} wide{% endblock %}
+{% block heading %}{{ game.name }}{% endblock %}
+{% block subheading %}
+<p class="sub" id="mchead">
+  {% if game.state == 'final' %}Final{% else %}{{ game.state }}{% endif %}
+  &middot; {{ game.played }} of {{ game.of }} matches played
+</p>
+{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="/static/retro.css?v={{ asset_version }}">
+{% endblock %}
+
+{% block content %}
+
+{#- The screen is here twice, in two different sets of markup: the house
+    style, and the one that copies the old management games. The button
+    swaps which is shown, and the choice sticks on the device.
+
+    Two renderings rather than one wearing two skins because the furniture
+    genuinely differs — a fixed-width window with a title bar, tabs cut into
+    its frame and a status bar is not the modern page with different
+    colours. Both are built from the same `game`, so neither can say
+    anything the other does not. -#}
+<div class="mc" id="mc">
+
+{#- The scoreline, in the manner of the thing it is copying: two sides, the
+    score between them, the leader carrying the weight. -#}
+<section>
+  <div class="panel scoreline">
+    <a class="sline home {{ 'won' if game.home_score > game.away_score }}"
+       href="/team/{{ game.home.key }}/{{ game.gameweek }}">
+      <span class="sname">{{ game.home.team }}</span>
+      <span class="mgr">{{ game.home.key }}</span>
+    </a>
+    <span class="sfig {{ 'won' if game.home_score > game.away_score }}">{{ game.home_score }}</span>
+    <span class="sfig {{ 'won' if game.away_score > game.home_score }}">{{ game.away_score }}</span>
+    <a class="sline away {{ 'won' if game.away_score > game.home_score }}"
+       href="/team/{{ game.away.key }}/{{ game.gameweek }}">
+      <span class="sname">{{ game.away.team }}</span>
+      <span class="mgr">{{ game.away.key }}</span>
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="mcbar">
+    <nav class="gwrail" id="matchrail" aria-label="Which view">
+      <a class="gwchip wide on" href="#panel-events" data-panel="events">Match overview</a>
+      <a class="gwchip wide" href="#panel-ratings" data-panel="ratings">Player ratings</a>
+    </nav>
+    {#- Hidden without scripting, since nothing could switch it back. -#}
+    <button type="button" class="skinbtn" id="skinbtn" aria-pressed="false" hidden>
+      Retro</button>
+  </div>
+
+  {# ── What they did ─────────────────────────────────────────────────── #}
+  <div class="panelblock" id="panel-events" data-panel="events">
+    <div class="sechead">
+      <h2>What happened{% call info("Why there are no minutes", "whymins") %}
+      <span class="ip">FPL publishes no time for a goal or a card anywhere in
+      its data &mdash; only how many each player got. So these can be named and
+      counted, but not timed, and they are listed in order of kind rather than
+      of when they happened.</span>
+      {% endcall %}</h2>
+      <span class="eyebrow">goals, assists and cards</span>
+    </div>
+    <div class="panel twoup">
+      {% for side in (game.home, game.away) %}
+      <div class="sidecol">
+        <div class="sidehead">{{ side.team }}<span class="mgr">{{ side.key }}</span></div>
+        {% if side.events %}
+          {% for e in side.events %}
+          <div class="mevent {{ e.kind }}">
+            <span class="ename">{{ e.name }}<span class="pclub">{{ e.club }}</span></span>
+            <span class="ewhat">{% if e.count > 1 %}{{ e.count }} {% endif %}{{ e.what|lower }}</span>
+          </div>
+          {% endfor %}
+        {% else %}
+          <p class="note">Nothing from this eleven.</p>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+
+    {% if game.momentum %}
+    <div class="sechead">
+      <h2>Momentum</h2>
+      <span class="eyebrow">the last {{ game.momentum.matches }}
+        match{{ '' if game.momentum.matches == 1 else 'es' }} to finish</span>
+    </div>
+    <div class="panel mo">
+      <div class="mobar">
+        <span class="mohome" style="width: {{ game.momentum.home_share }}%"></span>
+        <span class="moaway" style="width: {{ game.momentum.away_share }}%"></span>
+      </div>
+      <div class="moline">
+        <span>{{ game.momentum.home_share }}% &middot; {{ game.momentum.home }} pts</span>
+        <span class="dim">kicked off
+          <time data-when="{{ game.momentum.at }}">{{ game.momentum.at }}</time></span>
+        <span>{{ game.momentum.away }} pts &middot; {{ game.momentum.away_share }}%</span>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+
+  {# ── Every player and what they scored ─────────────────────────────── #}
+  <div class="panelblock" id="panel-ratings" data-panel="ratings" hidden>
+    <div class="sechead">
+      <h2>Player ratings</h2>
+      <span class="eyebrow">the eleven that was scored</span>
+    </div>
+    <div class="panel twoup">
+      {% for side in (game.home, game.away) %}
+      <div class="sidecol">
+        <div class="sidehead">{{ side.team }}<span class="mgr">{{ side.key }}</span></div>
+        {% for slot, players in side.lines %}
+          {% for p in players %}
+          <div class="prow">
+            <span class="n">{{ p.position }}</span>
+            <span class="pname">{{ p.name }}<span class="pclub">{{ p.club }}</span></span>
+            <span class="ppts {{ 'up' if p.points >= 6 }}{{ ' down' if p.points < 0 }}">{{ p.points }}</span>
+          </div>
+          {% endfor %}
+        {% endfor %}
+        {% if side.subs %}
+          {% for s in side.subs %}
+          <div class="prow sub">
+            <span class="n">sub</span>
+            <span class="pname">{{ s.on }}<span class="pclub">for {{ s.off }}</span></span>
+            <span class="ppts">{{ s.points }}</span>
+          </div>
+          {% endfor %}
+        {% endif %}
+        <div class="prow tot">
+          <span class="n"></span>
+          <span class="pname">
+            {%- if side.boost %}With boost{% elif side.adjustment %}After trades{% else %}Total{% endif %}</span>
+          <span class="ppts"><b>{{ side.total }}</b></span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<p class="sub"><a href="/gameweek/{{ game.gameweek }}">&larr; Gameweek {{ game.gameweek }}</a>
+  &middot; <a href="/table">The table</a></p>
+
+</div>{#- /.mc -#}
+
+{#- The same match, drawn the way it would have been in 2001. Hidden until
+    asked for, and hidden outright without scripting, since there would be
+    no way back from it. -#}
+<div id="cm" hidden>{% include "_match_retro.html" %}</div>
+
+<noscript>
+  <style>
+    /* Nothing to switch with, so both views stand one under the other and
+       the old screen stays out of it altogether. */
+    .panelblock[hidden] { display: block; }
+    #matchrail, #skinbtn, #cm { display: none; }
+  </style>
+</noscript>
+
+<script>
+(() => {
+  const rail = document.getElementById('matchrail');
+  const panels = [...document.querySelectorAll('.panelblock')];
+  if (!rail || !panels.length) return;
+  function show(name) {
+    panels.forEach(p => { p.hidden = p.dataset.panel !== name; });
+    rail.querySelectorAll('.gwchip').forEach(c =>
+      c.classList.toggle('on', c.dataset.panel === name));
+  }
+  rail.addEventListener('click', ev => {
+    const chip = ev.target.closest('.gwchip');
+    if (!chip) return;
+    ev.preventDefault();
+    show(chip.dataset.panel);
+  });
+})();
+
+/* The old screen's own tabs, which live inside its frame. Switching one
+   changes how tall the window is, and the window is scaled, so the page
+   has to be measured again after it. */
+(() => {
+  const tabs = document.getElementById('cmtabs');
+  if (!tabs) return;
+  tabs.addEventListener('click', ev => {
+    const tab = ev.target.closest('.cmtab');
+    if (!tab) return;
+    ev.preventDefault();
+    document.querySelectorAll('.cmpanel').forEach(
+      p => { p.hidden = p.dataset.cmpanel !== tab.dataset.cmpanel; });
+    tabs.querySelectorAll('.cmtab').forEach(
+      t => t.classList.toggle('on', t === tab));
+    document.dispatchEvent(new CustomEvent('cm:resized'));
+  });
+})();
+
+/* Which screen you get. Two whole renderings rather than one restyled, so
+   the switch swaps them outright. The choice sticks on the device, the way
+   the light and dark switch does.
+
+   The old one is built at a fixed 980px and scaled to whatever room there
+   is, never reflowed — so this has to measure the space and set the scale,
+   and do it again whenever the window changes. A scaled element still
+   reserves its unscaled height, which is why the stage pulls the
+   difference back with a negative margin. */
+(() => {
+  const mc = document.getElementById('mc');
+  const cm = document.getElementById('cm');
+  const btn = document.getElementById('skinbtn');
+  const head = document.getElementById('mchead');
+  if (!mc || !cm || !btn) return;
+  const KEY = 'omtffl.matchskin';
+  const stage = cm.querySelector('.cmstage');
+  const WIDE = 980;
+
+  function fit() {
+    if (!stage || cm.hidden) return;
+    const room = cm.clientWidth;
+    if (!room) return;
+    const scale = Math.min(1, room / WIDE);
+    stage.style.setProperty('--cmscale', scale.toFixed(4));
+    // Scaling leaves the full height behind it, so take back what the
+    // shrink saved. Without this the page has a long empty tail.
+    stage.style.marginBottom =
+      (-(1 - scale) * stage.getBoundingClientRect().height / scale) + 'px';
+  }
+  // The bitmap face arrives after the first paint and changes every line
+  // height in the window, so the measurement has to happen again once it
+  // is in. A browser that cannot promise that just keeps the first one.
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  document.addEventListener('cm:resized', fit);
+
+  function wear(retro) {
+    mc.hidden = retro;
+    cm.hidden = !retro;
+    // The old screen carries its own heading in its title bar, so the
+    // page's one would be the fixture named twice.
+    if (head) head.closest('.pagehead').hidden = retro;
+    btn.setAttribute('aria-pressed', retro ? 'true' : 'false');
+    btn.textContent = retro ? 'Modern' : 'Retro';
+    // The button lives inside the modern view, so a retro screen needs it
+    // moved out where it can still be reached.
+    (retro ? cm.parentNode.insertBefore(btn, cm)
+           : document.querySelector('.mcbar').appendChild(btn));
+    btn.classList.toggle('loose', retro);
+    if (retro) fit();
+  }
+
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  wear(saved === 'retro');
+  btn.hidden = false;
+  btn.addEventListener('click', () => {
+    const retro = cm.hidden;
+    wear(retro);
+    try { localStorage.setItem(KEY, retro ? 'retro' : 'modern'); } catch (e) {}
+  });
+  addEventListener('resize', fit);
+  // The times inside the old screen are written by the same pass that
+  // writes them everywhere else.
+  document.dispatchEvent(new CustomEvent('page:rebound'));
+})();
+</script>
+{% endblock %}

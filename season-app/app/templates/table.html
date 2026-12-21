@@ -101,9 +101,12 @@
               <span class="name">{{ m.home }}</span><span class="mgr">{{ m.home_key }}</span>{{ marks(m.home_boost, m.home_move) }}
             {% endif %}
           </div>
-          <div class="score">
-            {% if round.played %}{{ m.home_score }} &ndash; {{ m.away_score }}{% else %}v{% endif %}
-          </div>
+          {% if round.played %}
+          <a class="score" href="/match/{{ round.gameweek }}/{{ m.home_key }}"
+             title="Into the match">{{ m.home_score }} &ndash; {{ m.away_score }}</a>
+          {% else %}
+          <div class="score">v</div>
+          {% endif %}
           <div class="away">
             {% if round.played %}
               <a class="name {% if m.away_score > m.home_score %}won{% endif %}"
