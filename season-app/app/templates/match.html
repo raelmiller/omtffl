@@ -12,6 +12,18 @@
 
 {% block head %}
 <link rel="stylesheet" href="/static/retro.css?v={{ asset_version }}">
+<script>
+// Decide which of the two screens is painted BEFORE the first paint, the
+// way the light and dark switch does. Doing it in the body instead shows
+// the modern page for a frame and then throws it away. The old screen is
+// what you get unless you have asked for the other one.
+(function () {
+  var want = "retro";
+  try { if (localStorage.getItem("omtffl.matchskin") === "modern") want = "modern"; }
+  catch (e) { /* private browsing — the old screen stands */ }
+  document.documentElement.dataset.matchskin = want;
+})();
+</script>
 {% endblock %}
 
 {% block content %}
@@ -220,9 +232,20 @@
   const KEY = 'omtffl.matchskin';
   const stage = cm.querySelector('.cmstage');
   const WIDE = 980;
+  // Below this the window is not a shrunken desktop screen: it is laid out
+  // for the width it has got, at the bitmap face's own size. The same query
+  // is in the stylesheet, and the two have to agree.
+  const NARROW = matchMedia('(max-width: 61rem)');
 
   function fit() {
     if (!stage || cm.hidden) return;
+    // On a phone the stylesheet owns the width, so clear anything a wider
+    // window left behind rather than scaling a layout that already fits.
+    if (NARROW.matches) {
+      stage.style.removeProperty('--cmscale');
+      stage.style.marginBottom = '';
+      return;
+    }
     const room = cm.clientWidth;
     if (!room) return;
     const scale = Math.min(1, room / WIDE);
@@ -239,6 +262,9 @@
   document.addEventListener('cm:resized', fit);
 
   function wear(retro) {
+    // The same attribute the head script set, so the stylesheet and the
+    // two elements never disagree about which screen is up.
+    document.documentElement.dataset.matchskin = retro ? 'retro' : 'modern';
     mc.hidden = retro;
     cm.hidden = !retro;
     // The old screen carries its own heading in its title bar, so the
@@ -256,7 +282,7 @@
 
   let saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  wear(saved === 'retro');
+  wear(saved !== 'modern');     // the old screen unless you asked otherwise
   btn.hidden = false;
   btn.addEventListener('click', () => {
     const retro = cm.hidden;

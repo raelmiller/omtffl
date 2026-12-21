@@ -27,9 +27,11 @@
         <span class="cmname">{{ game.home.team }}</span>
         <span class="cmwho">{{ game.home.key }}</span>
       </span>
-      <span class="cmfig{{ ' w' if game.home_score > game.away_score }}">{{ game.home_score }}</span>
+      {#- Named rather than counted: every child of this band is a span, so
+          :first-of-type picks the team name, not the figure. -#}
+      <span class="cmfig fh{{ ' w' if game.home_score > game.away_score }}">{{ game.home_score }}</span>
       <span class="cmdash">&ndash;</span>
-      <span class="cmfig{{ ' w' if game.away_score > game.home_score }}">{{ game.away_score }}</span>
+      <span class="cmfig fa{{ ' w' if game.away_score > game.home_score }}">{{ game.away_score }}</span>
       <span class="cmside a">
         <span class="cmname">{{ game.away.team }}</span>
         <span class="cmwho">{{ game.away.key }}</span>

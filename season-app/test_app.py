@@ -4565,13 +4565,20 @@ check("a key that is nobody's is a 404",
       wv.get(f"/match/{_mcgw}/NOPE").status_code, 404)
 check("and so is a round nobody played", wv.get(f"/match/999/{_fix['home_key']}").status_code, 404)
 
-# The old screen is a choice, not the default: the page arrives in the house
-# style, carries the button, and carries the other screen hidden behind it.
-check_true("the page arrives in the house style",
-           'class="mc" id="mc"' in _mchtml)
-check_true("and carries the button that changes it", 'id="skinbtn"' in _mchtml)
-check_true("the old screen is on the page, out of the way",
-           '<div id="cm" hidden>' in _mchtml)
+# Both screens ship in the markup and the choice is made in the browser, so
+# what the page can be asked here is that both are there, that the button
+# is, and that the old one is what you get unless you have said otherwise.
+check_true("both screens are on the page",
+           'class="mc" id="mc"' in _mchtml and '<div id="cm" hidden>' in _mchtml)
+check_true("and the button that swaps them", 'id="skinbtn"' in _mchtml)
+# Decided before the first paint, or the modern page shows for a frame and
+# is thrown away. Only an explicit "modern" turns the old screen off.
+check_true("the old screen is the default",
+           re.search(r'var want = "retro"', _mchtml) is not None)
+check_true("and only an explicit choice turns it off",
+           re.search(r'matchskin"\) === "modern"', _mchtml) is not None)
+check_true("which the stylesheet acts on before anything is painted",
+           'html[data-matchskin="retro"] #cm[hidden]' in wv.get("/static/retro.css").text)
 check_true("with its own window, tabs and status bar",
            all(s in _mchtml for s in ("cmwin", "cmtitle", "cmtabs", "cmstatus")))
 
@@ -4607,6 +4614,18 @@ check("the statistics block counts that eleven and no other",
       (_goals["home"], _goals["away"]),
       (sum(e["count"] for e in _mc["home"]["events"] if e["kind"] == "goals_scored"),
        sum(e["count"] for e in _mc["away"]["events"] if e["kind"] == "goals_scored")))
+# A phone gets a layout, not a shrunken desktop. The breakpoint is written
+# in two places — the stylesheet and the page's script — and they have to
+# be the same number or the window is laid out one way and scaled another.
+_narrow_css = re.findall(r"@media \(max-width: ([\d.]+rem)\)\s*\{\s*\n\s*\.cmstage",
+                         _retro_css)
+_narrow_js = re.findall(r"matchMedia\('\(max-width: ([\d.]+rem)\)'\)", _mchtml)
+check("the stylesheet and the script agree where a phone starts",
+      (_narrow_css, _narrow_js), (["61rem"], ["61rem"]))
+check_true("and below it the window is laid out rather than scaled",
+           re.search(r"@media \(max-width: 61rem\)[\s\S]*?\.cmstage\s*\{[^}]*"
+                     r"width:\s*100%;[^}]*transform:\s*none", _retro_css) is not None)
+
 check_true("and the bar under each row splits the two of them",
            all(r["share"] == (round(100 * r["home"] / (r["home"] + r["away"]))
                               if r["home"] + r["away"] else 50)

@@ -313,5 +313,58 @@
   border-color: #F2F0E6; border-top-color: #6F6B5A; border-left-color: #6F6B5A;
 }
 
+/* ── Which screen is painted ─────────────────────────────────────── */
+/* The head script sets this attribute from the saved choice before the
+   first paint, so neither screen flashes up and is thrown away. The page's
+   own script keeps it in step afterwards. */
+html[data-matchskin="retro"] #mc,
+html[data-matchskin="retro"] .pagehead { display: none; }
+html[data-matchskin="retro"] #cm[hidden] { display: block; }
+html[data-matchskin="modern"] #cm { display: none; }
+
+/* ── On a phone ──────────────────────────────────────────────────── */
+/* A 980px screen shrunk to a third of itself is faithful and unreadable.
+   Below this width the window stops being a scaled desktop and is laid out
+   for the width it has, at the bitmap face's OWN size — which is the size
+   that face was drawn for, so it comes out sharp rather than tiny. The
+   furniture is untouched: same bevels, same bars, same banded rows. Only
+   the two facing columns stop facing, because at 390px two columns of a
+   team sheet is two columns of nothing.
+
+   The media query is repeated in the page's script, and they must agree. */
+@media (max-width: 61rem) {
+  .cmstage {
+    width: 100%; transform: none; margin-bottom: 0 !important;
+  }
+  /* One column, so each squad and each box gets the whole width. */
+  .cmcols { grid-template-columns: 1fr; gap: 6px; }
+
+  /* The scoreline becomes a result the way a results list wrote one: a
+     side per row, its figure hard right. Three things fighting over 390px
+     across one line is how you get an ellipsis in a team's name. */
+  .cmscore {
+    grid-template-columns: 1fr auto; row-gap: 1px; padding: 7px 9px;
+  }
+  .cmscore .cmside.h { grid-area: 1 / 1; }
+  .cmscore .cmfig.fh { grid-area: 1 / 2; }
+  .cmscore .cmside.a { grid-area: 2 / 1; justify-content: flex-start; }
+  .cmscore .cmfig.fa { grid-area: 2 / 2; }
+  .cmscore .cmdash { display: none; }
+  .cmscore .cmside { align-items: baseline; }
+  .cmname { font-size: 14px; }
+  .cmfig { font-size: 22px; padding: 0; min-width: 2.2em; text-align: right; }
+
+  /* Tabs a thumb can hit. */
+  .cmtab { padding: 7px 16px 8px; }
+  .cmtab.on { padding-bottom: 10px; }
+
+  /* The status bar runs out of room long before the four readings do. */
+  .cmstatus { flex-wrap: wrap; }
+  .cmstatus span:first-child { flex: 1 0 100%; }
+
+  /* Nothing to gain from an empty events box as tall as the stats box. */
+  .cmbox .cmlist { flex: 0 1 auto; }
+}
+
 /* The retro view ignores the site's dark mode on purpose: those screens had
    one appearance and that is the point of asking for them. */
