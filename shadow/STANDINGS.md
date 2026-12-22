@@ -238,7 +238,7 @@ of the real season.
 
 ### Gameweek 16
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
