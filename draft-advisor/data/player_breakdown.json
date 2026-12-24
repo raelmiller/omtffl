@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-23T12:02:51Z",
+  "fpl_baked_at": "2026-12-24T12:12:23Z",
   "sales": 645,
   "unique_players": 391,
   "matched_to_fpl": 263
@@ -321,7 +321,7 @@
    "display": "Mateta",
    "position": "FWD",
    "current_club": "CRY",
-   "status": "d",
+   "status": "i",
    "last_season_points": 38,
    "xgi": "4.98",
    "penalties": true,
@@ -795,7 +795,7 @@
    "display": "Strand Larsen",
    "position": "FWD",
    "current_club": "CRY",
-   "status": "a",
+   "status": "d",
    "last_season_points": 40,
    "xgi": "3.17",
    "penalties": false,
@@ -2796,7 +2796,7 @@
    "display": "Chilwell",
    "position": "DEF",
    "current_club": "CRY",
-   "status": "d",
+   "status": "i",
    "last_season_points": 16,
    "xgi": "0.38",
    "penalties": false,
@@ -4530,7 +4530,7 @@
    "display": "Botman",
    "position": "DEF",
    "current_club": "NEW",
-   "status": "d",
+   "status": "a",
    "last_season_points": 29,
    "xgi": "0.46",
    "penalties": false,
