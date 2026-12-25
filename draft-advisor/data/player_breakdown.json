@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-24T12:12:23Z",
+  "fpl_baked_at": "2026-12-25T12:01:15Z",
   "sales": 645,
   "unique_players": 391,
   "matched_to_fpl": 263
@@ -2871,7 +2871,7 @@
    "display": "Smith Rowe",
    "position": "MID",
    "current_club": "FUL",
-   "status": "d",
+   "status": "a",
    "last_season_points": 3,
    "xgi": "0.08",
    "penalties": false,
@@ -4653,7 +4653,7 @@
    "display": "Davis",
    "position": "DEF",
    "current_club": "IPS",
-   "status": "d",
+   "status": "a",
    "last_season_points": 42,
    "xgi": "2.84",
    "penalties": false,
