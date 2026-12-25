@@ -744,6 +744,43 @@ footer {
 .savestate.ok { color: var(--accent); }
 .savestate.bad { color: var(--warn); }
 
+/* ── Changes you have not saved ───────────────────────── */
+/* A bar that only exists when there is something to say: the team on screen
+   differs from the team on record, or it has just stopped differing. It is
+   fixed rather than inline because the swap that makes it appear happens at
+   the bottom of the page on a phone, which is exactly where a message in
+   the normal flow would not be. Clear of the navigation bar, on the same
+   offset the explainer sheets use, so the two can never sit on top of it. */
+.savebar {
+  position: fixed; z-index: 16;
+  left: .75rem; right: .75rem; bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: .75rem;
+  padding: .6rem .7rem .6rem .9rem;
+  background: var(--surface); border: 1px solid var(--border-2);
+  border-left: 3px solid var(--amber); border-radius: 8px;
+  box-shadow: 0 -4px 30px rgba(16,24,32,.22);
+}
+.savebar[hidden] { display: none; }
+.savebartext {
+  flex: 1; min-width: 0; font-family: var(--mono); font-size: .74rem;
+  line-height: 1.35; color: var(--text-2);
+}
+.savebar .btn { flex: none; }
+/* Saved and refused are the two ends of it, and both have to read without
+   the colour: the words change, not just the edge. */
+.savebar.saved { border-left-color: var(--accent); }
+.savebar.saved .savebartext { color: var(--accent); }
+.savebar.bad { border-left-color: var(--warn); }
+.savebar.bad .savebartext { color: var(--warn); }
+@media (min-width: 34.0625rem) {
+  /* No fixed rail to clear, and a bar across a wide screen for one short
+     sentence is a lot of furniture: it sits in from the right instead. */
+  .savebar { left: auto; right: 1.25rem; bottom: 1.25rem; max-width: 26rem; }
+}
+@media (max-width: 34rem) {
+  .savebar { bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); }
+}
+
 /* The pitch keeps its own palette in both themes — a pitch is green whatever
    the rest of the page is doing. */
 .pitch {

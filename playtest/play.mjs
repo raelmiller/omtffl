@@ -215,6 +215,14 @@ async function main() {
     const page = await browser.newPage({ ...PHONE });
     const ctx = makeContext(page, stage, dir, shots);
 
+    // A page that throws may still look fine in a screenshot: the handler
+    // that did not run leaves no mark. Worth hearing about either way.
+    page.on("pageerror", e => ctx.broken("the page threw a JavaScript error",
+      `${e.message}. Whatever that handler was going to do did not happen.`));
+    page.on("console", m => {
+      if (m.type() === "error") ctx.note(`console error: ${m.text()}`);
+    });
+
     let error = null;
     try {
       await persona.run(ctx);

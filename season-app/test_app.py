@@ -268,6 +268,19 @@ stored = db.get_lineup("RM", gw["gameweek"])
 check("eleven are stored", len(stored["xi"]), 11)
 check("and four on the bench", len(stored["bench"]), 4)
 
+# The bar that says a team has been changed and not saved. Its behaviour is
+# the browser's job and is covered in playtest/ — what is checked here is
+# that the markup it needs is served at all, because the failure it guards
+# against is silent: a manager swaps someone in at the bottom of a phone
+# screen, nothing says anything, and they leave with the change unsaved.
+picker = signed.get("/declare").text
+check_true("the team sheet carries the unsaved-changes bar",
+           'id="unsaved"' in picker)
+check_true("with somewhere to put its wording", 'id="unsavedtext"' in picker)
+check_true("and a way to save from it", 'id="unsavedsave"' in picker)
+check_true("announced when it appears, not only when tabbed into",
+           'aria-live="polite"' in picker)
+
 two_keepers = by["GK"][:2] + by["DEF"][:3] + by["MID"][:4] + by["FWD"][:2]
 r = post(gw["gameweek"], two_keepers, [])
 check("two keepers is refused", r.status_code, 422)

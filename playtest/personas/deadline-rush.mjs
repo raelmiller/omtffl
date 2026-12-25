@@ -132,16 +132,35 @@ export default {
           "Two taps that the page lit up as a legal swap left the same " +
           "eleven on the pitch.");
       }
-      // The Apply button beside a suggested change says "Swapped — press
-      // Save team". Doing the same thing by hand is the commoner way and
-      // the one under time pressure, so it is worth knowing what it says.
+      // Having changed the team, is the manager told anywhere they can see
+      // that it is not saved? Anywhere counts — the status line, a bar, a
+      // note — but it has to be on the screen, not in the markup.
       const said = (await page.locator("#status").innerText()).trim();
-      if (!said) {
+      const bar = page.locator("#unsaved:visible");
+      const barSays = await bar.count()
+        ? (await bar.innerText()).trim().replace(/\s+/g, " ") : "";
+      ctx.note(`after the swap the status line says ${JSON.stringify(said)}` +
+               ` and the unsaved bar says ${JSON.stringify(barSays)}`);
+      if (!said && !barSays) {
         ctx.friction("a swap made by hand says nothing about saving",
-          "Tapping two players on the pitch swaps them and leaves the status " +
-          "line empty, while the Apply button beside a suggested change says " +
+          "Tapping two players on the pitch swaps them and says nothing " +
+          "anywhere, while the Apply button beside a suggested change says " +
           "\"Swapped — press Save team\". A manager in a hurry can make the " +
           "change, see it on the pitch, and leave without saving it.");
+      }
+      // The substitutes are at the bottom of a phone screen and Save team is
+      // at the top, so being told is only half of it: it has to be on screen
+      // beside the change, and there has to be something to press.
+      if (barSays) {
+        const where = await ctx.aboveFold(bar);
+        const canSave = await page.locator("#unsaved button:visible").count();
+        ctx.note(`the bar sits at y=${where?.y} of ${where?.fold} and ` +
+                 `${canSave ? "carries" : "does not carry"} a way to save`);
+        if (where && !where.visible) {
+          ctx.friction("the unsaved-changes bar is off screen",
+            `It sits at y=${where.y} on a ${where.fold}pt screen, so the ` +
+            `manager who needs it has to scroll to be warned.`);
+        }
       }
     }
     await ctx.shot("after-the-swap");

@@ -195,6 +195,24 @@ have someone else.</p>
   </div>
 
   <p class="sub"><a href="/table">&larr; The table</a> &middot; <a href="/account">Your sign-in</a></p>
+
+{#- Unsaved changes are the quiet failure on this page. The substitutes are
+    at the bottom of a phone screen and Save team is at the top, so a manager
+    can bring someone on, watch it happen on the pitch, and walk away with
+    the change sitting in a browser tab. Nothing told them: a swap made by
+    hand wrote nothing anywhere, while the Apply button beside a suggested
+    change did.
+
+    So this stands above the navigation for as long as the eleven on screen
+    is not the eleven on record, and says so when it is. It carries Save
+    rather than pointing at the button upstairs, because on the screen where
+    the change gets made that button is not on it. Last in the section so it
+    comes after the team in reading order; aria-live so it is announced when
+    it appears rather than only when somebody tabs into it. -#}
+<div id="unsaved" class="savebar" role="status" aria-live="polite" hidden>
+  <span id="unsavedtext" class="savebartext">Your changes are not saved yet</span>
+  <button type="button" id="unsavedsave" class="btn small">Save team</button>
+</div>
 </section>
 
 <script id="squad-data" type="application/json">{{ squad_json|safe }}</script>
@@ -216,6 +234,19 @@ have someone else.</p>
     if (!starting.includes(p.id) && !bench.includes(p.id)) bench.push(p.id);
   });
   let selected = null;
+
+  // What is on record, as a string to compare against. The eleven is a set —
+  // which row a player is drawn in is the formation talking, not a choice —
+  // but the bench is an order, because that order is who comes on first.
+  //
+  // Taken from the lists above rather than from `saved` directly: a squad
+  // that has never been picked arrives with everyone on the bench, and that
+  // arrangement is what the manager is looking at, so it is the thing their
+  // changes should be measured against.
+  const signature = () =>
+    starting.slice().sort((a, b) => a - b).join(',') + '|' + bench.join(',');
+  let onRecord = signature();
+  let saving = false;
 
   const counts = ids => ids.reduce((c, id) => (c[byId[id].position]++, c),
                                    { GK:0, DEF:0, MID:0, FWD:0 });
@@ -375,6 +406,7 @@ have someone else.</p>
     document.getElementById('save').disabled = !open || !!bad;
 
     paintAdvice();
+    paintSaveBar();
 
     const hint = document.getElementById('hint');
     if (!open) hint.textContent = 'This gameweek is locked.';
@@ -385,23 +417,73 @@ have someone else.</p>
     else hint.textContent = `${byId[selected].name} selected — tap a highlighted player to swap, or tap again to cancel.`;
   }
 
-  document.getElementById('save').addEventListener('click', async () => {
+  const bar = document.getElementById('unsaved');
+  const barText = document.getElementById('unsavedtext');
+  const barSave = document.getElementById('unsavedsave');
+  let settle = null;
+
+  function showBar(kind, text, offerSave) {
+    clearTimeout(settle);
+    bar.className = 'savebar' + (kind ? ' ' + kind : '');
+    barText.textContent = text;
+    barSave.hidden = !offerSave;
+    bar.hidden = false;
+  }
+
+  function paintSaveBar() {
+    // Mid-save, and for a few seconds after one, the bar is saying something
+    // the eleven on screen cannot tell it. Leave it alone.
+    if (saving) return;
+    if (!open) { bar.hidden = true; return; }
+    if (signature() === onRecord) { bar.hidden = true; return; }
+    const bad = illegal(starting);
+    // An illegal side cannot be saved, so offering the button would be a
+    // dead end — say which rule it breaks instead, in the same words the
+    // formation line uses.
+    if (bad) showBar('bad', `Not saved — ${bad}`, false);
+    else showBar('', 'Your changes are not saved yet', true);
+  }
+
+  async function saveTeam() {
     const status = document.getElementById('status');
+    saving = true;
     status.textContent = 'Saving…';
     status.className = 'savestate';
+    showBar('', 'Saving…', false);
     try {
       const res = await fetch(`/declare/${gw}`, {
         method: 'POST',
         body: new URLSearchParams({ xi: starting.join(','), bench: bench.join(',') }),
       });
       const data = await res.json();
-      status.textContent = data.ok ? 'Saved' : (data.errors || ['Could not save']).join(' · ');
-      status.className = 'savestate ' + (data.ok ? 'ok' : 'bad');
+      saving = false;
+      if (data.ok) {
+        // What was sent is now what is on record, so the bar has nothing
+        // left to warn about — it confirms instead, and goes away. A manager
+        // who changes something else in those few seconds gets the warning
+        // straight back, because render() repaints it.
+        onRecord = signature();
+        status.textContent = 'Saved';
+        status.className = 'savestate ok';
+        showBar('saved', 'Team saved', false);
+        settle = setTimeout(() => { bar.hidden = true; }, 4000);
+      } else {
+        const why = (data.errors || ['Could not save']).join(' · ');
+        status.textContent = why;
+        status.className = 'savestate bad';
+        showBar('bad', why, true);
+      }
     } catch (e) {
-      status.textContent = 'Could not reach the server — your team was not saved.';
+      saving = false;
+      const why = 'Could not reach the server — your team was not saved.';
+      status.textContent = why;
       status.className = 'savestate bad';
+      showBar('bad', why, true);
     }
-  });
+  }
+
+  document.getElementById('save').addEventListener('click', saveTeam);
+  barSave.addEventListener('click', saveTeam);
 
   const bankBtn = document.getElementById('banksave');
   if (bankBtn) {
