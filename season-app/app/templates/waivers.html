@@ -78,6 +78,15 @@
       <span class="wmove">{{ r.add.name }} for {{ r.drop.name }}</span>
       {% if not r.landed %}<span class="pclub">{{ r.why }}</span>{% endif %}
     </div>
+    {#- The undo, said where the mistake is. Nobody else can take
+        {{ r.drop.name }} until next gameweek, so this costs a move and gains
+        the manager nothing they did not already have — which is exactly why
+        it is safe to offer, and why a drop made in error should cost a move
+        rather than a week. Only on a row that is theirs and still true. -#}
+    {% if r.recoverable %}
+    <p class="undoline">Not what you meant? Nobody else can take
+      {{ r.drop.name }} this gameweek &mdash; you can take him back below.</p>
+    {% endif %}
     {% endfor %}
   </div>
 </section>

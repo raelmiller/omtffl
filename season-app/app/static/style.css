@@ -744,6 +744,33 @@ footer {
 .savestate.ok { color: var(--accent); }
 .savestate.bad { color: var(--warn); }
 
+/* ── The deadline, on every page ──────────────────────── */
+/* A strip above the heading, not a banner across the top: it is a standing
+   fact most of the time and only occasionally news. Quiet while there is
+   room to think, and it takes the warning colour inside the same window the
+   deadline notification uses, so the app and the push agree on "close". */
+.deadlinebar {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .7rem;
+  margin: 0 0 1rem; padding: .5rem .75rem;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-left: 3px solid var(--border-2); border-radius: 6px;
+  font-family: var(--mono); font-size: .72rem; line-height: 1.4;
+  color: var(--muted); text-decoration: none;
+}
+.deadlinebar:hover { background: var(--hover); border-color: var(--border-2); }
+.dlround { font-weight: 600; color: var(--text-2); }
+.dlclock { color: var(--text-2); }
+.dlgo { margin-left: auto; color: var(--accent); font-weight: 600; }
+/* Inside the warning window the clock is the point, so it is the thing that
+   changes — colour alone would say nothing on a screen that cannot show it. */
+.deadlinebar.soon { border-left-color: var(--amber); background: var(--surface); }
+.deadlinebar.soon .dlclock { color: var(--amber); font-weight: 600; }
+@media (max-width: 34rem) {
+  /* Two lines rather than three: the round and the clock share the first,
+     and the way out gets its own. */
+  .dlgo { margin-left: 0; flex-basis: 100%; }
+}
+
 /* ── Changes you have not saved ───────────────────────── */
 /* A bar that only exists when there is something to say: the team on screen
    differs from the team on record, or it has just stopped differing. It is
@@ -1161,6 +1188,16 @@ input[type="number"] {
 .wrow .rnd, .wrow .wteam { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
 .wrow .wteam { font-family: var(--body); font-size: .88rem; font-weight: 600; color: var(--text); }
 .wrow .wmove { font-size: .9rem; }
+/* The line saying a drop of your own can be undone. It belongs to the row
+   above it, so it takes that row's rule and hands the row its own back —
+   otherwise the pair reads as two entries and the last row in the panel
+   keeps a border it should not have. */
+.undoline {
+  padding: 0 .8rem .5rem; font-size: .8rem; line-height: 1.4;
+  color: var(--accent); border-bottom: 1px solid var(--border);
+}
+.wrow:has(+ .undoline) { border-bottom: none; }
+.undoline:last-child { border-bottom: none; }
 .moretxt { font-size: .78rem; color: var(--muted); padding: .5rem .55rem; }
 input[type="search"] {
   width: 100%; font-family: var(--body); font-size: .84rem;

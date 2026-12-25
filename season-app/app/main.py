@@ -307,6 +307,34 @@ def _log_admin_links():
                   f"{', '.join(m['key'] for m in db.managers())}")
 
 
+def _upcoming(me):
+    """The deadline a signed-in manager is working against, if one is open.
+
+    On every page rather than only on the one where they pick a team. A
+    manager who opened the app with two minutes left was shown last round's
+    score, a pitch of last round's team, and nothing at all about the round
+    they still had time to change — the one thing that was urgent was the
+    one thing missing.
+
+    "Soon" is the same threshold the deadline notification uses, so a
+    manager who gets the push and a manager who just opens the app are being
+    told the same thing is close.
+    """
+    if not me:
+        return None
+    gw = engine.current_gameweek()
+    lock = engine.deadline_state(gw) if gw else None
+    if not lock or not lock["open"]:
+        return None
+    return {
+        "gameweek": gw["gameweek"],
+        "name": gw.get("name") or f"Gameweek {gw['gameweek']}",
+        "deadline": lock["deadline"],
+        "seconds": lock["seconds"],
+        "soon": lock["seconds"] <= notify.DEADLINE_WARNING_HOURS * 3600,
+    }
+
+
 def _context(request):
     me = auth.current(request)
     # Real submissions live in the database; the committed file is only a
@@ -321,6 +349,7 @@ def _context(request):
         "asset_version": asset_version(),
         "me": me,
         "names": names,
+        "upcoming": _upcoming(me),
         "season": engine.season(
             stored if stored else None,
             transactions=db.transactions() + engine.effective_trades(db.trades()),
@@ -1869,7 +1898,17 @@ def waivers(request: Request):
         # What the run actually did, once it has happened, and who it put out
         # of reach — the pool is short by exactly these players and should
         # say so rather than leaving a manager hunting for a name.
-        "settled": [{**m, "team": names.get(m["team"], m["team"])}
+        # `recoverable` is the one the rules were written for. A manager who
+        # has just dropped the wrong man can take him back for the rest of
+        # the gameweek, and the engine has always allowed it — but the only
+        # place that said so was a collapsed explainer, read before anyone
+        # needs it, on a list that leaves your own player out by design. So
+        # the row the mistake makes says it, at the moment it is made.
+        "settled": [{**m, "team": names.get(m["team"], m["team"]),
+                     "mine": m["team"] == me["key"],
+                     "recoverable": bool(
+                         m["team"] == me["key"] and m.get("landed")
+                         and now["frozen"].get(m["drop"]["id"]) == me["key"])}
                     for m in now["moves"]],
         "frozen": [{**f, "team": names.get(f["by"], f["by"])}
                    for f in engine.frozen_detail(now)],

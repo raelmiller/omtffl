@@ -281,6 +281,26 @@ check_true("and a way to save from it", 'id="unsavedsave"' in picker)
 check_true("announced when it appears, not only when tabbed into",
            'aria-live="polite"' in picker)
 
+# The deadline, on every page rather than only on the one you are already
+# on if you have remembered. A manager who opened the app with two minutes
+# left was shown last round's score, a pitch of last round's team, and no
+# sign anywhere that anything was closing. The round is open here — checked
+# at the top of this section — so the strip has to be there.
+home = signed.get("/").text
+check_true("the landing page carries the deadline strip",
+           'class="deadlinebar' in home)
+check_true("naming the round it is counting down to",
+           f"Gameweek {gw['gameweek']}" in home, home[:0])
+check_true("with a clock the page's own script will tick",
+           'class="dlclock" data-deadline=' in home)
+check_true("and a way to act on it", 'class="dlgo"' in home)
+# Two clocks on one screen is a question about which is right.
+check_true("the team sheet is left out, counting the same deadline itself",
+           'class="deadlinebar' not in picker)
+for other in ("/trade", "/waivers"):
+    check_true(f"and so is {other}, for the same reason",
+               'class="deadlinebar' not in signed.get(other).text)
+
 two_keepers = by["GK"][:2] + by["DEF"][:3] + by["MID"][:4] + by["FWD"][:2]
 r = post(gw["gameweek"], two_keepers, [])
 check("two keepers is refused", r.status_code, 422)

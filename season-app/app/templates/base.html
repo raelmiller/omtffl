@@ -175,6 +175,28 @@
     as them. <a href="/stop-viewing">Back to {{ me.viewed_by }}</a>
   </div>
   {% endif %}
+  {#- The deadline, wherever a manager happens to be standing.
+
+      It used to live only on the page where you pick a team, which is the
+      one page you are already on if you have remembered. A manager who
+      opened the app with two minutes left got last round's score, a pitch
+      of last round's team, and no sign anywhere that anything was closing.
+
+      Left off the three pages that count this same deadline down in their
+      own subheading — the team sheet, trades and waivers. Two clocks on one
+      screen is a question about which of them is right, and the answer
+      being "both" does not help anybody. `data-deadline` is the clock every
+      page already shares, so this ticks with the rest of them and says
+      "deadline passed — reload" when it goes. -#}
+  {% set has_own_clock = ['/declare', '/trade', '/waivers'] %}
+  {% if upcoming and here.tab not in has_own_clock %}
+  <a class="deadlinebar{{ ' soon' if upcoming.soon }}" href="/declare">
+    <span class="dlround">{{ upcoming.name }}</span>
+    <span class="dlclock" data-deadline="{{ upcoming.deadline }}"
+      >deadline {{ upcoming.deadline }}</span>
+    <span class="dlgo">Pick your team &rarr;</span>
+  </a>
+  {% endif %}
   <header class="pagehead">
     <h1>{% block heading %}Matchweek{% endblock %}</h1>
     {% block subheading %}{% endblock %}
