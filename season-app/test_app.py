@@ -4592,6 +4592,35 @@ check_true("with both views on it, not one",
 # not be left hidden behind a tab that cannot be clicked.
 check_true("and the second view is not stranded without scripting",
            ".panelblock[hidden] { display: block; }" in _mchtml)
+# The Dugout, behind the square at the left of the title bar. The game runs
+# entirely in the browser, so what the server owes it is the way in, a place
+# to stand, and the two elevens — and the promise that it starts out of sight.
+check_true("the match centre carries the way into The Dugout",
+           'id="cmsys"' in _mchtml)
+check_true("with somewhere for it to stand", 'id="dugout"' in _mchtml)
+check_true("hidden until it is asked for",
+           '<div class="cmwin cmdug" id="dugout" hidden>' in _mchtml)
+check_true("and the script that plays it", "/static/dugout.js" in _mchtml)
+_dug = json.loads(_mchtml.split('id="dugout-data" type="application/json">')[1]
+                  .split("</script>")[0])
+check("both elevens are handed to it", len(_dug["home"]["xi"]), 11)
+check("the other one too", len(_dug["away"]["xi"]), 11)
+check_true("each man with the rating the game runs on",
+           all("pts" in p and "pos" in p for p in _dug["home"]["xi"]))
+# You manage your own side. This client is signed in as RM, who is the away
+# team in this fixture, so the test asks which side RM is rather than
+# assuming — the bug worth catching is the game handing you the wrong dugout.
+check("a manager gets their own dugout",
+      _dug["mine"], "home" if _fix["home_key"] == "RM" else "away")
+check("which is the side they actually played",
+      _dug[_dug["mine"]]["key"], "RM")
+# A spectator is nobody's manager, so the game gives them the home dugout.
+_out = TestClient(app)
+_outdug = json.loads(
+    _out.get(f"/match/{_mcgw}/{_fix['home_key']}").text
+    .split('id="dugout-data" type="application/json">')[1].split("</script>")[0])
+check("a signed-out reader manages the home side", _outdug["mine"], "home")
+
 check("a lower-case key is the same match",
       wv.get(f"/match/{_mcgw}/{_fix['home_key'].lower()}").status_code, 200)
 check("a key that is nobody's is a 404",

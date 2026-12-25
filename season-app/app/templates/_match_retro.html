@@ -14,7 +14,15 @@
 <div class="cmstage">
 <div class="cmwin">
 
+  {#- The square at the left of the title bar is where the system menu sat
+      on a window of this vintage, and it is the way into The Dugout — the
+      game hidden behind this screen. Left unlabelled on purpose: a control
+      that announces itself is not hidden. It is a real button all the same,
+      so a keyboard reaches it and a screen reader calls it a menu, which is
+      what it looks like. -#}
   <div class="cmtitle">
+    <button type="button" class="cmsys" id="cmsys" title="Menu"
+            aria-label="Menu"><i></i></button>
     <span class="cmt">{{ game.home.team }} v {{ game.away.team }}</span>
     <span class="cmbtns"><i>_</i><i>□</i><i>×</i></span>
   </div>
@@ -167,4 +175,20 @@
   </div>
 
 </div>
+
+{#- The Dugout. A small management game of our own, played with the two
+    elevens that actually met in this fixture — a player's points that week
+    are his rating in it, so a week you were hammered plays like a week you
+    were hammered.
+
+    It stands where the match window stands rather than floating over it, so
+    the stage's own scaling and the whole palette come free and it reads as
+    another screen of the same old software. Everything it does happens in
+    the browser: no route, nothing stored, no score of record it could
+    reach. Built by dugout.js, which does nothing at all until the square in
+    the title bar is pressed. -#}
+<div class="cmwin cmdug" id="dugout" hidden></div>
 </div>
+
+<script id="dugout-data" type="application/json">{{ dugout_json|safe }}</script>
+<script src="/static/dugout.js?v={{ asset_version }}" defer></script>

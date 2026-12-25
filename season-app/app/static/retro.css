@@ -322,6 +322,77 @@ html[data-matchskin="retro"] .pagehead { display: none; }
 html[data-matchskin="retro"] #cm[hidden] { display: block; }
 html[data-matchskin="modern"] #cm { display: none; }
 
+/* ── The Dugout ──────────────────────────────────────────────────── */
+/* A game of our own, hidden behind the square at the left of the title bar
+   and played with the two elevens that actually met in this fixture. It
+   stands where the match window stands rather than floating over it, so it
+   inherits the stage's scaling and every colour above, and reads as another
+   screen of the same old software rather than something bolted on. */
+.cmsys {
+  flex: none; width: 17px; height: 15px; padding: 0; margin-right: 5px;
+  display: grid; place-items: center; cursor: pointer;
+  background: var(--face); color: var(--ink);
+  border: 1px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+}
+/* The sunken bar inside it, which is all that control ever was. */
+.cmsys i { display: block; width: 9px; height: 2px; background: var(--ink); }
+.cmsys:active {
+  border-color: var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+/* With a third child in the bar, space-between would centre the title. */
+.cmtitle .cmt { flex: 1; }
+
+.dgclock { min-height: 1.45em; }
+.dgsheet .c-pts { color: var(--ink); font-weight: bold; }
+.dgplay .cmlist { height: 232px; overflow-y: auto; }
+.dgcom { padding: 3px 0; }
+.dgline { padding: 2px 7px; display: flex; gap: 7px; align-items: baseline; }
+.dgline:nth-child(even) { background: var(--band); }
+.dgline .dgmin { color: var(--dim); min-width: 22px; font-size: 10px; }
+.dgline.goal { font-weight: bold; color: var(--good); }
+.dgline.off, .dgline.book { color: var(--bad); }
+.dgline.dull { color: var(--dim); }
+.dgline.sub { color: var(--title); }
+/* Your own side's moments get the margin mark a results page would give
+   them, so the two teams are told apart without colour doing it alone. */
+.dgline.us { box-shadow: inset 3px 0 0 var(--home); }
+
+.dgctl {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
+  margin-top: 6px; padding: 6px 8px; background: var(--face2);
+  border: 2px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.dgset { display: flex; align-items: center; gap: 4px; }
+.dglab {
+  color: var(--dim); text-transform: uppercase; font-size: 10px;
+  letter-spacing: .04em; margin-right: 2px;
+}
+.dgbtn {
+  font: inherit; padding: 3px 11px; cursor: pointer;
+  background: var(--face); color: var(--ink);
+  border: 2px solid var(--shade);
+  border-top-color: var(--lit); border-left-color: var(--lit);
+}
+.dgbtn.on, .dgbtn:active {
+  background: var(--band); font-weight: bold;
+  border-color: var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.dgbtn[disabled] { color: var(--dim); cursor: default; }
+.dgbtn.go { margin-left: auto; font-weight: bold; padding: 3px 18px; }
+.dgsel {
+  font: inherit; padding: 2px; background: var(--sunk); color: var(--ink);
+  border: 2px solid var(--lit);
+  border-top-color: var(--shade); border-left-color: var(--shade);
+}
+.dgnote { margin: 6px 0 0; color: var(--dim); }
+.dgverdict { font-weight: bold; }
+.dgscorers { color: var(--dim); }
+.dgshut { cursor: pointer; }
+
 /* ── On a phone ──────────────────────────────────────────────────── */
 /* A 980px screen shrunk to a third of itself is faithful and unreadable.
    Below this width the window stops being a scaled desktop and is laid out
@@ -364,6 +435,24 @@ html[data-matchskin="modern"] #cm { display: none; }
 
   /* Nothing to gain from an empty events box as tall as the stats box. */
   .cmbox .cmlist { flex: 0 1 auto; }
+
+  /* The Dugout. Its controls wrap on one column, so a button pushed to the
+     far right by `auto` ends up stranded on a line of its own halfway
+     across; full width is both tidier and easier to hit. */
+  /* Stacked, the two boxes no longer need to be the same height, and the
+     statistics are four rows in a box built for twenty lines of talk. */
+  .dgplay .cmlist { height: auto; }
+  /* Two classes, to beat the rule above it. Left at one, the commentary
+     grew to the length of the whole match and pushed the controls several
+     screens down — at full time you had to scroll to find "Play it again". */
+  .dgplay .dgcom { height: 190px; }
+  .dgctl { gap: 8px; }
+  .dgset { flex: 1 0 100%; }
+  .dgbtn { padding: 7px 12px; }
+  /* Every button standing on its own goes full width; the shape and
+     mentality buttons sit inside .dgset and keep their row. */
+  .dgctl > .dgbtn { margin-left: 0; flex: 1 0 100%; }
+  .dgsel { flex: 1; min-width: 0; padding: 5px 2px; }
 }
 
 /* The retro view ignores the site's dark mode on purpose: those screens had

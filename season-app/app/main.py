@@ -433,7 +433,39 @@ def match_centre(request: Request, number: int, key: str):
     if game is None:
         raise HTTPException(404, "no such match")
     ctx["game"] = game
+    ctx["dugout_json"] = json.dumps(_dugout(game, ctx["me"]))
     return templates.TemplateResponse("match.html", ctx)
+
+
+def _dugout(game, me):
+    """The two elevens, pared down to what a kickabout needs.
+
+    Feeds the hidden game behind the match centre's title bar. Nothing here
+    is new: it is the same payload the page already draws, with the fields a
+    scoreline cannot use dropped. The game runs entirely in the browser and
+    writes nothing anywhere, which is the whole reason it is allowed to
+    exist — no route, no table, no score of record can be touched by it.
+
+    A player's points that week become their rating in it, which is the
+    joke: the week you were hammered plays like the week you were hammered.
+    """
+    def card(p):
+        return {"name": p["name"], "pos": p["position"],
+                "club": p.get("club") or "", "pts": p.get("points") or 0}
+
+    def side(s):
+        return {"key": s["key"], "team": s["team"],
+                "xi": [card(p) for p in s["eleven"]],
+                "bench": [card(p) for p in s.get("bench") or []]}
+
+    home, away = side(game["home"]), side(game["away"])
+    # You manage your own side when you are in the match. A spectator opening
+    # somebody else's game gets the home dugout, and can swap over inside.
+    mine = "home"
+    if me and me.get("key") == away["key"]:
+        mine = "away"
+    return {"home": home, "away": away, "mine": mine,
+            "round": game.get("name") or "", "gameweek": game.get("gameweek")}
 
 
 def build():
