@@ -1,602 +1,5 @@
 [
  {
-  "name": "Ali",
-  "years": [
-   "2023-24",
-   "2024-25",
-   "2025-26"
-  ],
-  "avg_spend": 48.62,
-  "top3_share": 58.9,
-  "pos_split": {
-   "GK": 1.5,
-   "DEF": 3.9,
-   "MID": 38.6,
-   "FWD": 56.0
-  },
-  "fav_clubs": [
-   [
-    "AVL",
-    6
-   ],
-   [
-    "WHU",
-    4
-   ],
-   [
-    "WOL",
-    3
-   ]
-  ],
-  "pts_per_million": 25.4,
-  "total_points_bought": 2992,
-  "max_ever_bid": 25.0,
-  "seasons": {
-   "2023-24": {
-    "squad": [
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Jason Steele",
-      "club": "BHA",
-      "cost": null,
-      "fpl_id": 111,
-      "fpl_name": "Steele",
-      "points_that_season": 42
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Bart Verbruggen",
-      "club": "BHA",
-      "cost": null,
-      "fpl_id": 109,
-      "fpl_name": "Verbruggen",
-      "points_that_season": 68
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Vitinho",
-      "club": "BUR",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Max Lowe",
-      "club": "SHU",
-      "cost": null,
-      "fpl_id": 669,
-      "fpl_name": "Sharman-Lowe",
-      "points_that_season": 0
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Amari Bell",
-      "club": "LUT",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Craig Dawson",
-      "club": "WOL",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Hugo Bueno",
-      "club": "WOL",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Kalvin Phillips",
-      "club": "MCI",
-      "cost": null,
-      "fpl_id": 408,
-      "fpl_name": "Phillips",
-      "points_that_season": 10
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Jefferson Lerma",
-      "club": "CRY",
-      "cost": null,
-      "fpl_id": 213,
-      "fpl_name": "Lerma",
-      "points_that_season": 64
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Vitaly Janelt",
-      "club": "BRF",
-      "cost": null,
-      "fpl_id": 98,
-      "fpl_name": "Janelt",
-      "points_that_season": 93
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Elliot Anderson",
-      "club": "NEW",
-      "cost": null,
-      "fpl_id": 481,
-      "fpl_name": "Anderson",
-      "points_that_season": 42
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Odsonne Edouard",
-      "club": "CRY",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Matheus Cunha",
-      "club": "WOL",
-      "cost": null,
-      "fpl_id": 428,
-      "fpl_name": "Cunha",
-      "points_that_season": 135
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Elijah Adebayo",
-      "club": "LUT",
-      "cost": null,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Eddie Nketiah",
-      "club": "ARS",
-      "cost": null,
-      "fpl_id": 224,
-      "fpl_name": "Nketiah",
-      "points_that_season": 71
-     }
-    ],
-    "spend": 0,
-    "points_bought": 525,
-    "points_matched_players": 9,
-    "best_value": null,
-    "biggest_bust": null
-   },
-   "2024-25": {
-    "squad": [
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Haaland",
-      "club": "MCI",
-      "cost": 25.0,
-      "fpl_id": 411,
-      "fpl_name": "Haaland",
-      "points_that_season": 181
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Grealish",
-      "club": "MCI",
-      "cost": 7.5,
-      "fpl_id": 238,
-      "fpl_name": "Grealish",
-      "points_that_season": 38
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Rice",
-      "club": "ARS",
-      "cost": 6.0,
-      "fpl_id": 13,
-      "fpl_name": "Rice",
-      "points_that_season": 127
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Wood",
-      "club": "NFO",
-      "cost": 6.0,
-      "fpl_id": 490,
-      "fpl_name": "Wood",
-      "points_that_season": 200
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Tielemans",
-      "club": "AVL",
-      "cost": 1.0,
-      "fpl_id": 43,
-      "fpl_name": "Tielemans",
-      "points_that_season": 121
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Antonio",
-      "club": "WHU",
-      "cost": 1.0,
-      "fpl_id": 566,
-      "fpl_name": "Silva",
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Burn",
-      "club": "NEW",
-      "cost": 0.5,
-      "fpl_id": 448,
-      "fpl_name": "Burn",
-      "points_that_season": 115
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Madueke",
-      "club": "CHE",
-      "cost": 0.25,
-      "fpl_id": 16,
-      "fpl_name": "Madueke",
-      "points_that_season": 120
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Verbruggen",
-      "club": "BRI",
-      "cost": 0.0,
-      "fpl_id": 109,
-      "fpl_name": "Verbruggen",
-      "points_that_season": 103
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Steele",
-      "club": "BRI",
-      "cost": 0.0,
-      "fpl_id": 111,
-      "fpl_name": "Steele",
-      "points_that_season": 9
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Zouma",
-      "club": "WHU",
-      "cost": 0.0,
-      "fpl_id": 461,
-      "fpl_name": "Tour\u00e9",
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Neco Williams",
-      "club": "NFO",
-      "cost": 0.0,
-      "fpl_id": 469,
-      "fpl_name": "N.Williams",
-      "points_that_season": 109
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Mings",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 33,
-      "fpl_name": "Mings",
-      "points_that_season": 47
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Walker-Peters",
-      "club": "SOU",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Buendia",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 41,
-      "fpl_name": "Buend\u00eda",
-      "points_that_season": 11
-     }
-    ],
-    "spend": 47.25,
-    "points_bought": 1181,
-    "points_matched_players": 12,
-    "best_value": {
-     "season": "2024-25",
-     "manager": "Ali",
-     "position": "GK",
-     "player": "Verbruggen",
-     "club": "BRI",
-     "cost": 0.0,
-     "fpl_id": 109,
-     "fpl_name": "Verbruggen",
-     "points_that_season": 103
-    },
-    "biggest_bust": {
-     "season": "2024-25",
-     "manager": "Ali",
-     "position": "MID",
-     "player": "Grealish",
-     "club": "MCI",
-     "cost": 7.5,
-     "fpl_id": 238,
-     "fpl_name": "Grealish",
-     "points_that_season": 38
-    }
-   },
-   "2025-26": {
-    "squad": [
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Watkins",
-      "club": "AVL",
-      "cost": 20.0,
-      "fpl_id": 55,
-      "fpl_name": "Watkins",
-      "points_that_season": 167
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Rogers",
-      "club": "AVL",
-      "cost": 12.25,
-      "fpl_id": 40,
-      "fpl_name": "Rogers",
-      "points_that_season": 169
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Eze",
-      "club": "CRY",
-      "cost": 10.0,
-      "fpl_id": 14,
-      "fpl_name": "Eze",
-      "points_that_season": 113
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Robinson",
-      "club": "FUL",
-      "cost": 3.0,
-      "fpl_id": 254,
-      "fpl_name": "Robinson",
-      "points_that_season": 65
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Guiu",
-      "club": "SUN",
-      "cost": 1.75,
-      "fpl_id": 168,
-      "fpl_name": "Marc Guiu",
-      "points_that_season": 13
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Mamardashvili",
-      "club": "LIV",
-      "cost": 1.0,
-      "fpl_id": 351,
-      "fpl_name": "Mamardashvili",
-      "points_that_season": 34
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "FWD",
-      "player": "Wilson",
-      "club": "WHU",
-      "cost": 0.75,
-      "fpl_id": 260,
-      "fpl_name": "Wilson",
-      "points_that_season": 168
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "GK",
-      "player": "Areola",
-      "club": "WHU",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Dewsbury-Hall",
-      "club": "EVE",
-      "cost": 0.5,
-      "fpl_id": 236,
-      "fpl_name": "Dewsbury-Hall",
-      "points_that_season": 151
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Schar",
-      "club": "NEW",
-      "cost": 0.25,
-      "fpl_id": 446,
-      "fpl_name": "Sch\u00e4r",
-      "points_that_season": 51
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Fofana",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 145,
-      "fpl_name": "Fofana",
-      "points_that_season": 65
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Spence",
-      "club": "TOT",
-      "cost": 0.0,
-      "fpl_id": 505,
-      "fpl_name": "Spence",
-      "points_that_season": 78
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "DEF",
-      "player": "Bogle",
-      "club": "",
-      "cost": 0.0,
-      "fpl_id": 330,
-      "fpl_name": "Bogle",
-      "points_that_season": 96
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "McGinn",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 45,
-      "fpl_name": "McGinn",
-      "points_that_season": 103
-     },
-     {
-      "season": "2025-26",
-      "manager": "Ali",
-      "position": "MID",
-      "player": "Carvalho",
-      "club": "BRE",
-      "cost": 0.0,
-      "fpl_id": 100,
-      "fpl_name": "Carvalho",
-      "points_that_season": 13
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 1286,
-    "points_matched_players": 14,
-    "best_value": {
-     "season": "2025-26",
-     "manager": "Ali",
-     "position": "DEF",
-     "player": "Fofana",
-     "club": "CHE",
-     "cost": 0.0,
-     "fpl_id": 145,
-     "fpl_name": "Fofana",
-     "points_that_season": 65
-    },
-    "biggest_bust": {
-     "season": "2025-26",
-     "manager": "Ali",
-     "position": "FWD",
-     "player": "Watkins",
-     "club": "AVL",
-     "cost": 20.0,
-     "fpl_id": 55,
-     "fpl_name": "Watkins",
-     "points_that_season": 167
-    }
-   }
-  }
- },
- {
   "name": "Maccers",
   "years": [
    "2024-25",
@@ -624,8 +27,8 @@
     3
    ]
   ],
-  "pts_per_million": 24.0,
-  "total_points_bought": 2301,
+  "pts_per_million": 23.1,
+  "total_points_bought": 2214,
   "max_ever_bid": 19.5,
   "seasons": {
    "2024-25": {
@@ -705,7 +108,7 @@
       "cost": 1.5,
       "fpl_id": 112,
       "fpl_name": "Van Hecke",
-      "points_that_season": 87
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -797,8 +200,8 @@
      }
     ],
     "spend": 49.5,
-    "points_bought": 1256,
-    "points_matched_players": 12,
+    "points_bought": 1169,
+    "points_matched_players": 11,
     "best_value": {
      "season": "2024-25",
      "manager": "Maccers",
@@ -1047,8 +450,8 @@
     6
    ]
   ],
-  "pts_per_million": 23.6,
-  "total_points_bought": 3510,
+  "pts_per_million": 22.3,
+  "total_points_bought": 3319,
   "max_ever_bid": 10.0,
   "seasons": {
    "2023-24": {
@@ -1216,22 +619,22 @@
       "cost": 0.0,
       "fpl_id": 497,
       "fpl_name": "Dubravka",
-      "points_that_season": 75
+      "points_that_season": null
      }
     ],
     "spend": 50.0,
-    "points_bought": 1221,
-    "points_matched_players": 12,
+    "points_bought": 1146,
+    "points_matched_players": 11,
     "best_value": {
      "season": "2023-24",
      "manager": "Richard",
-     "position": "GK",
-     "player": "Martin Dubravka",
-     "club": "NEW",
-     "cost": 0.0,
-     "fpl_id": 497,
-     "fpl_name": "Dubravka",
-     "points_that_season": 75
+     "position": "MID",
+     "player": "John McGinn",
+     "club": "AVL",
+     "cost": 1.0,
+     "fpl_id": 45,
+     "fpl_name": "McGinn",
+     "points_that_season": 119
     },
     "biggest_bust": {
      "season": "2023-24",
@@ -1377,7 +780,7 @@
       "cost": 1.75,
       "fpl_id": 494,
       "fpl_name": "Vicario",
-      "points_that_season": 66
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -1414,8 +817,8 @@
      }
     ],
     "spend": 49.0,
-    "points_bought": 992,
-    "points_matched_players": 10,
+    "points_bought": 926,
+    "points_matched_players": 9,
     "best_value": {
      "season": "2024-25",
      "manager": "Richard",
@@ -1593,7 +996,7 @@
       "cost": 0.0,
       "fpl_id": 483,
       "fpl_name": "Ndoye",
-      "points_that_season": 50
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -1608,8 +1011,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 1297,
-    "points_matched_players": 14,
+    "points_bought": 1247,
+    "points_matched_players": 13,
     "best_value": {
      "season": "2025-26",
      "manager": "Richard",
@@ -1631,6 +1034,603 @@
      "fpl_id": 271,
      "fpl_name": "Muniz",
      "points_that_season": 36
+    }
+   }
+  }
+ },
+ {
+  "name": "Ali",
+  "years": [
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "avg_spend": 48.62,
+  "top3_share": 58.9,
+  "pos_split": {
+   "GK": 1.5,
+   "DEF": 3.9,
+   "MID": 38.6,
+   "FWD": 56.0
+  },
+  "fav_clubs": [
+   [
+    "AVL",
+    6
+   ],
+   [
+    "WHU",
+    4
+   ],
+   [
+    "WOL",
+    3
+   ]
+  ],
+  "pts_per_million": 22.2,
+  "total_points_bought": 2683,
+  "max_ever_bid": 25.0,
+  "seasons": {
+   "2023-24": {
+    "squad": [
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Jason Steele",
+      "club": "BHA",
+      "cost": null,
+      "fpl_id": 111,
+      "fpl_name": "Steele",
+      "points_that_season": 42
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Bart Verbruggen",
+      "club": "BHA",
+      "cost": null,
+      "fpl_id": 109,
+      "fpl_name": "Verbruggen",
+      "points_that_season": 68
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Vitinho",
+      "club": "BUR",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Max Lowe",
+      "club": "SHU",
+      "cost": null,
+      "fpl_id": 669,
+      "fpl_name": "Sharman-Lowe",
+      "points_that_season": 0
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Amari Bell",
+      "club": "LUT",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Craig Dawson",
+      "club": "WOL",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Hugo Bueno",
+      "club": "WOL",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Kalvin Phillips",
+      "club": "MCI",
+      "cost": null,
+      "fpl_id": 408,
+      "fpl_name": "Phillips",
+      "points_that_season": 10
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Jefferson Lerma",
+      "club": "CRY",
+      "cost": null,
+      "fpl_id": 213,
+      "fpl_name": "Lerma",
+      "points_that_season": 64
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Vitaly Janelt",
+      "club": "BRF",
+      "cost": null,
+      "fpl_id": 98,
+      "fpl_name": "Janelt",
+      "points_that_season": 93
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Elliot Anderson",
+      "club": "NEW",
+      "cost": null,
+      "fpl_id": 481,
+      "fpl_name": "Anderson",
+      "points_that_season": 42
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Odsonne Edouard",
+      "club": "CRY",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Matheus Cunha",
+      "club": "WOL",
+      "cost": null,
+      "fpl_id": 428,
+      "fpl_name": "Cunha",
+      "points_that_season": 135
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Elijah Adebayo",
+      "club": "LUT",
+      "cost": null,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Eddie Nketiah",
+      "club": "ARS",
+      "cost": null,
+      "fpl_id": 224,
+      "fpl_name": "Nketiah",
+      "points_that_season": 71
+     }
+    ],
+    "spend": 0,
+    "points_bought": 525,
+    "points_matched_players": 9,
+    "best_value": null,
+    "biggest_bust": null
+   },
+   "2024-25": {
+    "squad": [
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Haaland",
+      "club": "MCI",
+      "cost": 25.0,
+      "fpl_id": 411,
+      "fpl_name": "Haaland",
+      "points_that_season": 181
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Grealish",
+      "club": "MCI",
+      "cost": 7.5,
+      "fpl_id": 238,
+      "fpl_name": "Grealish",
+      "points_that_season": 38
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Rice",
+      "club": "ARS",
+      "cost": 6.0,
+      "fpl_id": 13,
+      "fpl_name": "Rice",
+      "points_that_season": 127
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Wood",
+      "club": "NFO",
+      "cost": 6.0,
+      "fpl_id": 490,
+      "fpl_name": "Wood",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Tielemans",
+      "club": "AVL",
+      "cost": 1.0,
+      "fpl_id": 43,
+      "fpl_name": "Tielemans",
+      "points_that_season": 121
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Antonio",
+      "club": "WHU",
+      "cost": 1.0,
+      "fpl_id": 566,
+      "fpl_name": "Silva",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Burn",
+      "club": "NEW",
+      "cost": 0.5,
+      "fpl_id": 448,
+      "fpl_name": "Burn",
+      "points_that_season": 115
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Madueke",
+      "club": "CHE",
+      "cost": 0.25,
+      "fpl_id": 16,
+      "fpl_name": "Madueke",
+      "points_that_season": 120
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Verbruggen",
+      "club": "BRI",
+      "cost": 0.0,
+      "fpl_id": 109,
+      "fpl_name": "Verbruggen",
+      "points_that_season": 103
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Steele",
+      "club": "BRI",
+      "cost": 0.0,
+      "fpl_id": 111,
+      "fpl_name": "Steele",
+      "points_that_season": 9
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Zouma",
+      "club": "WHU",
+      "cost": 0.0,
+      "fpl_id": 461,
+      "fpl_name": "Tour\u00e9",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Neco Williams",
+      "club": "NFO",
+      "cost": 0.0,
+      "fpl_id": 469,
+      "fpl_name": "N.Williams",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Mings",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 33,
+      "fpl_name": "Mings",
+      "points_that_season": 47
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Walker-Peters",
+      "club": "SOU",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Buendia",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 41,
+      "fpl_name": "Buend\u00eda",
+      "points_that_season": 11
+     }
+    ],
+    "spend": 47.25,
+    "points_bought": 872,
+    "points_matched_players": 10,
+    "best_value": {
+     "season": "2024-25",
+     "manager": "Ali",
+     "position": "GK",
+     "player": "Verbruggen",
+     "club": "BRI",
+     "cost": 0.0,
+     "fpl_id": 109,
+     "fpl_name": "Verbruggen",
+     "points_that_season": 103
+    },
+    "biggest_bust": {
+     "season": "2024-25",
+     "manager": "Ali",
+     "position": "MID",
+     "player": "Grealish",
+     "club": "MCI",
+     "cost": 7.5,
+     "fpl_id": 238,
+     "fpl_name": "Grealish",
+     "points_that_season": 38
+    }
+   },
+   "2025-26": {
+    "squad": [
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Watkins",
+      "club": "AVL",
+      "cost": 20.0,
+      "fpl_id": 55,
+      "fpl_name": "Watkins",
+      "points_that_season": 167
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Rogers",
+      "club": "AVL",
+      "cost": 12.25,
+      "fpl_id": 40,
+      "fpl_name": "Rogers",
+      "points_that_season": 169
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Eze",
+      "club": "CRY",
+      "cost": 10.0,
+      "fpl_id": 14,
+      "fpl_name": "Eze",
+      "points_that_season": 113
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Robinson",
+      "club": "FUL",
+      "cost": 3.0,
+      "fpl_id": 254,
+      "fpl_name": "Robinson",
+      "points_that_season": 65
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Guiu",
+      "club": "SUN",
+      "cost": 1.75,
+      "fpl_id": 168,
+      "fpl_name": "Marc Guiu",
+      "points_that_season": 13
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Mamardashvili",
+      "club": "LIV",
+      "cost": 1.0,
+      "fpl_id": 351,
+      "fpl_name": "Mamardashvili",
+      "points_that_season": 34
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "FWD",
+      "player": "Wilson",
+      "club": "WHU",
+      "cost": 0.75,
+      "fpl_id": 260,
+      "fpl_name": "Wilson",
+      "points_that_season": 168
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "GK",
+      "player": "Areola",
+      "club": "WHU",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Dewsbury-Hall",
+      "club": "EVE",
+      "cost": 0.5,
+      "fpl_id": 236,
+      "fpl_name": "Dewsbury-Hall",
+      "points_that_season": 151
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Schar",
+      "club": "NEW",
+      "cost": 0.25,
+      "fpl_id": 446,
+      "fpl_name": "Sch\u00e4r",
+      "points_that_season": 51
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Fofana",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 145,
+      "fpl_name": "Fofana",
+      "points_that_season": 65
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Spence",
+      "club": "TOT",
+      "cost": 0.0,
+      "fpl_id": 505,
+      "fpl_name": "Spence",
+      "points_that_season": 78
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "DEF",
+      "player": "Bogle",
+      "club": "",
+      "cost": 0.0,
+      "fpl_id": 330,
+      "fpl_name": "Bogle",
+      "points_that_season": 96
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "McGinn",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 45,
+      "fpl_name": "McGinn",
+      "points_that_season": 103
+     },
+     {
+      "season": "2025-26",
+      "manager": "Ali",
+      "position": "MID",
+      "player": "Carvalho",
+      "club": "BRE",
+      "cost": 0.0,
+      "fpl_id": 100,
+      "fpl_name": "Carvalho",
+      "points_that_season": 13
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 1286,
+    "points_matched_players": 14,
+    "best_value": {
+     "season": "2025-26",
+     "manager": "Ali",
+     "position": "DEF",
+     "player": "Fofana",
+     "club": "CHE",
+     "cost": 0.0,
+     "fpl_id": 145,
+     "fpl_name": "Fofana",
+     "points_that_season": 65
+    },
+    "biggest_bust": {
+     "season": "2025-26",
+     "manager": "Ali",
+     "position": "FWD",
+     "player": "Watkins",
+     "club": "AVL",
+     "cost": 20.0,
+     "fpl_id": 55,
+     "fpl_name": "Watkins",
+     "points_that_season": 167
     }
    }
   }
@@ -1664,8 +1664,8 @@
     6
    ]
   ],
-  "pts_per_million": 23.5,
-  "total_points_bought": 3344,
+  "pts_per_million": 21.7,
+  "total_points_bought": 3084,
   "max_ever_bid": 13.25,
   "seasons": {
    "2023-24": {
@@ -1811,7 +1811,7 @@
       "cost": 1.25,
       "fpl_id": 455,
       "fpl_name": "Tonali",
-      "points_that_season": 16
+      "points_that_season": null
      },
      {
       "season": "2023-24",
@@ -1837,8 +1837,8 @@
      }
     ],
     "spend": 43.0,
-    "points_bought": 1144,
-    "points_matched_players": 11,
+    "points_bought": 1128,
+    "points_matched_players": 10,
     "best_value": {
      "season": "2023-24",
      "manager": "Friede",
@@ -1906,7 +1906,7 @@
       "cost": 5.5,
       "fpl_id": 480,
       "fpl_name": "Gibbs-White",
-      "points_that_season": 154
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -2031,8 +2031,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 993,
-    "points_matched_players": 12,
+    "points_bought": 839,
+    "points_matched_players": 11,
     "best_value": {
      "season": "2024-25",
      "manager": "Friede",
@@ -2155,7 +2155,7 @@
       "cost": 1.25,
       "fpl_id": 494,
       "fpl_name": "Vicario",
-      "points_that_season": 90
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -2225,8 +2225,8 @@
      }
     ],
     "spend": 49.25,
-    "points_bought": 1207,
-    "points_matched_players": 14,
+    "points_bought": 1117,
+    "points_matched_players": 13,
     "best_value": {
      "season": "2025-26",
      "manager": "Friede",
@@ -2248,1857 +2248,6 @@
      "fpl_id": 167,
      "fpl_name": "Delap",
      "points_that_season": 45
-    }
-   }
-  }
- },
- {
-  "name": "Tiggy",
-  "years": [
-   "2023-24",
-   "2024-25",
-   "2025-26"
-  ],
-  "avg_spend": 48.75,
-  "top3_share": 30.3,
-  "pos_split": {
-   "GK": 3.4,
-   "DEF": 22.4,
-   "MID": 29.4,
-   "FWD": 44.8
-  },
-  "fav_clubs": [
-   [
-    "CHE",
-    6
-   ],
-   [
-    "MUN",
-    5
-   ],
-   [
-    "ARS",
-    4
-   ]
-  ],
-  "pts_per_million": 23.2,
-  "total_points_bought": 3389,
-  "max_ever_bid": 16.0,
-  "seasons": {
-   "2023-24": {
-    "squad": [
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Marcus Rashford",
-      "club": "MUN",
-      "cost": 16.0,
-      "fpl_id": 429,
-      "fpl_name": "Rashford",
-      "points_that_season": 108
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Darwin Nunez",
-      "club": "LIV",
-      "cost": 12.75,
-      "fpl_id": 309,
-      "fpl_name": "N\u00fa\u00f1ez",
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Bernardo Silva",
-      "club": "MCI",
-      "cost": 3.5,
-      "fpl_id": 566,
-      "fpl_name": "Silva",
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Ben Mee",
-      "club": "BRE",
-      "cost": 3.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Raphael Varane",
-      "club": "MUN",
-      "cost": 2.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Declan Rice",
-      "club": "ARS",
-      "cost": 2.5,
-      "fpl_id": 13,
-      "fpl_name": "Rice",
-      "points_that_season": 165
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Enzo Fernandez",
-      "club": "CHE",
-      "cost": 2.25,
-      "fpl_id": 155,
-      "fpl_name": "Enzo",
-      "points_that_season": 77
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Gabriel Magalhaes",
-      "club": "ARS",
-      "cost": 2.0,
-      "fpl_id": 4,
-      "fpl_name": "Gabriel",
-      "points_that_season": 149
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "William Saliba",
-      "club": "ARS",
-      "cost": 1.75,
-      "fpl_id": 6,
-      "fpl_name": "Saliba",
-      "points_that_season": 164
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Casemiro",
-      "club": "MUN",
-      "cost": 0.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Josh Brownhill",
-      "club": "BUR",
-      "cost": 0.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Jordan Pickford",
-      "club": "EVE",
-      "cost": 0.5,
-      "fpl_id": 226,
-      "fpl_name": "Pickford",
-      "points_that_season": 153
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Mark Flekken",
-      "club": "BRE",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Tyrone Mings",
-      "club": "AVL",
-      "cost": 0.5,
-      "fpl_id": 33,
-      "fpl_name": "Mings",
-      "points_that_season": 0
-     },
-     {
-      "season": "2023-24",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Mohammad Kudus",
-      "club": "BHA",
-      "cost": 0.5,
-      "fpl_id": 512,
-      "fpl_name": "Kudus",
-      "points_that_season": 137
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 953,
-    "points_matched_players": 8,
-    "best_value": {
-     "season": "2023-24",
-     "manager": "Tiggy",
-     "position": "GK",
-     "player": "Jordan Pickford",
-     "club": "EVE",
-     "cost": 0.5,
-     "fpl_id": 226,
-     "fpl_name": "Pickford",
-     "points_that_season": 153
-    },
-    "biggest_bust": {
-     "season": "2023-24",
-     "manager": "Tiggy",
-     "position": "FWD",
-     "player": "Marcus Rashford",
-     "club": "MUN",
-     "cost": 16.0,
-     "fpl_id": 429,
-     "fpl_name": "Rashford",
-     "points_that_season": 108
-    }
-   },
-   "2024-25": {
-    "squad": [
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Darwin",
-      "club": "LIV",
-      "cost": 8.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Eze",
-      "club": "CRY",
-      "cost": 8.0,
-      "fpl_id": 14,
-      "fpl_name": "Eze",
-      "points_that_season": 148
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Hojlund",
-      "club": "MUN",
-      "cost": 5.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Kudus",
-      "club": "WHU",
-      "cost": 4.75,
-      "fpl_id": 512,
-      "fpl_name": "Kudus",
-      "points_that_season": 106
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Van Dijk",
-      "club": "LIV",
-      "cost": 4.25,
-      "fpl_id": 356,
-      "fpl_name": "Virgil",
-      "points_that_season": 143
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Smith-Rowe",
-      "club": "FUL",
-      "cost": 4.0,
-      "fpl_id": 262,
-      "fpl_name": "Smith Rowe",
-      "points_that_season": 114
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Maatsen",
-      "club": "AVL",
-      "cost": 3.5,
-      "fpl_id": 36,
-      "fpl_name": "Maatsen",
-      "points_that_season": 57
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Munoz",
-      "club": "CRY",
-      "cost": 3.25,
-      "fpl_id": 201,
-      "fpl_name": "Mu\u00f1oz",
-      "points_that_season": 142
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Ederson",
-      "club": "MCI",
-      "cost": 2.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Osimhen",
-      "club": "CHE",
-      "cost": 2.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Romero",
-      "club": "TOT",
-      "cost": 0.75,
-      "fpl_id": 500,
-      "fpl_name": "Romero",
-      "points_that_season": 49
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Robinson",
-      "club": "FUL",
-      "cost": 0.75,
-      "fpl_id": 254,
-      "fpl_name": "Robinson",
-      "points_that_season": 106
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Sanchez",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 140,
-      "fpl_name": "S\u00e1nchez",
-      "points_that_season": 126
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Harrison",
-      "club": "EVE",
-      "cost": 0.0,
-      "fpl_id": 342,
-      "fpl_name": "Harrison",
-      "points_that_season": 81
-     },
-     {
-      "season": "2024-25",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Hutchison",
-      "club": "IPS",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     }
-    ],
-    "spend": 46.75,
-    "points_bought": 1072,
-    "points_matched_players": 10,
-    "best_value": {
-     "season": "2024-25",
-     "manager": "Tiggy",
-     "position": "GK",
-     "player": "Sanchez",
-     "club": "CHE",
-     "cost": 0.0,
-     "fpl_id": 140,
-     "fpl_name": "S\u00e1nchez",
-     "points_that_season": 126
-    },
-    "biggest_bust": {
-     "season": "2024-25",
-     "manager": "Tiggy",
-     "position": "MID",
-     "player": "Eze",
-     "club": "CRY",
-     "cost": 8.0,
-     "fpl_id": 14,
-     "fpl_name": "Eze",
-     "points_that_season": 148
-    }
-   },
-   "2025-26": {
-    "squad": [
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Gyokeres",
-      "club": "ARS",
-      "cost": 15.5,
-      "fpl_id": 25,
-      "fpl_name": "Gy\u00f6keres",
-      "points_that_season": 128
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Cunha",
-      "club": "MUN",
-      "cost": 8.25,
-      "fpl_id": 428,
-      "fpl_name": "Cunha",
-      "points_that_season": 143
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Elanga",
-      "club": "NEW",
-      "cost": 5.25,
-      "fpl_id": 454,
-      "fpl_name": "Elanga",
-      "points_that_season": 48
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Fullkrug",
-      "club": "WHU",
-      "cost": 5.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Munoz",
-      "club": "CRY",
-      "cost": 2.75,
-      "fpl_id": 201,
-      "fpl_name": "Mu\u00f1oz",
-      "points_that_season": 136
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Wan-Bissaka",
-      "club": "WHU",
-      "cost": 2.25,
-      "fpl_id": 611,
-      "fpl_name": "Wan-Bissaka",
-      "points_that_season": 67
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Hall",
-      "club": "NEW",
-      "cost": 2.25,
-      "fpl_id": 449,
-      "fpl_name": "Hall",
-      "points_that_season": 79
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Sels",
-      "club": "NFO",
-      "cost": 2.0,
-      "fpl_id": 467,
-      "fpl_name": "Sels",
-      "points_that_season": 105
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "Konsa",
-      "club": "AVL",
-      "cost": 1.75,
-      "fpl_id": 31,
-      "fpl_name": "Konsa",
-      "points_that_season": 100
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Caicedo",
-      "club": "CHE",
-      "cost": 1.5,
-      "fpl_id": 159,
-      "fpl_name": "Caicedo",
-      "points_that_season": 110
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Cherki",
-      "club": "MCI",
-      "cost": 1.5,
-      "fpl_id": 399,
-      "fpl_name": "Cherki",
-      "points_that_season": 135
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "DEF",
-      "player": "James",
-      "club": "CHE",
-      "cost": 1.25,
-      "fpl_id": 142,
-      "fpl_name": "James",
-      "points_that_season": 115
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "GK",
-      "player": "Vice",
-      "club": "BUR",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "MID",
-      "player": "Garnacho",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 160,
-      "fpl_name": "Garnacho",
-      "points_that_season": 56
-     },
-     {
-      "season": "2025-26",
-      "manager": "Tiggy",
-      "position": "FWD",
-      "player": "Calvert-Lewin",
-      "club": "EVE",
-      "cost": 0.0,
-      "fpl_id": 346,
-      "fpl_name": "Calvert-Lewin",
-      "points_that_season": 142
-     }
-    ],
-    "spend": 49.5,
-    "points_bought": 1364,
-    "points_matched_players": 13,
-    "best_value": {
-     "season": "2025-26",
-     "manager": "Tiggy",
-     "position": "FWD",
-     "player": "Calvert-Lewin",
-     "club": "EVE",
-     "cost": 0.0,
-     "fpl_id": 346,
-     "fpl_name": "Calvert-Lewin",
-     "points_that_season": 142
-    },
-    "biggest_bust": {
-     "season": "2025-26",
-     "manager": "Tiggy",
-     "position": "FWD",
-     "player": "Gyokeres",
-     "club": "ARS",
-     "cost": 15.5,
-     "fpl_id": 25,
-     "fpl_name": "Gy\u00f6keres",
-     "points_that_season": 128
-    }
-   }
-  }
- },
- {
-  "name": "Yath",
-  "years": [
-   "2023-24",
-   "2024-25",
-   "2025-26"
-  ],
-  "avg_spend": 49.58,
-  "top3_share": 31.6,
-  "pos_split": {
-   "GK": 2.7,
-   "FWD": 39.3,
-   "DEF": 13.1,
-   "MID": 44.9
-  },
-  "fav_clubs": [
-   [
-    "BRE",
-    5
-   ],
-   [
-    "NEW",
-    5
-   ],
-   [
-    "AVL",
-    4
-   ]
-  ],
-  "pts_per_million": 22.5,
-  "total_points_bought": 3352,
-  "max_ever_bid": 19.0,
-  "seasons": {
-   "2023-24": {
-    "squad": [
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Kaoru Mitoma",
-      "club": "BHA",
-      "cost": 8.25,
-      "fpl_id": 121,
-      "fpl_name": "Mitoma",
-      "points_that_season": 74
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Cody Gakpo",
-      "club": "LIV",
-      "cost": 8.0,
-      "fpl_id": 367,
-      "fpl_name": "Gakpo",
-      "points_that_season": 106
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Jack Grealish",
-      "club": "MCI",
-      "cost": 7.25,
-      "fpl_id": 238,
-      "fpl_name": "Grealish",
-      "points_that_season": 50
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Morgan Gibbs-White",
-      "club": "NFO",
-      "cost": 7.0,
-      "fpl_id": 480,
-      "fpl_name": "Gibbs-White",
-      "points_that_season": 142
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Bryan Mbeumo",
-      "club": "BRE",
-      "cost": 5.75,
-      "fpl_id": 427,
-      "fpl_name": "Mbeumo",
-      "points_that_season": 127
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Pervis Estupinan",
-      "club": "BHA",
-      "cost": 5.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Carlton Morris",
-      "club": "LUT",
-      "cost": 2.75,
-      "fpl_id": 571,
-      "fpl_name": "Florentino",
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "James Tarkowski",
-      "club": "EVE",
-      "cost": 2.0,
-      "fpl_id": 229,
-      "fpl_name": "Tarkowski",
-      "points_that_season": 117
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Fabian Schar",
-      "club": "NEW",
-      "cost": 1.5,
-      "fpl_id": 446,
-      "fpl_name": "Sch\u00e4r",
-      "points_that_season": 123
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Kenny Tete",
-      "club": "FUL",
-      "cost": 0.75,
-      "fpl_id": 256,
-      "fpl_name": "Tete",
-      "points_that_season": 27
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "GK",
-      "player": "Jose Sa",
-      "club": "WOL",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Yoane Wissa",
-      "club": "BRE",
-      "cost": 0.5,
-      "fpl_id": 464,
-      "fpl_name": "Wissa",
-      "points_that_season": 131
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Alex Moreno",
-      "club": "AVL",
-      "cost": 0.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Hamed Traore",
-      "club": "BOU",
-      "cost": 0.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Emiliano Buendia",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 41,
-      "fpl_name": "Buend\u00eda",
-      "points_that_season": 0
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 897,
-    "points_matched_players": 10,
-    "best_value": {
-     "season": "2023-24",
-     "manager": "Yath",
-     "position": "FWD",
-     "player": "Yoane Wissa",
-     "club": "BRE",
-     "cost": 0.5,
-     "fpl_id": 464,
-     "fpl_name": "Wissa",
-     "points_that_season": 131
-    },
-    "biggest_bust": {
-     "season": "2023-24",
-     "manager": "Yath",
-     "position": "MID",
-     "player": "Jack Grealish",
-     "club": "MCI",
-     "cost": 7.25,
-     "fpl_id": 238,
-     "fpl_name": "Grealish",
-     "points_that_season": 50
-    }
-   },
-   "2024-25": {
-    "squad": [
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Isak",
-      "club": "NEW",
-      "cost": 19.0,
-      "fpl_id": 379,
-      "fpl_name": "Isak",
-      "points_that_season": 211
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Foden",
-      "club": "MCI",
-      "cost": 15.25,
-      "fpl_id": 398,
-      "fpl_name": "Foden",
-      "points_that_season": 105
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Jota",
-      "club": "LIV",
-      "cost": 5.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Mbeumo",
-      "club": "BRE",
-      "cost": 4.5,
-      "fpl_id": 427,
-      "fpl_name": "Mbeumo",
-      "points_that_season": 236
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Livramento",
-      "club": "NEW",
-      "cost": 1.0,
-      "fpl_id": 450,
-      "fpl_name": "Livramento",
-      "points_that_season": 105
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "GK",
-      "player": "Areola",
-      "club": "WHU",
-      "cost": 0.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Senesi",
-      "club": "BOU",
-      "cost": 0.75,
-      "fpl_id": 498,
-      "fpl_name": "Senesi",
-      "points_that_season": 31
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Almiron",
-      "club": "NEW",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Edouard",
-      "club": "CRY",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "GK",
-      "player": "Henderson",
-      "club": "CRY",
-      "cost": 0.25,
-      "fpl_id": 198,
-      "fpl_name": "Henderson",
-      "points_that_season": 135
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Dunk",
-      "club": "BRI",
-      "cost": 0.25,
-      "fpl_id": 116,
-      "fpl_name": "Dunk",
-      "points_that_season": 44
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Tsimikas",
-      "club": "LIV",
-      "cost": 0.25,
-      "fpl_id": 364,
-      "fpl_name": "Tsimikas",
-      "points_that_season": 43
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Rogers",
-      "club": "AVL",
-      "cost": 0.25,
-      "fpl_id": 40,
-      "fpl_name": "Rogers",
-      "points_that_season": 161
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Gusto",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 144,
-      "fpl_name": "Gusto",
-      "points_that_season": 60
-     },
-     {
-      "season": "2024-25",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Duran",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 243,
-      "fpl_name": "Alcaraz",
-      "points_that_season": 44
-     }
-    ],
-    "spend": 48.75,
-    "points_bought": 1175,
-    "points_matched_players": 11,
-    "best_value": {
-     "season": "2024-25",
-     "manager": "Yath",
-     "position": "DEF",
-     "player": "Gusto",
-     "club": "CHE",
-     "cost": 0.0,
-     "fpl_id": 144,
-     "fpl_name": "Gusto",
-     "points_that_season": 60
-    },
-    "biggest_bust": {
-     "season": "2024-25",
-     "manager": "Yath",
-     "position": "MID",
-     "player": "Foden",
-     "club": "MCI",
-     "cost": 15.25,
-     "fpl_id": 398,
-     "fpl_name": "Foden",
-     "points_that_season": 105
-    }
-   },
-   "2025-26": {
-    "squad": [
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Strand Larsen",
-      "club": "WOL",
-      "cost": 12.75,
-      "fpl_id": 222,
-      "fpl_name": "Strand Larsen",
-      "points_that_season": 75
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Schade",
-      "club": "BRE",
-      "cost": 6.0,
-      "fpl_id": 94,
-      "fpl_name": "Schade",
-      "points_that_season": 125
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Semenyo",
-      "club": "BOU",
-      "cost": 5.5,
-      "fpl_id": 397,
-      "fpl_name": "Semenyo",
-      "points_that_season": 202
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Jackson",
-      "club": "NEW",
-      "cost": 5.25,
-      "fpl_id": 166,
-      "fpl_name": "N.Jackson",
-      "points_that_season": 0
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Sarr",
-      "club": "CRY",
-      "cost": 5.0,
-      "fpl_id": 208,
-      "fpl_name": "Sarr",
-      "points_that_season": 117
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "FWD",
-      "player": "Broja",
-      "club": "BUR",
-      "cost": 4.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Tarkowski",
-      "club": "EVE",
-      "cost": 3.0,
-      "fpl_id": 229,
-      "fpl_name": "Tarkowski",
-      "points_that_season": 170
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Milenkovic",
-      "club": "NFO",
-      "cost": 2.75,
-      "fpl_id": 471,
-      "fpl_name": "Milenkovi\u0107",
-      "points_that_season": 119
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "GK",
-      "player": "Alisson",
-      "club": "LIV",
-      "cost": 2.5,
-      "fpl_id": 350,
-      "fpl_name": "A.Becker",
-      "points_that_season": 91
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Paqueta",
-      "club": "WHU",
-      "cost": 1.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Nunes",
-      "club": "MCI",
-      "cost": 1.0,
-      "fpl_id": 389,
-      "fpl_name": "Matheus N.",
-      "points_that_season": 154
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Kayode",
-      "club": "BRE",
-      "cost": 0.5,
-      "fpl_id": 88,
-      "fpl_name": "Kayode",
-      "points_that_season": 113
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "DEF",
-      "player": "Smith",
-      "club": "BOU",
-      "cost": 0.25,
-      "fpl_id": 64,
-      "fpl_name": "Smith",
-      "points_that_season": 58
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "GK",
-      "player": "Hermansson",
-      "club": "WHU",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Yath",
-      "position": "MID",
-      "player": "Baleba",
-      "club": "BRI",
-      "cost": 0.0,
-      "fpl_id": 131,
-      "fpl_name": "Baleba",
-      "points_that_season": 56
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 1280,
-    "points_matched_players": 12,
-    "best_value": {
-     "season": "2025-26",
-     "manager": "Yath",
-     "position": "DEF",
-     "player": "Kayode",
-     "club": "BRE",
-     "cost": 0.5,
-     "fpl_id": 88,
-     "fpl_name": "Kayode",
-     "points_that_season": 113
-    },
-    "biggest_bust": {
-     "season": "2025-26",
-     "manager": "Yath",
-     "position": "FWD",
-     "player": "Jackson",
-     "club": "NEW",
-     "cost": 5.25,
-     "fpl_id": 166,
-     "fpl_name": "N.Jackson",
-     "points_that_season": 0
-    }
-   }
-  }
- },
- {
-  "name": "Lloyd",
-  "years": [
-   "2023-24",
-   "2024-25",
-   "2025-26"
-  ],
-  "avg_spend": 49.83,
-  "top3_share": 32.9,
-  "pos_split": {
-   "GK": 3.7,
-   "FWD": 52.7,
-   "DEF": 10.9,
-   "MID": 32.8
-  },
-  "fav_clubs": [
-   [
-    "NEW",
-    6
-   ],
-   [
-    "EVE",
-    6
-   ],
-   [
-    "FUL",
-    4
-   ]
-  ],
-  "pts_per_million": 22.3,
-  "total_points_bought": 3336,
-  "max_ever_bid": 18.5,
-  "seasons": {
-   "2023-24": {
-    "squad": [
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Ollie Watkins",
-      "club": "AVL",
-      "cost": 16.5,
-      "fpl_id": 55,
-      "fpl_name": "Watkins",
-      "points_that_season": 228
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Gabriel Martinelli",
-      "club": "ARS",
-      "cost": 13.0,
-      "fpl_id": 4,
-      "fpl_name": "Gabriel",
-      "points_that_season": 149
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Julian Alvarez",
-      "club": "MCI",
-      "cost": 4.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Alexis Mac Allister",
-      "club": "LIV",
-      "cost": 4.25,
-      "fpl_id": 372,
-      "fpl_name": "Mac Allister",
-      "points_that_season": 109
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Harvey Barnes",
-      "club": "NEW",
-      "cost": 4.25,
-      "fpl_id": 453,
-      "fpl_name": "Barnes",
-      "points_that_season": 64
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Sven Botman",
-      "club": "NEW",
-      "cost": 2.0,
-      "fpl_id": 447,
-      "fpl_name": "Botman",
-      "points_that_season": 51
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Raheem Sterling",
-      "club": "CHE",
-      "cost": 1.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Lucas Paqueta",
-      "club": "WHU",
-      "cost": 1.25,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Alexander Mitrovic",
-      "club": "FUL",
-      "cost": 1.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "James Trafford",
-      "club": "BUR",
-      "cost": 0.75,
-      "fpl_id": 385,
-      "fpl_name": "Trafford",
-      "points_that_season": 70
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Douglas Luiz",
-      "club": "AVL",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Calvin Bassey",
-      "club": "FUL",
-      "cost": 0.0,
-      "fpl_id": 257,
-      "fpl_name": "Bassey",
-      "points_that_season": 66
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Nayef Aguerd",
-      "club": "WHU",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Lewis Dunk",
-      "club": "BHA",
-      "cost": 0.0,
-      "fpl_id": 116,
-      "fpl_name": "Dunk",
-      "points_that_season": 89
-     },
-     {
-      "season": "2023-24",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "Aaron Ramsdale",
-      "club": "ARS",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 826,
-    "points_matched_players": 8,
-    "best_value": {
-     "season": "2023-24",
-     "manager": "Lloyd",
-     "position": "DEF",
-     "player": "Calvin Bassey",
-     "club": "FUL",
-     "cost": 0.0,
-     "fpl_id": 257,
-     "fpl_name": "Bassey",
-     "points_that_season": 66
-    },
-    "biggest_bust": {
-     "season": "2023-24",
-     "manager": "Lloyd",
-     "position": "MID",
-     "player": "Gabriel Martinelli",
-     "club": "ARS",
-     "cost": 13.0,
-     "fpl_id": 4,
-     "fpl_name": "Gabriel",
-     "points_that_season": 149
-    }
-   },
-   "2024-25": {
-    "squad": [
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Watkins",
-      "club": "AVL",
-      "cost": 18.5,
-      "fpl_id": 55,
-      "fpl_name": "Watkins",
-      "points_that_season": 186
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Bowen",
-      "club": "WHU",
-      "cost": 9.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Guimaraes",
-      "club": "NEW",
-      "cost": 5.0,
-      "fpl_id": 452,
-      "fpl_name": "Bruno G.",
-      "points_that_season": 135
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Zrikzee",
-      "club": "MUN",
-      "cost": 3.5,
-      "fpl_id": 440,
-      "fpl_name": "Zirkzee",
-      "points_that_season": 64
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Schar",
-      "club": "NEW",
-      "cost": 3.0,
-      "fpl_id": 446,
-      "fpl_name": "Sch\u00e4r",
-      "points_that_season": 118
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "De Ligt",
-      "club": "MUN",
-      "cost": 2.5,
-      "fpl_id": 416,
-      "fpl_name": "De Ligt",
-      "points_that_season": 68
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Tarkowski",
-      "club": "EVE",
-      "cost": 2.25,
-      "fpl_id": 229,
-      "fpl_name": "Tarkowski",
-      "points_that_season": 105
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "McNeil",
-      "club": "EVE",
-      "cost": 2.25,
-      "fpl_id": 241,
-      "fpl_name": "McNeil",
-      "points_that_season": 93
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "McGinn",
-      "club": "AVL",
-      "cost": 1.5,
-      "fpl_id": 45,
-      "fpl_name": "McGinn",
-      "points_that_season": 78
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "Pope",
-      "club": "NEW",
-      "cost": 1.25,
-      "fpl_id": 442,
-      "fpl_name": "Pope",
-      "points_that_season": 102
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Szoboszlai",
-      "club": "LIV",
-      "cost": 1.0,
-      "fpl_id": 368,
-      "fpl_name": "Szoboszlai",
-      "points_that_season": 143
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "Dubravka",
-      "club": "NEW",
-      "cost": 0.0,
-      "fpl_id": 497,
-      "fpl_name": "Dubravka",
-      "points_that_season": 44
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "James",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 142,
-      "fpl_name": "James",
-      "points_that_season": 54
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Mazraoui",
-      "club": "MUN",
-      "cost": 0.0,
-      "fpl_id": 422,
-      "fpl_name": "Mazraoui",
-      "points_that_season": 88
-     },
-     {
-      "season": "2024-25",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Maupay",
-      "club": "EVE",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     }
-    ],
-    "spend": 49.75,
-    "points_bought": 1278,
-    "points_matched_players": 13,
-    "best_value": {
-     "season": "2024-25",
-     "manager": "Lloyd",
-     "position": "DEF",
-     "player": "Mazraoui",
-     "club": "MUN",
-     "cost": 0.0,
-     "fpl_id": 422,
-     "fpl_name": "Mazraoui",
-     "points_that_season": 88
-    },
-    "biggest_bust": {
-     "season": "2024-25",
-     "manager": "Lloyd",
-     "position": "FWD",
-     "player": "Watkins",
-     "club": "AVL",
-     "cost": 18.5,
-     "fpl_id": 55,
-     "fpl_name": "Watkins",
-     "points_that_season": 186
-    }
-   },
-   "2025-26": {
-    "squad": [
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Wood",
-      "club": "NFO",
-      "cost": 14.25,
-      "fpl_id": 490,
-      "fpl_name": "Wood",
-      "points_that_season": 41
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Evanilson",
-      "club": "BOU",
-      "cost": 13.0,
-      "fpl_id": 79,
-      "fpl_name": "Evanilson",
-      "points_that_season": 115
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "FWD",
-      "player": "Jimenez",
-      "club": "FUL",
-      "cost": 5.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "Pickford",
-      "club": "EVE",
-      "cost": 3.5,
-      "fpl_id": 226,
-      "fpl_name": "Pickford",
-      "points_that_season": 135
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Iwobi",
-      "club": "FUL",
-      "cost": 3.25,
-      "fpl_id": 261,
-      "fpl_name": "Iwobi",
-      "points_that_season": 103
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Mac Allister",
-      "club": "LIV",
-      "cost": 3.0,
-      "fpl_id": 372,
-      "fpl_name": "Mac Allister",
-      "points_that_season": 108
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Murillo",
-      "club": "NFO",
-      "cost": 2.75,
-      "fpl_id": 472,
-      "fpl_name": "Murillo",
-      "points_that_season": 83
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Aina",
-      "club": "NFO",
-      "cost": 2.0,
-      "fpl_id": 473,
-      "fpl_name": "Aina",
-      "points_that_season": 67
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Chalobah",
-      "club": "CHE",
-      "cost": 1.0,
-      "fpl_id": 143,
-      "fpl_name": "Chalobah",
-      "points_that_season": 136
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "Truffert",
-      "club": "BOU",
-      "cost": 0.5,
-      "fpl_id": 61,
-      "fpl_name": "Truffert",
-      "points_that_season": 165
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Martinelli",
-      "club": "ARS",
-      "cost": 0.5,
-      "fpl_id": 18,
-      "fpl_name": "Martinelli",
-      "points_that_season": 57
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "DEF",
-      "player": "De Ligt",
-      "club": "MUN",
-      "cost": 0.25,
-      "fpl_id": 416,
-      "fpl_name": "De Ligt",
-      "points_that_season": 43
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "McNeil",
-      "club": "EVE",
-      "cost": 0.25,
-      "fpl_id": 241,
-      "fpl_name": "McNeil",
-      "points_that_season": 53
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "GK",
-      "player": "Travers",
-      "club": "EVE",
-      "cost": 0.0,
-      "fpl_id": 227,
-      "fpl_name": "Travers",
-      "points_that_season": 0
-     },
-     {
-      "season": "2025-26",
-      "manager": "Lloyd",
-      "position": "MID",
-      "player": "Aaronsen",
-      "club": "LEE",
-      "cost": 0.0,
-      "fpl_id": 337,
-      "fpl_name": "Aaronson",
-      "points_that_season": 126
-     }
-    ],
-    "spend": 49.75,
-    "points_bought": 1232,
-    "points_matched_players": 14,
-    "best_value": {
-     "season": "2025-26",
-     "manager": "Lloyd",
-     "position": "MID",
-     "player": "Aaronsen",
-     "club": "LEE",
-     "cost": 0.0,
-     "fpl_id": 337,
-     "fpl_name": "Aaronson",
-     "points_that_season": 126
-    },
-    "biggest_bust": {
-     "season": "2025-26",
-     "manager": "Lloyd",
-     "position": "FWD",
-     "player": "Wood",
-     "club": "NFO",
-     "cost": 14.25,
-     "fpl_id": 490,
-     "fpl_name": "Wood",
-     "points_that_season": 41
     }
    }
   }
@@ -4132,8 +2281,8 @@
     4
    ]
   ],
-  "pts_per_million": 22.2,
-  "total_points_bought": 3315,
+  "pts_per_million": 21.4,
+  "total_points_bought": 3201,
   "max_ever_bid": 25.0,
   "seasons": {
    "2023-24": {
@@ -4612,7 +2761,7 @@
       "cost": 2.0,
       "fpl_id": 491,
       "fpl_name": "Igor Jesus",
-      "points_that_season": 114
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -4693,8 +2842,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 1252,
-    "points_matched_players": 12,
+    "points_bought": 1138,
+    "points_matched_players": 11,
     "best_value": {
      "season": "2025-26",
      "manager": "Luke",
@@ -4716,6 +2865,1857 @@
      "fpl_id": 392,
      "fpl_name": "A\u00eft-Nouri",
      "points_that_season": 60
+    }
+   }
+  }
+ },
+ {
+  "name": "Lloyd",
+  "years": [
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "avg_spend": 49.83,
+  "top3_share": 32.9,
+  "pos_split": {
+   "GK": 3.7,
+   "FWD": 52.7,
+   "DEF": 10.9,
+   "MID": 32.8
+  },
+  "fav_clubs": [
+   [
+    "NEW",
+    6
+   ],
+   [
+    "EVE",
+    6
+   ],
+   [
+    "FUL",
+    4
+   ]
+  ],
+  "pts_per_million": 20.7,
+  "total_points_bought": 3101,
+  "max_ever_bid": 18.5,
+  "seasons": {
+   "2023-24": {
+    "squad": [
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Ollie Watkins",
+      "club": "AVL",
+      "cost": 16.5,
+      "fpl_id": 55,
+      "fpl_name": "Watkins",
+      "points_that_season": 228
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Gabriel Martinelli",
+      "club": "ARS",
+      "cost": 13.0,
+      "fpl_id": 4,
+      "fpl_name": "Gabriel",
+      "points_that_season": 149
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Julian Alvarez",
+      "club": "MCI",
+      "cost": 4.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Alexis Mac Allister",
+      "club": "LIV",
+      "cost": 4.25,
+      "fpl_id": 372,
+      "fpl_name": "Mac Allister",
+      "points_that_season": 109
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Harvey Barnes",
+      "club": "NEW",
+      "cost": 4.25,
+      "fpl_id": 453,
+      "fpl_name": "Barnes",
+      "points_that_season": 64
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Sven Botman",
+      "club": "NEW",
+      "cost": 2.0,
+      "fpl_id": 447,
+      "fpl_name": "Botman",
+      "points_that_season": 51
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Raheem Sterling",
+      "club": "CHE",
+      "cost": 1.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Lucas Paqueta",
+      "club": "WHU",
+      "cost": 1.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Alexander Mitrovic",
+      "club": "FUL",
+      "cost": 1.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "James Trafford",
+      "club": "BUR",
+      "cost": 0.75,
+      "fpl_id": 385,
+      "fpl_name": "Trafford",
+      "points_that_season": 70
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Douglas Luiz",
+      "club": "AVL",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Calvin Bassey",
+      "club": "FUL",
+      "cost": 0.0,
+      "fpl_id": 257,
+      "fpl_name": "Bassey",
+      "points_that_season": 66
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Nayef Aguerd",
+      "club": "WHU",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Lewis Dunk",
+      "club": "BHA",
+      "cost": 0.0,
+      "fpl_id": 116,
+      "fpl_name": "Dunk",
+      "points_that_season": 89
+     },
+     {
+      "season": "2023-24",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "Aaron Ramsdale",
+      "club": "ARS",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 826,
+    "points_matched_players": 8,
+    "best_value": {
+     "season": "2023-24",
+     "manager": "Lloyd",
+     "position": "DEF",
+     "player": "Calvin Bassey",
+     "club": "FUL",
+     "cost": 0.0,
+     "fpl_id": 257,
+     "fpl_name": "Bassey",
+     "points_that_season": 66
+    },
+    "biggest_bust": {
+     "season": "2023-24",
+     "manager": "Lloyd",
+     "position": "MID",
+     "player": "Gabriel Martinelli",
+     "club": "ARS",
+     "cost": 13.0,
+     "fpl_id": 4,
+     "fpl_name": "Gabriel",
+     "points_that_season": 149
+    }
+   },
+   "2024-25": {
+    "squad": [
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Watkins",
+      "club": "AVL",
+      "cost": 18.5,
+      "fpl_id": 55,
+      "fpl_name": "Watkins",
+      "points_that_season": 186
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Bowen",
+      "club": "WHU",
+      "cost": 9.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Guimaraes",
+      "club": "NEW",
+      "cost": 5.0,
+      "fpl_id": 452,
+      "fpl_name": "Bruno G.",
+      "points_that_season": 135
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Zrikzee",
+      "club": "MUN",
+      "cost": 3.5,
+      "fpl_id": 440,
+      "fpl_name": "Zirkzee",
+      "points_that_season": 64
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Schar",
+      "club": "NEW",
+      "cost": 3.0,
+      "fpl_id": 446,
+      "fpl_name": "Sch\u00e4r",
+      "points_that_season": 118
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "De Ligt",
+      "club": "MUN",
+      "cost": 2.5,
+      "fpl_id": 416,
+      "fpl_name": "De Ligt",
+      "points_that_season": 68
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Tarkowski",
+      "club": "EVE",
+      "cost": 2.25,
+      "fpl_id": 229,
+      "fpl_name": "Tarkowski",
+      "points_that_season": 105
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "McNeil",
+      "club": "EVE",
+      "cost": 2.25,
+      "fpl_id": 241,
+      "fpl_name": "McNeil",
+      "points_that_season": 93
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "McGinn",
+      "club": "AVL",
+      "cost": 1.5,
+      "fpl_id": 45,
+      "fpl_name": "McGinn",
+      "points_that_season": 78
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "Pope",
+      "club": "NEW",
+      "cost": 1.25,
+      "fpl_id": 442,
+      "fpl_name": "Pope",
+      "points_that_season": 102
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Szoboszlai",
+      "club": "LIV",
+      "cost": 1.0,
+      "fpl_id": 368,
+      "fpl_name": "Szoboszlai",
+      "points_that_season": 143
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "Dubravka",
+      "club": "NEW",
+      "cost": 0.0,
+      "fpl_id": 497,
+      "fpl_name": "Dubravka",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "James",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 142,
+      "fpl_name": "James",
+      "points_that_season": 54
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Mazraoui",
+      "club": "MUN",
+      "cost": 0.0,
+      "fpl_id": 422,
+      "fpl_name": "Mazraoui",
+      "points_that_season": 88
+     },
+     {
+      "season": "2024-25",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Maupay",
+      "club": "EVE",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     }
+    ],
+    "spend": 49.75,
+    "points_bought": 1234,
+    "points_matched_players": 12,
+    "best_value": {
+     "season": "2024-25",
+     "manager": "Lloyd",
+     "position": "DEF",
+     "player": "Mazraoui",
+     "club": "MUN",
+     "cost": 0.0,
+     "fpl_id": 422,
+     "fpl_name": "Mazraoui",
+     "points_that_season": 88
+    },
+    "biggest_bust": {
+     "season": "2024-25",
+     "manager": "Lloyd",
+     "position": "FWD",
+     "player": "Watkins",
+     "club": "AVL",
+     "cost": 18.5,
+     "fpl_id": 55,
+     "fpl_name": "Watkins",
+     "points_that_season": 186
+    }
+   },
+   "2025-26": {
+    "squad": [
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Wood",
+      "club": "NFO",
+      "cost": 14.25,
+      "fpl_id": 490,
+      "fpl_name": "Wood",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Evanilson",
+      "club": "BOU",
+      "cost": 13.0,
+      "fpl_id": 79,
+      "fpl_name": "Evanilson",
+      "points_that_season": 115
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "FWD",
+      "player": "Jimenez",
+      "club": "FUL",
+      "cost": 5.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "Pickford",
+      "club": "EVE",
+      "cost": 3.5,
+      "fpl_id": 226,
+      "fpl_name": "Pickford",
+      "points_that_season": 135
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Iwobi",
+      "club": "FUL",
+      "cost": 3.25,
+      "fpl_id": 261,
+      "fpl_name": "Iwobi",
+      "points_that_season": 103
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Mac Allister",
+      "club": "LIV",
+      "cost": 3.0,
+      "fpl_id": 372,
+      "fpl_name": "Mac Allister",
+      "points_that_season": 108
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Murillo",
+      "club": "NFO",
+      "cost": 2.75,
+      "fpl_id": 472,
+      "fpl_name": "Murillo",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Aina",
+      "club": "NFO",
+      "cost": 2.0,
+      "fpl_id": 473,
+      "fpl_name": "Aina",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Chalobah",
+      "club": "CHE",
+      "cost": 1.0,
+      "fpl_id": 143,
+      "fpl_name": "Chalobah",
+      "points_that_season": 136
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "Truffert",
+      "club": "BOU",
+      "cost": 0.5,
+      "fpl_id": 61,
+      "fpl_name": "Truffert",
+      "points_that_season": 165
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Martinelli",
+      "club": "ARS",
+      "cost": 0.5,
+      "fpl_id": 18,
+      "fpl_name": "Martinelli",
+      "points_that_season": 57
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "DEF",
+      "player": "De Ligt",
+      "club": "MUN",
+      "cost": 0.25,
+      "fpl_id": 416,
+      "fpl_name": "De Ligt",
+      "points_that_season": 43
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "McNeil",
+      "club": "EVE",
+      "cost": 0.25,
+      "fpl_id": 241,
+      "fpl_name": "McNeil",
+      "points_that_season": 53
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "GK",
+      "player": "Travers",
+      "club": "EVE",
+      "cost": 0.0,
+      "fpl_id": 227,
+      "fpl_name": "Travers",
+      "points_that_season": 0
+     },
+     {
+      "season": "2025-26",
+      "manager": "Lloyd",
+      "position": "MID",
+      "player": "Aaronsen",
+      "club": "LEE",
+      "cost": 0.0,
+      "fpl_id": 337,
+      "fpl_name": "Aaronson",
+      "points_that_season": 126
+     }
+    ],
+    "spend": 49.75,
+    "points_bought": 1041,
+    "points_matched_players": 11,
+    "best_value": {
+     "season": "2025-26",
+     "manager": "Lloyd",
+     "position": "MID",
+     "player": "Aaronsen",
+     "club": "LEE",
+     "cost": 0.0,
+     "fpl_id": 337,
+     "fpl_name": "Aaronson",
+     "points_that_season": 126
+    },
+    "biggest_bust": {
+     "season": "2025-26",
+     "manager": "Lloyd",
+     "position": "FWD",
+     "player": "Evanilson",
+     "club": "BOU",
+     "cost": 13.0,
+     "fpl_id": 79,
+     "fpl_name": "Evanilson",
+     "points_that_season": 115
+    }
+   }
+  }
+ },
+ {
+  "name": "Yath",
+  "years": [
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "avg_spend": 49.58,
+  "top3_share": 31.6,
+  "pos_split": {
+   "GK": 2.7,
+   "FWD": 39.3,
+   "DEF": 13.1,
+   "MID": 44.9
+  },
+  "fav_clubs": [
+   [
+    "BRE",
+    5
+   ],
+   [
+    "NEW",
+    5
+   ],
+   [
+    "AVL",
+    4
+   ]
+  ],
+  "pts_per_million": 20.6,
+  "total_points_bought": 3060,
+  "max_ever_bid": 19.0,
+  "seasons": {
+   "2023-24": {
+    "squad": [
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Kaoru Mitoma",
+      "club": "BHA",
+      "cost": 8.25,
+      "fpl_id": 121,
+      "fpl_name": "Mitoma",
+      "points_that_season": 74
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Cody Gakpo",
+      "club": "LIV",
+      "cost": 8.0,
+      "fpl_id": 367,
+      "fpl_name": "Gakpo",
+      "points_that_season": 106
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Jack Grealish",
+      "club": "MCI",
+      "cost": 7.25,
+      "fpl_id": 238,
+      "fpl_name": "Grealish",
+      "points_that_season": 50
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Morgan Gibbs-White",
+      "club": "NFO",
+      "cost": 7.0,
+      "fpl_id": 480,
+      "fpl_name": "Gibbs-White",
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Bryan Mbeumo",
+      "club": "BRE",
+      "cost": 5.75,
+      "fpl_id": 427,
+      "fpl_name": "Mbeumo",
+      "points_that_season": 127
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Pervis Estupinan",
+      "club": "BHA",
+      "cost": 5.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Carlton Morris",
+      "club": "LUT",
+      "cost": 2.75,
+      "fpl_id": 571,
+      "fpl_name": "Florentino",
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "James Tarkowski",
+      "club": "EVE",
+      "cost": 2.0,
+      "fpl_id": 229,
+      "fpl_name": "Tarkowski",
+      "points_that_season": 117
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Fabian Schar",
+      "club": "NEW",
+      "cost": 1.5,
+      "fpl_id": 446,
+      "fpl_name": "Sch\u00e4r",
+      "points_that_season": 123
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Kenny Tete",
+      "club": "FUL",
+      "cost": 0.75,
+      "fpl_id": 256,
+      "fpl_name": "Tete",
+      "points_that_season": 27
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "GK",
+      "player": "Jose Sa",
+      "club": "WOL",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Yoane Wissa",
+      "club": "BRE",
+      "cost": 0.5,
+      "fpl_id": 464,
+      "fpl_name": "Wissa",
+      "points_that_season": 131
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Alex Moreno",
+      "club": "AVL",
+      "cost": 0.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Hamed Traore",
+      "club": "BOU",
+      "cost": 0.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Emiliano Buendia",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 41,
+      "fpl_name": "Buend\u00eda",
+      "points_that_season": 0
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 755,
+    "points_matched_players": 9,
+    "best_value": {
+     "season": "2023-24",
+     "manager": "Yath",
+     "position": "FWD",
+     "player": "Yoane Wissa",
+     "club": "BRE",
+     "cost": 0.5,
+     "fpl_id": 464,
+     "fpl_name": "Wissa",
+     "points_that_season": 131
+    },
+    "biggest_bust": {
+     "season": "2023-24",
+     "manager": "Yath",
+     "position": "MID",
+     "player": "Jack Grealish",
+     "club": "MCI",
+     "cost": 7.25,
+     "fpl_id": 238,
+     "fpl_name": "Grealish",
+     "points_that_season": 50
+    }
+   },
+   "2024-25": {
+    "squad": [
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Isak",
+      "club": "NEW",
+      "cost": 19.0,
+      "fpl_id": 379,
+      "fpl_name": "Isak",
+      "points_that_season": 211
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Foden",
+      "club": "MCI",
+      "cost": 15.25,
+      "fpl_id": 398,
+      "fpl_name": "Foden",
+      "points_that_season": 105
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Jota",
+      "club": "LIV",
+      "cost": 5.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Mbeumo",
+      "club": "BRE",
+      "cost": 4.5,
+      "fpl_id": 427,
+      "fpl_name": "Mbeumo",
+      "points_that_season": 236
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Livramento",
+      "club": "NEW",
+      "cost": 1.0,
+      "fpl_id": 450,
+      "fpl_name": "Livramento",
+      "points_that_season": 105
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "GK",
+      "player": "Areola",
+      "club": "WHU",
+      "cost": 0.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Senesi",
+      "club": "BOU",
+      "cost": 0.75,
+      "fpl_id": 498,
+      "fpl_name": "Senesi",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Almiron",
+      "club": "NEW",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Edouard",
+      "club": "CRY",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "GK",
+      "player": "Henderson",
+      "club": "CRY",
+      "cost": 0.25,
+      "fpl_id": 198,
+      "fpl_name": "Henderson",
+      "points_that_season": 135
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Dunk",
+      "club": "BRI",
+      "cost": 0.25,
+      "fpl_id": 116,
+      "fpl_name": "Dunk",
+      "points_that_season": 44
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Tsimikas",
+      "club": "LIV",
+      "cost": 0.25,
+      "fpl_id": 364,
+      "fpl_name": "Tsimikas",
+      "points_that_season": 43
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Rogers",
+      "club": "AVL",
+      "cost": 0.25,
+      "fpl_id": 40,
+      "fpl_name": "Rogers",
+      "points_that_season": 161
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Gusto",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 144,
+      "fpl_name": "Gusto",
+      "points_that_season": 60
+     },
+     {
+      "season": "2024-25",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Duran",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 243,
+      "fpl_name": "Alcaraz",
+      "points_that_season": 44
+     }
+    ],
+    "spend": 48.75,
+    "points_bought": 1144,
+    "points_matched_players": 10,
+    "best_value": {
+     "season": "2024-25",
+     "manager": "Yath",
+     "position": "DEF",
+     "player": "Gusto",
+     "club": "CHE",
+     "cost": 0.0,
+     "fpl_id": 144,
+     "fpl_name": "Gusto",
+     "points_that_season": 60
+    },
+    "biggest_bust": {
+     "season": "2024-25",
+     "manager": "Yath",
+     "position": "MID",
+     "player": "Foden",
+     "club": "MCI",
+     "cost": 15.25,
+     "fpl_id": 398,
+     "fpl_name": "Foden",
+     "points_that_season": 105
+    }
+   },
+   "2025-26": {
+    "squad": [
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Strand Larsen",
+      "club": "WOL",
+      "cost": 12.75,
+      "fpl_id": 222,
+      "fpl_name": "Strand Larsen",
+      "points_that_season": 75
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Schade",
+      "club": "BRE",
+      "cost": 6.0,
+      "fpl_id": 94,
+      "fpl_name": "Schade",
+      "points_that_season": 125
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Semenyo",
+      "club": "BOU",
+      "cost": 5.5,
+      "fpl_id": 397,
+      "fpl_name": "Semenyo",
+      "points_that_season": 202
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Jackson",
+      "club": "NEW",
+      "cost": 5.25,
+      "fpl_id": 166,
+      "fpl_name": "N.Jackson",
+      "points_that_season": 0
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Sarr",
+      "club": "CRY",
+      "cost": 5.0,
+      "fpl_id": 208,
+      "fpl_name": "Sarr",
+      "points_that_season": 117
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "FWD",
+      "player": "Broja",
+      "club": "BUR",
+      "cost": 4.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Tarkowski",
+      "club": "EVE",
+      "cost": 3.0,
+      "fpl_id": 229,
+      "fpl_name": "Tarkowski",
+      "points_that_season": 170
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Milenkovic",
+      "club": "NFO",
+      "cost": 2.75,
+      "fpl_id": 471,
+      "fpl_name": "Milenkovi\u0107",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "GK",
+      "player": "Alisson",
+      "club": "LIV",
+      "cost": 2.5,
+      "fpl_id": 350,
+      "fpl_name": "A.Becker",
+      "points_that_season": 91
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Paqueta",
+      "club": "WHU",
+      "cost": 1.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Nunes",
+      "club": "MCI",
+      "cost": 1.0,
+      "fpl_id": 389,
+      "fpl_name": "Matheus N.",
+      "points_that_season": 154
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Kayode",
+      "club": "BRE",
+      "cost": 0.5,
+      "fpl_id": 88,
+      "fpl_name": "Kayode",
+      "points_that_season": 113
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "DEF",
+      "player": "Smith",
+      "club": "BOU",
+      "cost": 0.25,
+      "fpl_id": 64,
+      "fpl_name": "Smith",
+      "points_that_season": 58
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "GK",
+      "player": "Hermansson",
+      "club": "WHU",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Yath",
+      "position": "MID",
+      "player": "Baleba",
+      "club": "BRI",
+      "cost": 0.0,
+      "fpl_id": 131,
+      "fpl_name": "Baleba",
+      "points_that_season": 56
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 1161,
+    "points_matched_players": 11,
+    "best_value": {
+     "season": "2025-26",
+     "manager": "Yath",
+     "position": "DEF",
+     "player": "Kayode",
+     "club": "BRE",
+     "cost": 0.5,
+     "fpl_id": 88,
+     "fpl_name": "Kayode",
+     "points_that_season": 113
+    },
+    "biggest_bust": {
+     "season": "2025-26",
+     "manager": "Yath",
+     "position": "FWD",
+     "player": "Jackson",
+     "club": "NEW",
+     "cost": 5.25,
+     "fpl_id": 166,
+     "fpl_name": "N.Jackson",
+     "points_that_season": 0
+    }
+   }
+  }
+ },
+ {
+  "name": "Tiggy",
+  "years": [
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "avg_spend": 48.75,
+  "top3_share": 30.3,
+  "pos_split": {
+   "GK": 3.4,
+   "DEF": 22.4,
+   "MID": 29.4,
+   "FWD": 44.8
+  },
+  "fav_clubs": [
+   [
+    "CHE",
+    6
+   ],
+   [
+    "MUN",
+    5
+   ],
+   [
+    "ARS",
+    4
+   ]
+  ],
+  "pts_per_million": 20.6,
+  "total_points_bought": 3006,
+  "max_ever_bid": 16.0,
+  "seasons": {
+   "2023-24": {
+    "squad": [
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Marcus Rashford",
+      "club": "MUN",
+      "cost": 16.0,
+      "fpl_id": 429,
+      "fpl_name": "Rashford",
+      "points_that_season": 108
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Darwin Nunez",
+      "club": "LIV",
+      "cost": 12.75,
+      "fpl_id": 309,
+      "fpl_name": "N\u00fa\u00f1ez",
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Bernardo Silva",
+      "club": "MCI",
+      "cost": 3.5,
+      "fpl_id": 566,
+      "fpl_name": "Silva",
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Ben Mee",
+      "club": "BRE",
+      "cost": 3.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Raphael Varane",
+      "club": "MUN",
+      "cost": 2.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Declan Rice",
+      "club": "ARS",
+      "cost": 2.5,
+      "fpl_id": 13,
+      "fpl_name": "Rice",
+      "points_that_season": 165
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Enzo Fernandez",
+      "club": "CHE",
+      "cost": 2.25,
+      "fpl_id": 155,
+      "fpl_name": "Enzo",
+      "points_that_season": 77
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Gabriel Magalhaes",
+      "club": "ARS",
+      "cost": 2.0,
+      "fpl_id": 4,
+      "fpl_name": "Gabriel",
+      "points_that_season": 149
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "William Saliba",
+      "club": "ARS",
+      "cost": 1.75,
+      "fpl_id": 6,
+      "fpl_name": "Saliba",
+      "points_that_season": 164
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Casemiro",
+      "club": "MUN",
+      "cost": 0.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Josh Brownhill",
+      "club": "BUR",
+      "cost": 0.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Jordan Pickford",
+      "club": "EVE",
+      "cost": 0.5,
+      "fpl_id": 226,
+      "fpl_name": "Pickford",
+      "points_that_season": 153
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Mark Flekken",
+      "club": "BRE",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Tyrone Mings",
+      "club": "AVL",
+      "cost": 0.5,
+      "fpl_id": 33,
+      "fpl_name": "Mings",
+      "points_that_season": 0
+     },
+     {
+      "season": "2023-24",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Mohammad Kudus",
+      "club": "BHA",
+      "cost": 0.5,
+      "fpl_id": 512,
+      "fpl_name": "Kudus",
+      "points_that_season": 137
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 953,
+    "points_matched_players": 8,
+    "best_value": {
+     "season": "2023-24",
+     "manager": "Tiggy",
+     "position": "GK",
+     "player": "Jordan Pickford",
+     "club": "EVE",
+     "cost": 0.5,
+     "fpl_id": 226,
+     "fpl_name": "Pickford",
+     "points_that_season": 153
+    },
+    "biggest_bust": {
+     "season": "2023-24",
+     "manager": "Tiggy",
+     "position": "FWD",
+     "player": "Marcus Rashford",
+     "club": "MUN",
+     "cost": 16.0,
+     "fpl_id": 429,
+     "fpl_name": "Rashford",
+     "points_that_season": 108
+    }
+   },
+   "2024-25": {
+    "squad": [
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Darwin",
+      "club": "LIV",
+      "cost": 8.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Eze",
+      "club": "CRY",
+      "cost": 8.0,
+      "fpl_id": 14,
+      "fpl_name": "Eze",
+      "points_that_season": 148
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Hojlund",
+      "club": "MUN",
+      "cost": 5.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Kudus",
+      "club": "WHU",
+      "cost": 4.75,
+      "fpl_id": 512,
+      "fpl_name": "Kudus",
+      "points_that_season": 106
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Van Dijk",
+      "club": "LIV",
+      "cost": 4.25,
+      "fpl_id": 356,
+      "fpl_name": "Virgil",
+      "points_that_season": 143
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Smith-Rowe",
+      "club": "FUL",
+      "cost": 4.0,
+      "fpl_id": 262,
+      "fpl_name": "Smith Rowe",
+      "points_that_season": 114
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Maatsen",
+      "club": "AVL",
+      "cost": 3.5,
+      "fpl_id": 36,
+      "fpl_name": "Maatsen",
+      "points_that_season": 57
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Munoz",
+      "club": "CRY",
+      "cost": 3.25,
+      "fpl_id": 201,
+      "fpl_name": "Mu\u00f1oz",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Ederson",
+      "club": "MCI",
+      "cost": 2.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Osimhen",
+      "club": "CHE",
+      "cost": 2.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Romero",
+      "club": "TOT",
+      "cost": 0.75,
+      "fpl_id": 500,
+      "fpl_name": "Romero",
+      "points_that_season": 49
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Robinson",
+      "club": "FUL",
+      "cost": 0.75,
+      "fpl_id": 254,
+      "fpl_name": "Robinson",
+      "points_that_season": 106
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Sanchez",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 140,
+      "fpl_name": "S\u00e1nchez",
+      "points_that_season": 126
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Harrison",
+      "club": "EVE",
+      "cost": 0.0,
+      "fpl_id": 342,
+      "fpl_name": "Harrison",
+      "points_that_season": 81
+     },
+     {
+      "season": "2024-25",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Hutchison",
+      "club": "IPS",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     }
+    ],
+    "spend": 46.75,
+    "points_bought": 930,
+    "points_matched_players": 9,
+    "best_value": {
+     "season": "2024-25",
+     "manager": "Tiggy",
+     "position": "GK",
+     "player": "Sanchez",
+     "club": "CHE",
+     "cost": 0.0,
+     "fpl_id": 140,
+     "fpl_name": "S\u00e1nchez",
+     "points_that_season": 126
+    },
+    "biggest_bust": {
+     "season": "2024-25",
+     "manager": "Tiggy",
+     "position": "MID",
+     "player": "Eze",
+     "club": "CRY",
+     "cost": 8.0,
+     "fpl_id": 14,
+     "fpl_name": "Eze",
+     "points_that_season": 148
+    }
+   },
+   "2025-26": {
+    "squad": [
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Gyokeres",
+      "club": "ARS",
+      "cost": 15.5,
+      "fpl_id": 25,
+      "fpl_name": "Gy\u00f6keres",
+      "points_that_season": 128
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Cunha",
+      "club": "MUN",
+      "cost": 8.25,
+      "fpl_id": 428,
+      "fpl_name": "Cunha",
+      "points_that_season": 143
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Elanga",
+      "club": "NEW",
+      "cost": 5.25,
+      "fpl_id": 454,
+      "fpl_name": "Elanga",
+      "points_that_season": 48
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Fullkrug",
+      "club": "WHU",
+      "cost": 5.25,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Munoz",
+      "club": "CRY",
+      "cost": 2.75,
+      "fpl_id": 201,
+      "fpl_name": "Mu\u00f1oz",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Wan-Bissaka",
+      "club": "WHU",
+      "cost": 2.25,
+      "fpl_id": 611,
+      "fpl_name": "Wan-Bissaka",
+      "points_that_season": 67
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Hall",
+      "club": "NEW",
+      "cost": 2.25,
+      "fpl_id": 449,
+      "fpl_name": "Hall",
+      "points_that_season": 79
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Sels",
+      "club": "NFO",
+      "cost": 2.0,
+      "fpl_id": 467,
+      "fpl_name": "Sels",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "Konsa",
+      "club": "AVL",
+      "cost": 1.75,
+      "fpl_id": 31,
+      "fpl_name": "Konsa",
+      "points_that_season": 100
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Caicedo",
+      "club": "CHE",
+      "cost": 1.5,
+      "fpl_id": 159,
+      "fpl_name": "Caicedo",
+      "points_that_season": 110
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Cherki",
+      "club": "MCI",
+      "cost": 1.5,
+      "fpl_id": 399,
+      "fpl_name": "Cherki",
+      "points_that_season": 135
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "DEF",
+      "player": "James",
+      "club": "CHE",
+      "cost": 1.25,
+      "fpl_id": 142,
+      "fpl_name": "James",
+      "points_that_season": 115
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "GK",
+      "player": "Vice",
+      "club": "BUR",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "MID",
+      "player": "Garnacho",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 160,
+      "fpl_name": "Garnacho",
+      "points_that_season": 56
+     },
+     {
+      "season": "2025-26",
+      "manager": "Tiggy",
+      "position": "FWD",
+      "player": "Calvert-Lewin",
+      "club": "EVE",
+      "cost": 0.0,
+      "fpl_id": 346,
+      "fpl_name": "Calvert-Lewin",
+      "points_that_season": 142
+     }
+    ],
+    "spend": 49.5,
+    "points_bought": 1123,
+    "points_matched_players": 11,
+    "best_value": {
+     "season": "2025-26",
+     "manager": "Tiggy",
+     "position": "FWD",
+     "player": "Calvert-Lewin",
+     "club": "EVE",
+     "cost": 0.0,
+     "fpl_id": 346,
+     "fpl_name": "Calvert-Lewin",
+     "points_that_season": 142
+    },
+    "biggest_bust": {
+     "season": "2025-26",
+     "manager": "Tiggy",
+     "position": "FWD",
+     "player": "Gyokeres",
+     "club": "ARS",
+     "cost": 15.5,
+     "fpl_id": 25,
+     "fpl_name": "Gy\u00f6keres",
+     "points_that_season": 128
     }
    }
   }
@@ -4749,8 +4749,8 @@
     4
    ]
   ],
-  "pts_per_million": 21.8,
-  "total_points_bought": 3265,
+  "pts_per_million": 20.5,
+  "total_points_bought": 3072,
   "max_ever_bid": 16.0,
   "seasons": {
    "2023-24": {
@@ -4863,7 +4863,7 @@
       "cost": 0.0,
       "fpl_id": 494,
       "fpl_name": "Vicario",
-      "points_that_season": 112
+      "points_that_season": null
      },
      {
       "season": "2023-24",
@@ -4922,18 +4922,18 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 628,
-    "points_matched_players": 7,
+    "points_bought": 516,
+    "points_matched_players": 6,
     "best_value": {
      "season": "2023-24",
      "manager": "Gav",
-     "position": "GK",
-     "player": "Vicario",
-     "club": "TOT",
+     "position": "DEF",
+     "player": "Nathan Collins",
+     "club": "BRE",
      "cost": 0.0,
-     "fpl_id": 494,
-     "fpl_name": "Vicario",
-     "points_that_season": 112
+     "fpl_id": 84,
+     "fpl_name": "Collins",
+     "points_that_season": 84
     },
     "biggest_bust": {
      "season": "2023-24",
@@ -5273,7 +5273,7 @@
       "cost": 0.5,
       "fpl_id": 455,
       "fpl_name": "Tonali",
-      "points_that_season": 81
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -5310,8 +5310,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 1516,
-    "points_matched_players": 14,
+    "points_bought": 1435,
+    "points_matched_players": 13,
     "best_value": {
      "season": "2025-26",
      "manager": "Gav",
@@ -5365,8 +5365,8 @@
     3
    ]
   ],
-  "pts_per_million": 21.1,
-  "total_points_bought": 2103,
+  "pts_per_million": 19.2,
+  "total_points_bought": 1919,
   "max_ever_bid": 29.75,
   "seasons": {
    "2023-24": {
@@ -5662,7 +5662,7 @@
       "cost": 0.5,
       "fpl_id": 497,
       "fpl_name": "Dubravka",
-      "points_that_season": 96
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -5673,7 +5673,7 @@
       "cost": 0.5,
       "fpl_id": 482,
       "fpl_name": "Hudson-Odoi",
-      "points_that_season": 88
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -5732,8 +5732,8 @@
      }
     ],
     "spend": 49.75,
-    "points_bought": 1250,
-    "points_matched_players": 15,
+    "points_bought": 1066,
+    "points_matched_players": 13,
     "best_value": {
      "season": "2025-26",
      "manager": "Efe",
@@ -5755,428 +5755,6 @@
      "fpl_id": 7,
      "fpl_name": "Lewis-Skelly",
      "points_that_season": 29
-    }
-   }
-  }
- },
- {
-  "name": "Simon",
-  "years": [
-   "2024-25",
-   "2025-26"
-  ],
-  "avg_spend": 50.0,
-  "top3_share": 51.2,
-  "pos_split": {
-   "GK": 1.2,
-   "DEF": 12.8,
-   "MID": 58.0,
-   "FWD": 28.0
-  },
-  "fav_clubs": [
-   [
-    "LIV",
-    5
-   ],
-   [
-    "ARS",
-    4
-   ],
-   [
-    "LEI",
-    3
-   ]
-  ],
-  "pts_per_million": 20.1,
-  "total_points_bought": 2013,
-  "max_ever_bid": 19.0,
-  "seasons": {
-   "2024-25": {
-    "squad": [
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Saka",
-      "club": "ARS",
-      "cost": 19.0,
-      "fpl_id": 12,
-      "fpl_name": "Saka",
-      "points_that_season": 127
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Odegaard",
-      "club": "ARS",
-      "cost": 14.75,
-      "fpl_id": 15,
-      "fpl_name": "\u00d8degaard",
-      "points_that_season": 116
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Saliba",
-      "club": "ARS",
-      "cost": 5.25,
-      "fpl_id": 6,
-      "fpl_name": "Saliba",
-      "points_that_season": 130
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Vardy",
-      "club": "LEI",
-      "cost": 2.75,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Walker",
-      "club": "MCI",
-      "cost": 2.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Carvalho",
-      "club": "BRE",
-      "cost": 2.5,
-      "fpl_id": 100,
-      "fpl_name": "Carvalho",
-      "points_that_season": 35
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Awoniyi",
-      "club": "NFO",
-      "cost": 2.0,
-      "fpl_id": 492,
-      "fpl_name": "Awoniyi",
-      "points_that_season": 32
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Konate",
-      "club": "LIV",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Lukaku",
-      "club": "AVL",
-      "cost": 0.5,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Neto",
-      "club": "CHE",
-      "cost": 0.25,
-      "fpl_id": 156,
-      "fpl_name": "Neto",
-      "points_that_season": 104
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "GK",
-      "player": "Hermansson",
-      "club": "LEI",
-      "cost": 0.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "GK",
-      "player": "Ward",
-      "club": "LEI",
-      "cost": 0.0,
-      "fpl_id": 52,
-      "fpl_name": "Alysson",
-      "points_that_season": null
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Badiashile",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 146,
-      "fpl_name": "B.Badiashile",
-      "points_that_season": 7
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Bradley",
-      "club": "LIV",
-      "cost": 0.0,
-      "fpl_id": 360,
-      "fpl_name": "Bradley",
-      "points_that_season": 41
-     },
-     {
-      "season": "2024-25",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Savio",
-      "club": "MCI",
-      "cost": 0.0,
-      "fpl_id": 403,
-      "fpl_name": "S\u00e1vio",
-      "points_that_season": 106
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 698,
-    "points_matched_players": 9,
-    "best_value": {
-     "season": "2024-25",
-     "manager": "Simon",
-     "position": "MID",
-     "player": "Savio",
-     "club": "MCI",
-     "cost": 0.0,
-     "fpl_id": 403,
-     "fpl_name": "S\u00e1vio",
-     "points_that_season": 106
-    },
-    "biggest_bust": {
-     "season": "2024-25",
-     "manager": "Simon",
-     "position": "MID",
-     "player": "Saka",
-     "club": "ARS",
-     "cost": 19.0,
-     "fpl_id": 12,
-     "fpl_name": "Saka",
-     "points_that_season": 127
-    }
-   },
-   "2025-26": {
-    "squad": [
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Wirtz",
-      "club": "LIV",
-      "cost": 17.5,
-      "fpl_id": 366,
-      "fpl_name": "Wirtz",
-      "points_that_season": 125
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Ekitike",
-      "club": "LIV",
-      "cost": 13.75,
-      "fpl_id": 380,
-      "fpl_name": "Ekitik\u00e9",
-      "points_that_season": 125
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Havertz",
-      "club": "ARS",
-      "cost": 9.0,
-      "fpl_id": 26,
-      "fpl_name": "Havertz",
-      "points_that_season": 36
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Konate",
-      "club": "LIV",
-      "cost": 3.0,
-      "fpl_id": null,
-      "fpl_name": null,
-      "points_that_season": null
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Doku",
-      "club": "MCI",
-      "cost": 2.5,
-      "fpl_id": 400,
-      "fpl_name": "Doku",
-      "points_that_season": 120
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Van De Ven",
-      "club": "TOT",
-      "cost": 1.5,
-      "fpl_id": 112,
-      "fpl_name": "Van Hecke",
-      "points_that_season": 148
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "GK",
-      "player": "Martinez",
-      "club": "AVL",
-      "cost": 1.25,
-      "fpl_id": 28,
-      "fpl_name": "Martinez",
-      "points_that_season": 120
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Barnes",
-      "club": "NEW",
-      "cost": 1.25,
-      "fpl_id": 453,
-      "fpl_name": "Barnes",
-      "points_that_season": 106
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Tanaka",
-      "club": "LEE",
-      "cost": 0.25,
-      "fpl_id": 345,
-      "fpl_name": "Tanaka",
-      "points_that_season": 67
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "GK",
-      "player": "Bizot",
-      "club": "AVL",
-      "cost": 0.0,
-      "fpl_id": 29,
-      "fpl_name": "M.Bizot",
-      "points_that_season": 16
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Gusto",
-      "club": "CHE",
-      "cost": 0.0,
-      "fpl_id": 144,
-      "fpl_name": "Gusto",
-      "points_that_season": 96
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Dunk",
-      "club": "BRI",
-      "cost": 0.0,
-      "fpl_id": 116,
-      "fpl_name": "Dunk",
-      "points_that_season": 100
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "DEF",
-      "player": "Senesi",
-      "club": "BOU",
-      "cost": 0.0,
-      "fpl_id": 498,
-      "fpl_name": "Senesi",
-      "points_that_season": 175
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "MID",
-      "player": "Joelinton",
-      "club": "NEW",
-      "cost": 0.0,
-      "fpl_id": 458,
-      "fpl_name": "Joelinton",
-      "points_that_season": 73
-     },
-     {
-      "season": "2025-26",
-      "manager": "Simon",
-      "position": "FWD",
-      "player": "Samu",
-      "club": "NEW",
-      "cost": 0.0,
-      "fpl_id": 149,
-      "fpl_name": "Colwill",
-      "points_that_season": 8
-     }
-    ],
-    "spend": 50.0,
-    "points_bought": 1315,
-    "points_matched_players": 14,
-    "best_value": {
-     "season": "2025-26",
-     "manager": "Simon",
-     "position": "DEF",
-     "player": "Gusto",
-     "club": "CHE",
-     "cost": 0.0,
-     "fpl_id": 144,
-     "fpl_name": "Gusto",
-     "points_that_season": 96
-    },
-    "biggest_bust": {
-     "season": "2025-26",
-     "manager": "Simon",
-     "position": "FWD",
-     "player": "Havertz",
-     "club": "ARS",
-     "cost": 9.0,
-     "fpl_id": 26,
-     "fpl_name": "Havertz",
-     "points_that_season": 36
     }
    }
   }
@@ -6210,8 +5788,8 @@
     4
    ]
   ],
-  "pts_per_million": 19.4,
-  "total_points_bought": 2816,
+  "pts_per_million": 18.5,
+  "total_points_bought": 2688,
   "max_ever_bid": 22.75,
   "seasons": {
    "2023-24": {
@@ -6551,7 +6129,7 @@
       "cost": 0.0,
       "fpl_id": 473,
       "fpl_name": "Aina",
-      "points_that_season": 128
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -6577,18 +6155,18 @@
      }
     ],
     "spend": 45.25,
-    "points_bought": 1027,
-    "points_matched_players": 11,
+    "points_bought": 899,
+    "points_matched_players": 10,
     "best_value": {
      "season": "2024-25",
      "manager": "Oli",
      "position": "DEF",
-     "player": "Aina",
-     "club": "NFO",
+     "player": "Hall",
+     "club": "NEW",
      "cost": 0.0,
-     "fpl_id": 473,
-     "fpl_name": "Aina",
-     "points_that_season": 128
+     "fpl_id": 449,
+     "fpl_name": "Hall",
+     "points_that_season": 102
     },
     "biggest_bust": {
      "season": "2024-25",
@@ -6827,8 +6405,8 @@
     6
    ]
   ],
-  "pts_per_million": 18.7,
-  "total_points_bought": 2796,
+  "pts_per_million": 16.7,
+  "total_points_bought": 2501,
   "max_ever_bid": 17.5,
   "seasons": {
    "2023-24": {
@@ -7168,7 +6746,7 @@
       "cost": 0.0,
       "fpl_id": 147,
       "fpl_name": "Tosin",
-      "points_that_season": 71
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -7190,12 +6768,12 @@
       "cost": 0.0,
       "fpl_id": 470,
       "fpl_name": "Morato",
-      "points_that_season": 36
+      "points_that_season": null
      }
     ],
     "spend": 50.0,
-    "points_bought": 912,
-    "points_matched_players": 12,
+    "points_bought": 805,
+    "points_matched_players": 10,
     "best_value": {
      "season": "2024-25",
      "manager": "Deepesh",
@@ -7263,7 +6841,7 @@
       "cost": 7.75,
       "fpl_id": 480,
       "fpl_name": "Gibbs-White",
-      "points_that_season": 188
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -7388,8 +6966,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 1021,
-    "points_matched_players": 11,
+    "points_bought": 833,
+    "points_matched_players": 10,
     "best_value": {
      "season": "2025-26",
      "manager": "Deepesh",
@@ -7411,6 +6989,428 @@
      "fpl_id": 526,
      "fpl_name": "Solanke",
      "points_that_season": 40
+    }
+   }
+  }
+ },
+ {
+  "name": "Simon",
+  "years": [
+   "2024-25",
+   "2025-26"
+  ],
+  "avg_spend": 50.0,
+  "top3_share": 51.2,
+  "pos_split": {
+   "GK": 1.2,
+   "DEF": 12.8,
+   "MID": 58.0,
+   "FWD": 28.0
+  },
+  "fav_clubs": [
+   [
+    "LIV",
+    5
+   ],
+   [
+    "ARS",
+    4
+   ],
+   [
+    "LEI",
+    3
+   ]
+  ],
+  "pts_per_million": 15.8,
+  "total_points_bought": 1584,
+  "max_ever_bid": 19.0,
+  "seasons": {
+   "2024-25": {
+    "squad": [
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Saka",
+      "club": "ARS",
+      "cost": 19.0,
+      "fpl_id": 12,
+      "fpl_name": "Saka",
+      "points_that_season": 127
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Odegaard",
+      "club": "ARS",
+      "cost": 14.75,
+      "fpl_id": 15,
+      "fpl_name": "\u00d8degaard",
+      "points_that_season": 116
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Saliba",
+      "club": "ARS",
+      "cost": 5.25,
+      "fpl_id": 6,
+      "fpl_name": "Saliba",
+      "points_that_season": 130
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Vardy",
+      "club": "LEI",
+      "cost": 2.75,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Walker",
+      "club": "MCI",
+      "cost": 2.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Carvalho",
+      "club": "BRE",
+      "cost": 2.5,
+      "fpl_id": 100,
+      "fpl_name": "Carvalho",
+      "points_that_season": 35
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Awoniyi",
+      "club": "NFO",
+      "cost": 2.0,
+      "fpl_id": 492,
+      "fpl_name": "Awoniyi",
+      "points_that_season": 32
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Konate",
+      "club": "LIV",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Lukaku",
+      "club": "AVL",
+      "cost": 0.5,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Neto",
+      "club": "CHE",
+      "cost": 0.25,
+      "fpl_id": 156,
+      "fpl_name": "Neto",
+      "points_that_season": 104
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "GK",
+      "player": "Hermansson",
+      "club": "LEI",
+      "cost": 0.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "GK",
+      "player": "Ward",
+      "club": "LEI",
+      "cost": 0.0,
+      "fpl_id": 52,
+      "fpl_name": "Alysson",
+      "points_that_season": null
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Badiashile",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 146,
+      "fpl_name": "B.Badiashile",
+      "points_that_season": 7
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Bradley",
+      "club": "LIV",
+      "cost": 0.0,
+      "fpl_id": 360,
+      "fpl_name": "Bradley",
+      "points_that_season": 41
+     },
+     {
+      "season": "2024-25",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Savio",
+      "club": "MCI",
+      "cost": 0.0,
+      "fpl_id": 403,
+      "fpl_name": "S\u00e1vio",
+      "points_that_season": null
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 592,
+    "points_matched_players": 8,
+    "best_value": {
+     "season": "2024-25",
+     "manager": "Simon",
+     "position": "MID",
+     "player": "Neto",
+     "club": "CHE",
+     "cost": 0.25,
+     "fpl_id": 156,
+     "fpl_name": "Neto",
+     "points_that_season": 104
+    },
+    "biggest_bust": {
+     "season": "2024-25",
+     "manager": "Simon",
+     "position": "MID",
+     "player": "Saka",
+     "club": "ARS",
+     "cost": 19.0,
+     "fpl_id": 12,
+     "fpl_name": "Saka",
+     "points_that_season": 127
+    }
+   },
+   "2025-26": {
+    "squad": [
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Wirtz",
+      "club": "LIV",
+      "cost": 17.5,
+      "fpl_id": 366,
+      "fpl_name": "Wirtz",
+      "points_that_season": 125
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Ekitike",
+      "club": "LIV",
+      "cost": 13.75,
+      "fpl_id": 380,
+      "fpl_name": "Ekitik\u00e9",
+      "points_that_season": 125
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Havertz",
+      "club": "ARS",
+      "cost": 9.0,
+      "fpl_id": 26,
+      "fpl_name": "Havertz",
+      "points_that_season": 36
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Konate",
+      "club": "LIV",
+      "cost": 3.0,
+      "fpl_id": null,
+      "fpl_name": null,
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Doku",
+      "club": "MCI",
+      "cost": 2.5,
+      "fpl_id": 400,
+      "fpl_name": "Doku",
+      "points_that_season": 120
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Van De Ven",
+      "club": "TOT",
+      "cost": 1.5,
+      "fpl_id": 112,
+      "fpl_name": "Van Hecke",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "GK",
+      "player": "Martinez",
+      "club": "AVL",
+      "cost": 1.25,
+      "fpl_id": 28,
+      "fpl_name": "Martinez",
+      "points_that_season": 120
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Barnes",
+      "club": "NEW",
+      "cost": 1.25,
+      "fpl_id": 453,
+      "fpl_name": "Barnes",
+      "points_that_season": 106
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Tanaka",
+      "club": "LEE",
+      "cost": 0.25,
+      "fpl_id": 345,
+      "fpl_name": "Tanaka",
+      "points_that_season": 67
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "GK",
+      "player": "Bizot",
+      "club": "AVL",
+      "cost": 0.0,
+      "fpl_id": 29,
+      "fpl_name": "M.Bizot",
+      "points_that_season": 16
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Gusto",
+      "club": "CHE",
+      "cost": 0.0,
+      "fpl_id": 144,
+      "fpl_name": "Gusto",
+      "points_that_season": 96
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Dunk",
+      "club": "BRI",
+      "cost": 0.0,
+      "fpl_id": 116,
+      "fpl_name": "Dunk",
+      "points_that_season": 100
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "DEF",
+      "player": "Senesi",
+      "club": "BOU",
+      "cost": 0.0,
+      "fpl_id": 498,
+      "fpl_name": "Senesi",
+      "points_that_season": null
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "MID",
+      "player": "Joelinton",
+      "club": "NEW",
+      "cost": 0.0,
+      "fpl_id": 458,
+      "fpl_name": "Joelinton",
+      "points_that_season": 73
+     },
+     {
+      "season": "2025-26",
+      "manager": "Simon",
+      "position": "FWD",
+      "player": "Samu",
+      "club": "NEW",
+      "cost": 0.0,
+      "fpl_id": 149,
+      "fpl_name": "Colwill",
+      "points_that_season": 8
+     }
+    ],
+    "spend": 50.0,
+    "points_bought": 992,
+    "points_matched_players": 12,
+    "best_value": {
+     "season": "2025-26",
+     "manager": "Simon",
+     "position": "DEF",
+     "player": "Gusto",
+     "club": "CHE",
+     "cost": 0.0,
+     "fpl_id": 144,
+     "fpl_name": "Gusto",
+     "points_that_season": 96
+    },
+    "biggest_bust": {
+     "season": "2025-26",
+     "manager": "Simon",
+     "position": "FWD",
+     "player": "Havertz",
+     "club": "ARS",
+     "cost": 9.0,
+     "fpl_id": 26,
+     "fpl_name": "Havertz",
+     "points_that_season": 36
     }
    }
   }
@@ -7671,8 +7671,8 @@
     4
    ]
   ],
-  "pts_per_million": 14.0,
-  "total_points_bought": 2093,
+  "pts_per_million": 12.9,
+  "total_points_bought": 1934,
   "max_ever_bid": 20.5,
   "seasons": {
    "2023-24": {
@@ -7946,7 +7946,7 @@
       "cost": 3.0,
       "fpl_id": 482,
       "fpl_name": "Hudson-Odoi",
-      "points_that_season": 103
+      "points_that_season": null
      },
      {
       "season": "2024-25",
@@ -8038,8 +8038,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 682,
-    "points_matched_players": 7,
+    "points_bought": 579,
+    "points_matched_players": 6,
     "best_value": {
      "season": "2024-25",
      "manager": "Rael",
@@ -8074,7 +8074,7 @@
       "cost": 12.0,
       "fpl_id": 401,
       "fpl_name": "Marmoush",
-      "points_that_season": 56
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -8232,8 +8232,8 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 800,
-    "points_matched_players": 12,
+    "points_bought": 744,
+    "points_matched_players": 11,
     "best_value": {
      "season": "2025-26",
      "manager": "Rael",
@@ -8288,8 +8288,8 @@
     3
    ]
   ],
-  "pts_per_million": 12.9,
-  "total_points_bought": 1929,
+  "pts_per_million": 12.0,
+  "total_points_bought": 1801,
   "max_ever_bid": 29.0,
   "seasons": {
    "2023-24": {
@@ -8779,7 +8779,7 @@
       "cost": 0.0,
       "fpl_id": 469,
       "fpl_name": "N.Williams",
-      "points_that_season": 128
+      "points_that_season": null
      },
      {
       "season": "2025-26",
@@ -8849,18 +8849,18 @@
      }
     ],
     "spend": 50.0,
-    "points_bought": 776,
-    "points_matched_players": 8,
+    "points_bought": 648,
+    "points_matched_players": 7,
     "best_value": {
      "season": "2025-26",
      "manager": "Ciaran",
      "position": "DEF",
-     "player": "Williams",
-     "club": "NFO",
+     "player": "O'Brien",
+     "club": "EVE",
      "cost": 0.0,
-     "fpl_id": 469,
-     "fpl_name": "N.Williams",
-     "points_that_season": 128
+     "fpl_id": 232,
+     "fpl_name": "O'Brien",
+     "points_that_season": 116
     },
     "biggest_bust": {
      "season": "2025-26",

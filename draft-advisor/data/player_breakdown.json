@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-25T12:01:15Z",
+  "fpl_baked_at": "2026-12-26T11:35:20Z",
   "sales": 645,
   "unique_players": 391,
   "matched_to_fpl": 263
@@ -614,13 +614,13 @@
      "price": 6.0,
      "buyer": "Ali",
      "club_then": "NFO",
-     "points_that_season": 200
+     "points_that_season": null
     },
     "2025-26": {
      "price": 14.25,
      "buyer": "Lloyd",
      "club_then": "NFO",
-     "points_that_season": 41
+     "points_that_season": null
     }
    }
   },
@@ -881,7 +881,7 @@
      "price": 12.0,
      "buyer": "Rael",
      "club_then": "MCI",
-     "points_that_season": 56
+     "points_that_season": null
     }
    }
   },
@@ -1361,19 +1361,19 @@
      "price": 7.0,
      "buyer": "Yath",
      "club_then": "NFO",
-     "points_that_season": 142
+     "points_that_season": null
     },
     "2024-25": {
      "price": 5.5,
      "buyer": "Friede",
      "club_then": "NFO",
-     "points_that_season": 154
+     "points_that_season": null
     },
     "2025-26": {
      "price": 7.75,
      "buyer": "Deepesh",
      "club_then": "NFO",
-     "points_that_season": 188
+     "points_that_season": null
     }
    }
   },
@@ -3389,13 +3389,13 @@
      "price": 3.25,
      "buyer": "Tiggy",
      "club_then": "CRY",
-     "points_that_season": 142
+     "points_that_season": null
     },
     "2025-26": {
      "price": 2.75,
      "buyer": "Tiggy",
      "club_then": "CRY",
-     "points_that_season": 136
+     "points_that_season": null
     }
    }
   },
@@ -3677,13 +3677,13 @@
      "price": 3.0,
      "buyer": "Rael",
      "club_then": "NFO",
-     "points_that_season": 103
+     "points_that_season": null
     },
     "2025-26": {
      "price": 0.5,
      "buyer": "Efe",
      "club_then": "NFO",
-     "points_that_season": 88
+     "points_that_season": null
     }
    }
   },
@@ -3845,7 +3845,7 @@
      "price": 2.75,
      "buyer": "Yath",
      "club_then": "NFO",
-     "points_that_season": 119
+     "points_that_season": null
     }
    }
   },
@@ -3866,7 +3866,7 @@
      "price": 2.75,
      "buyer": "Lloyd",
      "club_then": "NFO",
-     "points_that_season": 83
+     "points_that_season": null
     }
    }
   },
@@ -4685,13 +4685,13 @@
      "price": 0.0,
      "buyer": "Oli",
      "club_then": "NFO",
-     "points_that_season": 128
+     "points_that_season": null
     },
     "2025-26": {
      "price": 2.0,
      "buyer": "Lloyd",
      "club_then": "NFO",
-     "points_that_season": 67
+     "points_that_season": null
     }
    }
   },
@@ -4733,7 +4733,7 @@
      "price": 2.0,
      "buyer": "Tiggy",
      "club_then": "NFO",
-     "points_that_season": 105
+     "points_that_season": null
     }
    }
   },
@@ -4754,7 +4754,7 @@
      "price": 2.0,
      "buyer": "Luke",
      "club_then": "NFO",
-     "points_that_season": 114
+     "points_that_season": null
     }
    }
   },
@@ -4775,19 +4775,19 @@
      "price": 0.0,
      "buyer": "Gav",
      "club_then": "TOT",
-     "points_that_season": 112
+     "points_that_season": null
     },
     "2024-25": {
      "price": 1.75,
      "buyer": "Richard",
      "club_then": "TOT",
-     "points_that_season": 66
+     "points_that_season": null
     },
     "2025-26": {
      "price": 1.25,
      "buyer": "Friede",
      "club_then": "TOT",
-     "points_that_season": 90
+     "points_that_season": null
     }
    }
   },
@@ -5216,13 +5216,13 @@
      "price": 1.5,
      "buyer": "Maccers",
      "club_then": "TOT",
-     "points_that_season": 87
+     "points_that_season": null
     },
     "2025-26": {
      "price": 1.5,
      "buyer": "Simon",
      "club_then": "TOT",
-     "points_that_season": 148
+     "points_that_season": null
     }
    }
   },
@@ -5372,13 +5372,13 @@
      "price": 1.25,
      "buyer": "Friede",
      "club_then": "NEW",
-     "points_that_season": 16
+     "points_that_season": null
     },
     "2025-26": {
      "price": 0.5,
      "buyer": "Gav",
      "club_then": "NEW",
-     "points_that_season": 81
+     "points_that_season": null
     }
    }
   },
@@ -6113,13 +6113,13 @@
      "price": 0.75,
      "buyer": "Yath",
      "club_then": "BOU",
-     "points_that_season": 31
+     "points_that_season": null
     },
     "2025-26": {
      "price": 0.0,
      "buyer": "Simon",
      "club_then": "BOU",
-     "points_that_season": 175
+     "points_that_season": null
     }
    }
   },
@@ -6221,19 +6221,19 @@
      "price": 0.0,
      "buyer": "Richard",
      "club_then": "NEW",
-     "points_that_season": 75
+     "points_that_season": null
     },
     "2024-25": {
      "price": 0.0,
      "buyer": "Lloyd",
      "club_then": "NEW",
-     "points_that_season": 44
+     "points_that_season": null
     },
     "2025-26": {
      "price": 0.5,
      "buyer": "Efe",
      "club_then": "BUR",
-     "points_that_season": 96
+     "points_that_season": null
     }
    }
   },
@@ -7499,7 +7499,7 @@
      "price": 0.0,
      "buyer": "Deepesh",
      "club_then": "NFO",
-     "points_that_season": 36
+     "points_that_season": null
     }
    }
   },
@@ -8390,13 +8390,13 @@
      "price": 0.0,
      "buyer": "Ali",
      "club_then": "NFO",
-     "points_that_season": 109
+     "points_that_season": null
     },
     "2025-26": {
      "price": 0.0,
      "buyer": "Ciaran",
      "club_then": "NFO",
-     "points_that_season": 128
+     "points_that_season": null
     }
    }
   },
@@ -8486,7 +8486,7 @@
      "price": 0.0,
      "buyer": "Deepesh",
      "club_then": "CHE",
-     "points_that_season": 71
+     "points_that_season": null
     }
    }
   },
@@ -8624,7 +8624,7 @@
      "price": 0.0,
      "buyer": "Simon",
      "club_then": "MCI",
-     "points_that_season": 106
+     "points_that_season": null
     }
    }
   },
@@ -9098,7 +9098,7 @@
      "price": 0.0,
      "buyer": "Richard",
      "club_then": "NFO",
-     "points_that_season": 50
+     "points_that_season": null
     }
    }
   },

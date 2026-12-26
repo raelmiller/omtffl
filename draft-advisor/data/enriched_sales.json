@@ -107,7 +107,7 @@
   "cost": 7.0,
   "fpl_id": 480,
   "fpl_name": "Gibbs-White",
-  "points_that_season": 142
+  "points_that_season": null
  },
  {
   "season": "2023-24",
@@ -514,7 +514,7 @@
   "cost": 0.0,
   "fpl_id": 494,
   "fpl_name": "Vicario",
-  "points_that_season": 112
+  "points_that_season": null
  },
  {
   "season": "2023-24",
@@ -679,7 +679,7 @@
   "cost": 0.0,
   "fpl_id": 497,
   "fpl_name": "Dubravka",
-  "points_that_season": 75
+  "points_that_season": null
  },
  {
   "season": "2023-24",
@@ -1119,7 +1119,7 @@
   "cost": 1.25,
   "fpl_id": 455,
   "fpl_name": "Tonali",
-  "points_that_season": 16
+  "points_that_season": null
  },
  {
   "season": "2023-24",
@@ -2186,7 +2186,7 @@
   "cost": 0.75,
   "fpl_id": 498,
   "fpl_name": "Senesi",
-  "points_that_season": 31
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -2681,7 +2681,7 @@
   "cost": 3.25,
   "fpl_id": 201,
   "fpl_name": "Mu\u00f1oz",
-  "points_that_season": 142
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -2846,7 +2846,7 @@
   "cost": 0.0,
   "fpl_id": 469,
   "fpl_name": "N.Williams",
-  "points_that_season": 109
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -2956,7 +2956,7 @@
   "cost": 6.0,
   "fpl_id": 490,
   "fpl_name": "Wood",
-  "points_that_season": 200
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -2978,7 +2978,7 @@
   "cost": 1.75,
   "fpl_id": 494,
   "fpl_name": "Vicario",
-  "points_that_season": 66
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3209,7 +3209,7 @@
   "cost": 0.0,
   "fpl_id": 147,
   "fpl_name": "Tosin",
-  "points_that_season": 71
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3297,7 +3297,7 @@
   "cost": 0.0,
   "fpl_id": 470,
   "fpl_name": "Morato",
-  "points_that_season": 36
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3429,7 +3429,7 @@
   "cost": 0.0,
   "fpl_id": 403,
   "fpl_name": "S\u00e1vio",
-  "points_that_season": 106
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3550,7 +3550,7 @@
   "cost": 5.5,
   "fpl_id": 480,
   "fpl_name": "Gibbs-White",
-  "points_that_season": 154
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3671,7 +3671,7 @@
   "cost": 1.5,
   "fpl_id": 112,
   "fpl_name": "Van Hecke",
-  "points_that_season": 87
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -3858,7 +3858,7 @@
   "cost": 0.0,
   "fpl_id": 473,
   "fpl_name": "Aina",
-  "points_that_season": 128
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -4067,7 +4067,7 @@
   "cost": 3.0,
   "fpl_id": 482,
   "fpl_name": "Hudson-Odoi",
-  "points_that_season": 103
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -4144,7 +4144,7 @@
   "cost": 0.0,
   "fpl_id": 497,
   "fpl_name": "Dubravka",
-  "points_that_season": 44
+  "points_that_season": null
  },
  {
   "season": "2024-25",
@@ -4507,7 +4507,7 @@
   "cost": 2.75,
   "fpl_id": 471,
   "fpl_name": "Milenkovi\u0107",
-  "points_that_season": 119
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -4738,7 +4738,7 @@
   "cost": 0.5,
   "fpl_id": 455,
   "fpl_name": "Tonali",
-  "points_that_season": 81
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -4848,7 +4848,7 @@
   "cost": 0.0,
   "fpl_id": 469,
   "fpl_name": "N.Williams",
-  "points_that_season": 128
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -4958,7 +4958,7 @@
   "cost": 2.0,
   "fpl_id": 467,
   "fpl_name": "Sels",
-  "points_that_season": 105
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -4991,7 +4991,7 @@
   "cost": 2.75,
   "fpl_id": 201,
   "fpl_name": "Mu\u00f1oz",
-  "points_that_season": 136
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -5398,7 +5398,7 @@
   "cost": 0.0,
   "fpl_id": 483,
   "fpl_name": "Ndoye",
-  "points_that_season": 50
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -5541,7 +5541,7 @@
   "cost": 7.75,
   "fpl_id": 480,
   "fpl_name": "Gibbs-White",
-  "points_that_season": 188
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -5805,7 +5805,7 @@
   "cost": 1.5,
   "fpl_id": 112,
   "fpl_name": "Van Hecke",
-  "points_that_season": 148
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -5849,7 +5849,7 @@
   "cost": 0.0,
   "fpl_id": 498,
   "fpl_name": "Senesi",
-  "points_that_season": 175
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -5948,7 +5948,7 @@
   "cost": 1.25,
   "fpl_id": 494,
   "fpl_name": "Vicario",
-  "points_that_season": 90
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6531,7 +6531,7 @@
   "cost": 12.0,
   "fpl_id": 401,
   "fpl_name": "Marmoush",
-  "points_that_season": 56
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6641,7 +6641,7 @@
   "cost": 2.0,
   "fpl_id": 473,
   "fpl_name": "Aina",
-  "points_that_season": 67
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6652,7 +6652,7 @@
   "cost": 2.75,
   "fpl_id": 472,
   "fpl_name": "Murillo",
-  "points_that_season": 83
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6751,7 +6751,7 @@
   "cost": 14.25,
   "fpl_id": 490,
   "fpl_name": "Wood",
-  "points_that_season": 41
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6916,7 +6916,7 @@
   "cost": 2.0,
   "fpl_id": 491,
   "fpl_name": "Igor Jesus",
-  "points_that_season": 114
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -6938,7 +6938,7 @@
   "cost": 0.5,
   "fpl_id": 497,
   "fpl_name": "Dubravka",
-  "points_that_season": 96
+  "points_that_season": null
  },
  {
   "season": "2025-26",
@@ -7048,7 +7048,7 @@
   "cost": 0.5,
   "fpl_id": 482,
   "fpl_name": "Hudson-Odoi",
-  "points_that_season": 88
+  "points_that_season": null
  },
  {
   "season": "2025-26",
