@@ -252,7 +252,7 @@ of the real season.
 
 ### Gameweek 17
 
-*IN PROGRESS — round not complete*
+*final*
 
 | Home | | Away |
 |---|:--:|---|
