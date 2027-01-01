@@ -1,6 +1,6 @@
 {
  "generated_from": {
-  "fpl_baked_at": "2026-12-31T12:55:18Z",
+  "fpl_baked_at": "2027-01-01T13:27:50Z",
   "sales": 645,
   "unique_players": 391,
   "matched_to_fpl": 263
@@ -2796,7 +2796,7 @@
    "display": "Chilwell",
    "position": "DEF",
    "current_club": "CRY",
-   "status": "d",
+   "status": "i",
    "last_season_points": 16,
    "xgi": "0.38",
    "penalties": false,
@@ -3834,7 +3834,7 @@
    "display": "Milenkovi\u0107",
    "position": "DEF",
    "current_club": "NFO",
-   "status": "a",
+   "status": "d",
    "last_season_points": 24,
    "xgi": "0.78",
    "penalties": false,
